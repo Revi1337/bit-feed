@@ -17,6 +17,21 @@
     ]
   },
   {
+    "id": "https://inside.java/2026/11/29/jvm-memory-debugging/",
+    "title": "Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action",
+    "summary": "Memory-related issues remain a common challenge in Java-based applications, leading to heap exhaustion, performance degradation, and even system failures. Out-of-memory errors are particularly devasta",
+    "aiSummary": "Java 기반 애플리케이션에서 발생하는 힙 부족이나 성능 저하, 시스템 중단과 같은 메모리 관련 문제는 여전히 개발자들에게 큰 과제입니다. 이번 세션에서는 heap dump, GC log, NMT output 등 다양한 진단 데이터를 수집하고 분석하는 전통적인 방식과 함께 AI를 활용한 혁신적인 문제 해결 전략을 제시합니다.\n\n특히 LangChain4j를 기반으로 구축된 AI 에이전트가 어떻게 복잡한 진단 데이터를 신속하게 분석하고 오류 간의 상관관계를 파악하여 구체적인 해결책을 제안할 수 있는지 설명합니다. 이러한 AI 기반 접근 방식은 메모리 문제를 빠르게 식별하여 다운타임을 줄이고 애플리케이션의 성능을 최적화하는 데 중요한 역할을 합니다. JavaOne 2026 재생 목록을 통해 관련 전략과 실무 사례를 더욱 상세히 확인할 수 있습니다.",
+    "url": "https://inside.java/2026/11/29/jvm-memory-debugging/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Poonam Parhar",
+    "pubDate": "2026-11-29T00:00:00.000Z",
+    "fetchedAt": "2026-11-29T16:23:30.861Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.5.19",
     "title": "1.5.19",
     "summary": "Added agy conversations list to show saved conversations and their disk usage, and agy conversations clean (with --dry-run, --older-than, --keep-recent, --min-size, or explicit conversation IDs) to de",
