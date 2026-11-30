@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
+    "title": "This Week in Spring - December 1st, 2026 ",
+    "summary": "Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the",
+    "aiSummary": "Spring AI 2.1이 공식 출시되었습니다. 이번 업데이트는 Java 개발자가 Spring 생태계 내에서 ChatClient, RAG, 도구 호출, 세션 메모리, MCP 지원 및 관측 가능성 기능을 활용하여 AI 애플리케이션을 직접 구축할 수 있도록 지원합니다. 또한, 새롭게 추가된 DecisionModel API는 예/아니오, 선택, 점수 확인 등의 정형화된 질문에 대해 확률값을 제공하며 Ollama, OpenAI 등을 지원하여 로컬 환경에서 빠른 응답 속도를 보여줍니다.\n\n로컬 환경에서의 AI 활용 사례도 주목받고 있습니다. Qxotic을 활용해 클라우드 서비스 의존 없이 Spring AI와 Spring Boot 앱에서 음성 입출력을 구현하는 방법이 소개되었으며, 개발자 콘솔인 BootUI 2.6.0은 로컬 실행 환경을 검사하고 AI 에이전트에게 런타임 컨텍스트를 제공하는 기능을 개선하였습니다.\n\n개발 환경 및 언어와 관련해서는 JVM 라이브러리 사용이 코딩 에이전트의 비용 효율성에 미치는 영향이 분석되었습니다. 연구 결과 컴파일된 라이브러리의 바이트코드를 그대로 읽는 방식은 비용 효율적이며 토큰 사용량 증가는 주로 부족한 정보로 인해 발생하는 추가 작업 때문임이 확인되었습니다. 이 외에도 Rust 1.100에서 Never 타입이 도입된 소식과 JetBrains의 CEO Kirill Skrygan과 함께 나눈 AI 시대의 IDE 미래에 대한 토론, 사용자 맞춤형 인터페이스를 지향하는 Living Software 개념이 함께 다루어졌습니다. 마지막으로 Spring Boot와 Thymeleaf, Shadleaf를 사용하여 도움말 데스크 앱을 구축한 실무 사례가 공유되었습니다.",
+    "url": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "joshlong",
+    "pubDate": "2026-11-30T04:19:24.596Z",
+    "fetchedAt": "2026-11-30T04:19:24.596Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.5.20",
     "title": "1.5.20",
     "summary": "Added agy conversations compact to shrink idle saved conversations by deduplicating repeated turn metadata while keeping the original files as backups, with --dry-run, --yes, --undo, and --delete-back",
