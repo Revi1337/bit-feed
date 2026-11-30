@@ -1,5 +1,246 @@
 [
   {
+    "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+    "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+    "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and con",
+    "aiSummary": "NL2SQL 데이터 에이전트를 위한 ADK 환경에서 기존 평가 지표가 가진 한계를 극복하고, 의미론적 정확성을 보장하기 위한 맞춤형 평가 지표 설계 방법을 다룹니다.\n\n기본 제공되는 ADK 평가 지표인 도구 궤적 점수나 응답 일치 점수는 정확한 문자열 비교에 의존하므로, 유효한 SQL 쿼리임에도 불구하고 구조나 표현이 다르면 오류로 처리하는 한계가 있습니다. 이러한 문제를 유발하는 5가지 주요 복잡성으로 컬럼명 별칭 문제, 컬럼 순서 변경 문제, 행 정렬 순서 문제, 데이터 타입 및 정밀도 차이 문제, 부가 정보를 포함하는 슈퍼셋 문제가 있습니다.\n\n이러한 문제를 해결하기 위해 제시하는 맞춤형 의미론적 평가는 다음 6단계 파이프라인을 통해 수행됩니다. 우선 수치와 날짜 형식을 표준화하여 데이터 정밀도 문제를 해결합니다. 이어 각 컬럼의 값 빈도를 계산하여 컬럼 별칭 문제를 해소하고, 필요시 추가 컬럼을 허용하는 슈퍼셋 필터링을 적용합니다. 이후 일대일 컬럼 매핑을 통해 컬럼 순서 문제를 해결하며, 최종적으로 행을 해시화하여 정렬 순서와 무관한 데이터 동등성을 검증합니다.\n\n구현 단계에서는 파이썬 기반의 클래스를 통해 정규화 로직을 정의하고, ADK의 custom_metrics 필드에 이를 등록합니다. 또한 중간 데이터에서 SQL 실행 결과를 추출하는 도우미 함수를 사용하여 자연어 설명이 섞인 응답과 실제 데이터를 분리함으로써, 결과 집합에 대한 결정론적이고 도메인 지향적인 정확성 평가를 구현합니다.",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Rupjit Chakraborty"
+      ],
+      "title": [
+        "AI Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-11-30T20:23:21.473Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+    "title": "Automation and more in GitHub Copilot for JetBrains",
+    "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new…\nTh",
+    "aiSummary": "GitHub Copilot for JetBrains가 업데이트를 통해 자동화 기능 강화와 모델 선택권 확대, 그리고 변경 사항 검토 기능을 개선했습니다.\n\n이번 업데이트를 통해 사용자는 더욱 효율적인 코딩 환경을 경험할 수 있으며 설정 탐색 과정이 간소화되었습니다. 또한 채팅 세션의 안정성이 향상되어 전반적인 개발 생산성이 높아질 것으로 기대됩니다.",
+    "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "Allison",
+    "pubDate": "2026-11-30T19:59:59.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+    "title": "GitHub Code Quality enablement and disablement fixes",
+    "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring char",
+    "aiSummary": "GitHub은 조직 수준에서 설정한 Code Quality 기능이 개별 리포지토리(repository)에 일관되게 적용되지 않던 버그를 수정했습니다.\n\n기존에는 기능을 비활성화하더라도 설정이 제대로 반영되지 않아 Code Quality가 계속 실행되거나 불필요한 비용이 청구되는 문제가 발생했습니다. 이번 업데이트를 통해 이러한 설정 오류가 해결되어 사용자는 의도한 대로 기능을 원활하게 활성화하거나 비활성화할 수 있게 되었습니다.",
+    "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "Allison",
+    "pubDate": "2026-11-30T19:41:45.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+    "title": "npm batch approval releases for staged packages",
+    "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authentic",
+    "aiSummary": "npm은 Staged Publishing Plans 기능을 통해 패키지 관리자가 여러 개의 스테이지된 버전들을 하나의 그룹으로 묶어 동시에 배포할 수 있는 기능을 도입하였습니다.\n\n패키지 관리자는 패키지당 최대 한 개의 버전을 포함하여 여러 버전을 일괄적으로 처리할 수 있습니다. 이를 통해 사용자는 각 버전을 개별적으로 승인할 필요 없이 한 번의 2FA 인증 절차만으로 묶음 배포를 수행할 수 있게 되었습니다. 이러한 개선 사항은 배포 효율성을 높이고 관리자의 작업 편의성을 강화합니다.",
+    "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "Allison",
+    "pubDate": "2026-11-30T17:36:51.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+    "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+    "summary": "As organizations move from AI prototypes to running fleets of agents in production, many are choosing Google Kubernetes Engine (GKE) to build and run their own AI agents and Model Context Protocol (MC",
+    "aiSummary": "Google은 GKE 환경에서 AI 에이전트와 MCP 서버를 안전하게 운영하기 위한 통합 거버넌스 솔루션을 제공합니다. 기존의 전통적인 마이크로서비스와 달리 자율적인 에이전트는 실행 시점에 호출 대상이 결정되므로, 네트워크 수준의 보안 정책만으로는 제어가 어렵다는 한계가 있습니다. 이를 해결하기 위해 Google은 Agent Identity, Agent Registry, Access and content policies를 결합한 통합 관리 모델을 도입했습니다.\n\nAgent Gateway는 GKE ambient networking을 기반으로 작동하며, 별도의 사이드카 삽입 없이 노드 프록시와 네임스페이스별 프록시를 통해 에이전트의 모든 통신을 제어합니다. 이를 통해 클라이언트의 접근인 Ingress, 클러스터 외부로 향하는 Egress, 클러스터 내부의 East-West 트래픽까지 일관된 정책으로 관리할 수 있습니다. 특히 Model Armor와의 연동을 통해 프롬프트 인젝션이나 데이터 유출과 같은 보안 위협을 실시간으로 차단합니다.\n\n모든 정책은 동일한 신원 기반의 정책 엔진을 공유하므로 에이전트가 어디에서 실행되든 일관된 보안 수준을 유지합니다. 에이전트 배포 시 라벨과 어노테이션만 추가하면 자동으로 등록 및 관리가 이루어지며, 현재 클라이언트 접근과 외부 통신은 프리뷰로 제공되고 클러스터 내부 통신 제어는 제한적 프리뷰로 운영됩니다. 향후에는 격리된 환경에서 코드를 실행하는 Agent Sandbox까지 정책 범위를 확장하여 보다 안전한 AI 운영 환경을 지원할 예정입니다.",
+    "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Sisira Narayana"
+      ],
+      "title": [
+        "Product Manager"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-11-30T17:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "title": "How agents are reshaping software engineering",
+    "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "aiSummary": "Google의 Antigravity 프로젝트를 이끄는 Varun Mohan은 자율형 에이전트와 Gemini 4 모델이 소프트웨어 엔지니어링의 일상적인 업무 방식을 어떻게 근본적으로 변화시키고 있는지 설명합니다.\n\n과거의 도구들이 단순한 코드 제안에 머물렀다면, 이제는 AI 에이전트가 복잡한 소프트웨어 개발 과정을 스스로 탐색하고 문제를 해결하는 단계로 진화하고 있습니다. 이러한 기술적 발전은 개발자가 코드를 직접 작성하는 시간보다 시스템의 아키텍처와 논리적인 구조를 설계하는 상위 수준의 작업에 더 집중할 수 있는 환경을 조성합니다.\n\nGemini 4와 같은 고도화된 모델은 대규모 코드베이스에 대한 깊은 이해도를 바탕으로 개발자의 의도를 파악하고 자율적으로 작업을 수행합니다. 결과적으로 소프트웨어 엔지니어링은 파편화된 기능 구현에서 벗어나 전체적인 시스템의 완성도를 높이는 방향으로 재편될 전망입니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Lindsay Schneider"
+      ],
+      "title": [
+        "Contributor"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-11-30T17:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
+    "title": "Cloud CISO Perspectives: Security Summit 2026: A CISO's guide to machine-speed defense",
+    "summary": "Welcome to the second Cloud CISO Perspectives for November 2026. Today, Sandra Joyce highlights CISO guidance from our Security Summit earlier this month.\nAs with all Cloud CISO Perspectives, the cont",
+    "aiSummary": "Security Summit 2026에서 발표된 이번 기사는 자율 에이전트와 거대 언어 모델인 LLM의 확산으로 변화한 위협 환경 속에서 CISO가 취해야 할 대응 전략을 제시합니다. 인공지능 기술이 소프트웨어 개발 속도와 운영 규모를 혁신함에 따라 공격자들 또한 자동화된 다중 에이전트 공격 프레임워크를 활용해 공격 속도를 기계 수준으로 가속화하고 있습니다.\n\n이에 대응하기 위해 조직은 전통적인 정적 보안 프레임워크에서 벗어나 다음과 같은 세 가지 핵심 전략을 수립해야 합니다. 첫째, 보안을 개발 환경으로 내재화하는 시프트 레프트 전략을 실현하고 런타임 가시성을 연결해야 합니다. 둘째, 평면적 신뢰 구조를 폐기하고 모든 자율 에이전트 권한에 대해 동적 거버넌스와 지속적인 가시성을 확보해야 합니다. 셋째, 인간의 대응 속도를 넘어서는 기계 수준의 위협 탐지 및 조치를 위해 보안 운영 센터인 SOC의 자율 인텔리전스 역량을 현대화해야 합니다.\n\nGoogle Cloud는 이를 지원하기 위해 Gemini를 포함한 다중 모델 오케스트레이션 방식을 도입하여 보안 결과물을 교차 검증하고 CodeMender와 같은 도구를 통해 취약점 발견부터 해결까지의 과정을 자동화하고 있습니다. 또한 통합 보안 그래프를 활용해 코드 저장소와 런타임 ID를 연결함으로써 공격 경로를 선제적으로 차단할 것을 권장합니다.\n\n최근의 주요 보안 동향으로는 LLMJacking을 통한 기업 리소스 탈취와 ARTEX, Hexstrike, CAIRN 같은 에이전트 기반 공격 프레임워크의 위협이 증가하고 있습니다. Google Cloud는 이러한 위협에 맞서기 위해 통합 보안 정책인 MCP 서버를 제공하고, Google Security Operations를 통해 멀티 클라우드 환경에서 실시간 위협 탐지를 수행하며 보안 리더들이 안전하게 혁신을 주도할 수 있도록 지원하고 있습니다.",
+    "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Sandra Joyce"
+      ],
+      "title": [
+        "VP, Google Threat Intelligence"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-11-30T16:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/laravel-cloud-bill-savings",
+    "title": "Cutting Laravel News' Laravel Cloud Bill Nearly in Half",
+    "summary": "Laravel Cloud makes overprovisioning easy. Here's how Laravel News right-sized its compute, database, and cache and cut its bill nearly in half.\nThe post Cutting Laravel News' Laravel Cloud Bill Nearl",
+    "aiSummary": "Laravel Cloud 환경에서 자원 과잉 할당으로 인해 발생하는 비용 문제를 해결하고 효율을 최적화한 사례입니다.\n\nLaravel News는 클라우드 인프라의 컴퓨트 자원과 데이터베이스 및 캐시 설정을 서비스 규모에 맞게 재조정하는 과정을 거쳤습니다.\n\n이러한 최적화 작업을 통해 서비스 성능을 유지하면서도 운영 비용을 기존 대비 절반 가까이 절감하는 성과를 거두었습니다.",
+    "url": "https://laravel-news.com/laravel-cloud-bill-savings?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "JMac",
+    "pubDate": "2026-11-30T13:44:16.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+    "title": "Ray-Kubernetes observability: Comprehensive logs, events, and TPU traces for Ray on GKE",
+    "summary": "When a distributed Ray job fails, the first question is rarely \"what happened?\" It's \"which layer did it happen in?\" A RayActorError in your training script might be a bug in your code, a worker Pod t",
+    "aiSummary": "Google Kubernetes Engine 기반의 Ray 워크로드 운영 효율성을 높이기 위해 4가지 핵심 관측 가능성 기능이 새롭게 도입되었습니다.\n\n첫째로 Ray Dashboard 내에 Kubernetes 플랫폼 이벤트가 통합되었습니다. 이제 Pod 스케줄링, 퇴거, OOMKilled와 같은 Kubernetes 상태 변화를 작업 및 액터 타임라인과 동일한 화면에서 직접 확인할 수 있습니다. 이를 통해 사용자는 kubectl 명령어를 사용하거나 별도의 로그를 뒤질 필요 없이 대시보드 내에서 즉시 작업 실패 원인을 파악할 수 있습니다.\n\n둘째로 노드 및 하드웨어 결함 전달 기능이 추가되었습니다. 노드 수준에서 발생하는 GPU XID 오류나 커널 문제 등을 감지하여 해당 노드에서 실행 중인 Ray 액터의 이벤트로 자동으로 연결해 줍니다. 이를 통해 하드웨어 결함이 작업 실패의 원인임을 명확히 인지하고 신속하게 대응할 수 있습니다.\n\n셋째로 Cloud TPU 환경에서의 JAX 프로파일링 기능이 개선되었습니다. 이제 Ray Dashboard API를 통해 실행 중인 Ray 워커의 TPU 프로파일링 데이터를 즉시 캡처할 수 있으며, 이를 Google Cloud Console의 관리형 XProf에서 바로 분석할 수 있습니다. 별도의 재배포나 수동 파일 복사 과정 없이도 성능 병목 현상을 정확하게 진단합니다.\n\n마지막으로 Ray 로그의 구조화 기능이 기본으로 제공됩니다. Cloud Logging으로 전송되는 모든 로그가 JSON 형태로 구조화되어 job_id, actor_id, task_id 등을 기준으로 정교한 필터링과 쿼리가 가능해졌습니다. 다중 라인 오류 메시지도 하나의 레코드로 그룹화되어 데이터 분석과 문제 해결 속도가 획기적으로 향상되었습니다.\n\n이러한 개선 사항들은 분산 학습 환경에서 발생하는 복잡한 문제들을 애플리케이션, 플랫폼, 하드웨어 계층별로 통합하여 보여줌으로써 ML 엔지니어가 장애의 근본 원인을 더 빠르게 찾아낼 수 있도록 돕습니다.",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/ray-on-gke-observability-logs-events-and-tpu-traces/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Richa Banker"
+      ],
+      "title": [
+        "Software Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-11-30T08:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/data-mesh-public-sector",
+    "title": "Understanding data mesh in public sector: Pillars, architecture, and examples",
+    "summary": "Discover how Elastic enables data mesh in the public sector with key pillars, architecture, and real-world examples for better data access and governance.",
+    "aiSummary": "Elastic은 공공 부문에서 데이터 접근성과 거버넌스를 향상하기 위한 데이터 메시 도입 방안을 제시합니다.\n\n이 개념은 데이터의 분산 관리와 도메인 중심의 소유권을 핵심 기둥으로 삼으며 이를 뒷받침하기 위한 유연한 아키텍처 구성을 제안합니다.\n\n또한 실제 공공 기관의 사례를 통해 데이터 메시가 어떻게 운영 효율성을 높이고 복잡한 데이터 환경에서의 분석 역량을 강화하는지 설명합니다.",
+    "url": "https://www.elastic.co/blog/data-mesh-public-sector",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Oksana Abramovych",
+    "pubDate": "2026-11-30T05:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
     "id": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
     "title": "This Week in Spring - December 1st, 2026 ",
     "summary": "Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the",
@@ -13,6 +254,118 @@
     "tags": [
       "Spring",
       "Java"
+    ]
+  },
+  {
+    "id": "https://inside.java/2026/11/30/quality-heads-up/",
+    "title": "JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up",
+    "summary": "The OpenJDK Quality Group (https://wiki.openjdk.org/display/quality/Quality+Outreach) promotes the testing of FOSS projects with OpenJDK early-access builds as a way to improve the overall quality of ",
+    "aiSummary": "OpenJDK Quality Group은 JDK 28에서 jlink 도구의 strip-debug 플러그인 기능이 변경됨을 알렸습니다. 기존에는 외부 네이티브 디버그 파일이 포함된 모듈을 링크할 때 해당 파일들이 런타임 이미지에 그대로 복사되는 문제가 있었습니다.\n\nJDK 28부터는 strip-debug 플러그인이 이러한 외부 디버그 심볼 파일을 생성되는 이미지에서 제외합니다. 플랫폼별로 리눅스와 AIX의 .debuginfo 및 .diz 파일, macOS의 .dSYM 번들과 .diz 파일, 그리고 윈도우의 .pdb, .map, .diz 파일이 삭제 대상에 포함됩니다.\n\n기존과 같이 외부 디버그 파일을 유지해야 하는 사용자는 기존 플러그인 대신 --strip-java-debug-attributes와 --strip-native-debug-symbols=exclude-debuginfo-files 옵션을 조합하여 사용해야 합니다. 관련 상세 정보는 JDK-8387324에서 확인할 수 있습니다.",
+    "url": "https://inside.java/2026/11/30/quality-heads-up/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Ana-Maria Mihalceanu",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+    "title": "From ChatMemory to the Session API in Spring AI 2.1",
+    "summary": "Spring AI: Session API (https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html) | Migrating to Session Memory (https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/upgrad",
+    "aiSummary": "Spring AI 2.1 버전이 출시되면서 기존 ChatMemory API와 관련 저장소 및 MessageChatMemoryAdvisor가 비권장(deprecated) 대상으로 지정되었으며, 이는 향후 Spring AI 3.0.0에서 완전히 제거될 예정입니다. 이를 대체하기 위해 새롭게 도입된 Session API는 대화 내용을 추가 전용(append-only) 이벤트 로그 형태로 기록하여 보다 정교한 상태 관리를 가능하게 합니다.\n\n이전의 ChatMemory는 대화 메시지 목록을 단순히 저장하고 일정 크기를 넘으면 오래된 메시지를 삭제하는 방식을 취했으나, Session API는 도구 호출과 결과를 포함한 전체 대화 이력을 보존합니다. 모델은 이 전체 로그 중에서 필요한 부분만 뷰(view)를 통해 확인하며, 이 과정에서 대화 이력의 삭제 없이 컴팩션(compaction) 기술을 통해 모델의 컨텍스트를 효율적으로 관리합니다.\n\n마이그레이션 방법은 크게 세 단계로 진행됩니다. 먼저 기존 의존성을 Session 관련 스타터로 교체하고, 기존 메모리 어드바이저를 SessionAdvisors로 변경한 뒤, 각 호출 시점에 세션 아이디를 전달하도록 코드를 수정해야 합니다. Session API는 JDBC를 기반으로 하며 다양한 데이터베이스를 지원합니다.\n\n컴팩션은 특정 트리거와 전략에 따라 수행되며, 필요 시 ChatModelSummarizer를 사용하여 제거된 이벤트 내용을 요약한 뒤 이를 뷰에 포함할 수 있습니다. 또한 세션 로그에 보존된 전체 이력은 SessionRecallTools를 통해 모델이 직접 검색하여 활용할 수 있습니다. 이러한 설계는 영속적인 세션 상태와 실행 주체를 분리함으로써 이벤트 소싱 원칙을 준수하고, 보다 견고한 에이전트 시스템을 구축할 수 있도록 돕습니다.",
+    "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "tzolov",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "/blog/race-conditions-in-serverless-apps",
+    "title": "Race conditions in serverless apps: fix them in Postgres",
+    "summary": "Why serverless apps oversell stock, double-book slots and lose updates, and four Postgres fixes with SQL and Prisma ORM 8 code: atomic updates, FOR UPDATE, version columns and constraints.",
+    "aiSummary": "Serverless 환경에서 발생하는 동시성 제어 문제는 재고 초과 판매, 중복 예약, 데이터 업데이트 손실 등 심각한 오류를 야기할 수 있습니다. 이러한 Race conditions 문제를 해결하기 위해 Postgres와 Prisma ORM을 활용한 네 가지 핵심 전략을 제시합니다.\n\n첫 번째는 Atomic updates를 사용하는 방법입니다. SQL의 SET 쿼리를 활용해 데이터베이스 수준에서 직접 값을 증감시킴으로써 애플리케이션 상태와 무관한 일관성을 유지할 수 있습니다.\n\n두 번째는 SELECT FOR UPDATE 구문을 사용하는 방식입니다. 특정 로우를 조회하는 동안 해당 행에 잠금을 설정하여 다른 트랜잭션이 접근하지 못하도록 제어함으로써 데이터 무결성을 보장합니다.\n\n세 번째는 버전 컬럼을 활용한 낙관적 락 전략입니다. 레코드마다 버전 번호를 부여하고 업데이트 시 해당 버전이 일치하는지 확인하여, 데이터가 변경되었을 경우 업데이트를 차단하거나 재시도하는 방식을 취합니다.\n\n네 번째는 데이터베이스의 제약 조건인 Constraints를 적극적으로 활용하는 것입니다. CHECK 제약 조건 등을 통해 비즈니스 로직의 규칙을 데이터베이스 수준에서 강제함으로써 논리적 오류가 데이터에 반영되는 것을 원천적으로 방지합니다.",
+    "url": "https://www.prisma.io/blog/race-conditions-in-serverless-apps",
+    "category": "백엔드",
+    "source": "Prisma Blog",
+    "author": "Prisma Blog",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "Prisma",
+      "ORM",
+      "Database"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/",
+    "title": "pgDay Paris 2027: A PostgreSQL rendezvous in Paris\n",
+    "summary": "pgDay Paris 2027 returns on Thursday, March 18, 2027, at the Paris Marriott Opera Ambassador. Whether you work with PostgreSQL every day or tinker with it in your spare time, join us for a day of talk",
+    "aiSummary": "PostgreSQL 커뮤니티 행사인 pgDay Paris 2027이 오는 2027년 3월 18일 파리 Marriott Opera Ambassador에서 개최됩니다. 이번 행사는 PostgreSQL과 관련된 다양한 개발 경험과 운영 노하우를 공유하는 자리로 구성됩니다.\n\n발표 세션 모집인 Call for Papers는 2027년 1월 10일까지 진행하며 개발, 운영, 성능 최적화, 도구 활용 등 실무적인 경험을 가진 발표자들의 참여를 기다립니다. 참가 등록은 현재 가능하며 2월 18일까지는 얼리버드 티켓 혜택을 제공합니다.\n\n기업들을 위한 후원 프로그램인 Call for Sponsors는 2026년 12월 3일부터 시작됩니다. Partner와 Supporter 등 두 가지 후원 등급을 통해 PostgreSQL 커뮤니티와 교류하고 조직의 가치를 알릴 기회를 제공합니다.",
+    "url": "https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/",
+    "title": "arcodash 0.2: open-source SQL dashboards with scheduled data checks, with PostgreSQL support\n",
+    "summary": "arcodash is a new open-source (AGPL-3.0) project for SQL dashboards and data checks. You write SQL against a data source, build dashboards, and attach checks for freshness, null rate and row counts th",
+    "aiSummary": "arcodash 0.2는 SQL 기반의 데이터 대시보드 구축과 데이터 검증을 지원하는 오픈소스 프로젝트입니다. 사용자는 데이터 소스에 대해 SQL 쿼리를 작성하여 대시보드를 생성하고 데이터의 최신성, 결측치 비율, 행 개수 등을 확인하는 검사 기능을 설정할 수 있습니다. 검사 과정에서 오류가 발생하면 Slack이나 이메일을 통해 즉시 알림을 받을 수 있습니다.\n\n이 프로젝트는 데이터 소스로 PostgreSQL을 지원하며 자체 상태 정보인 쿼리, 대시보드, 일정, 검사 이력 등을 저장하는 용도로도 PostgreSQL을 활용합니다. 데이터 소스 연결 시에는 읽기 전용 권한만으로 충분합니다.\n\n백엔드와 워커는 Rust 언어로 개발되었으며 작업 대기열 관리를 위해 Valkey를 사용합니다. Docker Compose를 통한 자체 호스팅 방식을 지원하며 현재 버전 0.2.0은 초기 베타 단계입니다.",
+    "url": "https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/elastic-aws-data-competency",
+    "title": "Elastic achieves the new AWS Data Competency",
+    "summary": "Elastic has been recognized in the new AWS Data Competency in five categories: Data Analytics Platforms; Data Governance and Security; Data Integration and Preparation; Specialized Databases; and BI &",
+    "aiSummary": "Elastic이 AWS로부터 새로운 AWS Data Competency를 획득하였습니다.\n\n이번 인증은 Data Analytics Platforms, Data Governance and Security, Data Integration and Preparation, Specialized Databases, 그리고 BI & Data Visualization 등 총 5개 부문에 걸쳐 이루어졌습니다. 이는 해당 분야에서 Elastic의 기술적 역량과 서비스 품질이 AWS로부터 공식적으로 인정받았음을 의미합니다.",
+    "url": "https://www.elastic.co/blog/elastic-aws-data-competency",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Udayasimha Theepireddy,Brian Bergholm,Jennifer Michel",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/security-partner-activation-for-revenue-kickstart",
+    "title": "Powering partner growth with Elastic Security",
+    "summary": "Introducing SPARK (Security Partner Activation for Revenue Kickstart), a framework that accelerates security growth for Elastic partners through flexible business models, role-based training, and rewa",
+    "aiSummary": "Elastic은 자사 보안 솔루션 파트너의 성장을 지원하기 위해 새로운 프레임워크인 SPARK를 공개했습니다.\n\nSPARK는 Security Partner Activation for Revenue Kickstart의 약자로 파트너사들이 유연한 비즈니스 모델을 구축하고 역할 기반의 교육을 받으며 다양한 보상을 얻을 수 있도록 설계되었습니다. 이를 통해 파트너사는 보안 비즈니스를 신속하게 확장하고 고객에게 더욱 강력한 보안 성과를 제공할 수 있게 됩니다.",
+    "url": "https://www.elastic.co/blog/security-partner-activation-for-revenue-kickstart",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Jesse Sladek",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T20:23:21.473Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
     ]
   },
   {
