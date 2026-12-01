@@ -1,5 +1,102 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/1237979735/1.5.21",
+    "title": "1.5.21",
+    "summary": "Added mouse support to /diff and the full-screen diff opened with f from file-edit confirmation prompts: click tabs, files, commits, lines, or fold dividers, scroll lists and diffs with the wheel or b",
+    "aiSummary": "버전 1.5.21 업데이트를 통해 사용성 개선과 다수의 버그 수정이 이루어졌습니다.\n\n먼저 diff 화면에 마우스 지원 기능이 추가되어 탭, 파일, 커밋, 줄 선택 및 스크롤이 가능해졌습니다. 특히 Copy on Select 활성화 시 줄 번호나 diff 마커 없이 코드만 깔끔하게 복사할 수 있으며, Shift 키를 누른 채 드래그하면 네이티브 터미널 선택 모드를 사용할 수 있습니다.\n\n프롬프트 엔지니어링과 관련하여 hooks.json의 PostToolUse 훅이 overwriteResult를 반환할 수 있도록 변경되어 모델이 도구 출력값을 보기 전에 내용을 수정하거나 삭제할 수 있게 되었으며, Agent Plugins의 additional_context가 제대로 반영되도록 개선되었습니다.\n\n성능 및 안정성 측면에서는 사용자 프로필과 모델 구성, 계정 상태를 병렬로 불러와 로그인 지연 시간을 단축했으며, OAuth 완료 후 네트워크 오류 발생 시 자동 재시도 기능을 통해 로그인 신뢰성을 높였습니다. 또한 0너비 비결합 문자(U+200C)와 결합 문자(U+200D)가 삭제되던 오류를 수정하여 다양한 언어와 이모지 처리가 정상화되었습니다.\n\n이미지 처리 과정에서 발생하던 메모리 할당 오류를 방지하기 위해 이미지 크기를 제한하는 조치가 추가되었으며, Agent Swarm의 read_board 도구 사용 시 메시지가 건너뛰어지던 문제도 해결되었습니다. 이 외에도 Vim 모드에서의 문자열 처리 오류, macOS와 Linux에서의 심볼릭 링크 루프 탐지 오류, 특정 환경에서의 프록시 및 인증 관련 문제 등 다수의 버그가 수정되었습니다.\n\n마지막으로 Gemini API 사용 시의 토큰 계산 오류 및 빈 응답 처리 개선, Remote Control의 P2P 연결 안정화, 대규모 프로젝트에서의 경로 해석 문제 등 사용자 경험 전반에 걸친 세밀한 개선이 포함되었습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.21",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-01T07:58:56.000Z",
+    "fetchedAt": "2026-12-01T11:56:44.190Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/01/stream-source-announcement",
+    "title": "Introducing Stream-Source: Virtual-Thread Friendly Data Streaming",
+    "summary": "Project Loom and virtual threads (JEP 444 (https://openjdk.org/jeps/444)) changed the calculus on blocking.\nJava applications no longer need to be async and non-blocking to scale.\nSimply block, and th",
+    "aiSummary": "Spring 팀은 Java의 Virtual Threads와 호환되는 새로운 데이터 스트리밍 라이브러리인 stream-source를 공개했습니다. Project Loom 도입 이후 Java 애플리케이션은 비동기 방식 대신 블로킹 모델을 통해서도 효율적인 확장이 가능해졌으나, 기존의 Reactive Streams는 이러한 새로운 환경에서 복잡성을 초래한다는 한계가 있었습니다.\n\nstream-source는 이러한 문제를 해결하기 위해 고안된 경량 라이브러리로, 별도의 프레임워크 의존성 없이 Java 17 이상에서 사용할 수 있으며 Java 21 이상에서는 가상 스레드를 기본으로 활용합니다. 이 라이브러리는 간단한 풀 방식의 소비자 루프를 통해 개발자가 동기식 코드처럼 직관적으로 스트림 데이터를 처리할 수 있도록 설계되었습니다.\n\n핵심 구성 요소인 Source는 데이터 수신을 정의하며, Exchange는 생성자와 소비자가 서로 다른 스레드에서 동작할 수 있도록 중재자 역할을 수행합니다. 또한 SourceTask를 활용하면 별도의 스레드에서 생성자 작업을 실행하여 비동기 데이터 처리를 효과적으로 제어할 수 있습니다.\n\n현재 0.8.0 버전이 출시된 상태이며, 2027년 5월에 1.0 정식 버전 발표가 예정되어 있습니다. 향후 Spring AI와 MCP Java SDK는 이 라이브러리를 기반으로 스트리밍 API를 구축할 계획이며, Spring Framework 7.2 버전부터는 공식적으로 stream-source에 대한 지원이 포함될 예정입니다.",
+    "url": "https://spring.io/blog/2026/12/01/stream-source-announcement",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "rstoyanchev",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-01T11:56:44.190Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra",
+    "title": "Elastic Security’s agentic AI for air-gapped SOCs with NVIDIA Nemotron ",
+    "summary": "Elastic validated a reference architecture that runs AlertZero, Elastic Security’s agentic layer, on-premises, keeping security data and model inference in-house while analysts approve key actions.",
+    "aiSummary": "Elastic Security가 NVIDIA Nemotron을 활용하여 외부와 완전히 차단된 환경인 air-gapped SOC에서도 운용 가능한 에이전트형 AI 참조 아키텍처를 검증했습니다.\n\n이 시스템은 Elastic Security의 에이전트 계층인 AlertZero를 온프레미스 환경에서 구동합니다. 이를 통해 보안 데이터와 모델 추론 과정을 외부 유출 없이 내부에서 안전하게 관리할 수 있습니다.\n\n또한 분석가가 주요 보안 조치를 직접 승인하는 구조를 채택하여, 보안 데이터의 기밀성을 유지하면서도 AI 기반의 능동적인 위협 대응이 가능하도록 설계되었습니다.",
+    "url": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Rachael Wade,James Spiteri,Sumana Mannem",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-01T11:56:44.190Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/nvidia-nemotron-elastic-inference-service",
+    "title": "NVIDIA Nemotron is now available in Elastic Inference Service (EIS) ",
+    "summary": "We are excited to announce NVIDIA Nemotron open models, including Nemotron 3 Ultra, Nemotron 3 Nano, 3.5 Lightning, and 3.5 Super VL, are now generally available across all Elastic cloud regions in El",
+    "aiSummary": "NVIDIA의 Nemotron 오픈 모델 시리즈가 Elastic Inference Service에 정식으로 도입되었습니다. 이번 업데이트를 통해 사용자는 Nemotron 3 Ultra와 Nemotron 3 Nano를 비롯하여 Nemotron 3.5 Lightning 및 Nemotron 3.5 Super VL 모델을 모든 Elastic 클라우드 리전에서 이용할 수 있습니다. 이를 통해 Elastic 생태계 내에서 다양한 최신 AI 모델을 더욱 효율적으로 활용할 수 있게 되었습니다.",
+    "url": "https://www.elastic.co/blog/nvidia-nemotron-elastic-inference-service",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Rachael Wade,Kapil Jadhav",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-01T11:56:44.190Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "/blog/release/v24.23.0?1796080114608",
+    "title": "Node.js 24.23.0 (LTS)",
+    "summary": "Antoine du Hamel2026-11-30, Version 24.23.0 'Krypton' (LTS), @aduh95 (https://nodejs.org/en/blog/release/v24.23.0#2026-11-30-version-24230-krypton-lts-aduh95)\nNotable Changes (https://nodejs.org/en/bl",
+    "aiSummary": "Node.js 버전 24.23.0 Krypton LTS 릴리스는 성능 개선과 보안 강화, 그리고 개발 편의성을 높이기 위한 다수의 변경 사항을 포함하고 있습니다.\n\nBuffer 모듈에서는 문자열 길이를 측정하는 Buffer.stringLength() 메서드와 라틴어 인코딩 확인을 위한 isLatin1 기능이 추가되었습니다. HTTP 모듈에는 헤더 이름과 값의 유효성을 검사하는 isValidHeaderName() 및 isValidHeaderValue() 메서드가 도입되었으며, perf_hooks 모듈은 히스토그램 처리를 위한 diff() 및 snapshot() 기능을 제공합니다.\n\n테스트 환경 측면에서는 test_runner가 async_hooks 대신 AsyncLocalStorage를 사용하여 더 안정적인 비동기 처리를 지원하며, 테스트 커버리지 포함 기능을 강화했습니다. 또한 Alpine Linux에 대한 지원 등급이 2티어로 상향 조정되었고 Python 3.15 환경을 지원하도록 빌드 설정이 개선되었습니다.\n\n이번 업데이트의 가장 큰 비중을 차지하는 crypto 모듈은 Web Crypto API의 성능 최적화와 보안성 강화에 집중했습니다. 키 처리 로직의 잠금 메커니즘을 제거하고 cSHAKE 및 KMAC를 비롯한 다양한 암호화 알고리즘 처리를 개선하였으며, 전반적인 예외 처리와 유효성 검사 로직을 고도화했습니다.\n\n이외에도 npm 버전이 11.21.3으로 업그레이드되었으며, 전반적인 벤치마크 도구의 오류 수정 및 추가를 통해 런타임 성능을 더욱 정밀하게 측정할 수 있도록 구성되었습니다. 전반적으로 Krypton LTS 릴리스는 기존 LTS 안정성을 유지하면서도 하위 모듈의 최신 기능과 최적화를 고루 반영하고 있습니다.",
+    "url": "https://nodejs.org/en/blog/release/v24.23.0",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Node.js Blog",
+    "pubDate": "2026-11-30T23:08:34.000Z",
+    "fetchedAt": "2026-12-01T11:56:44.190Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
+    "id": "/blog/release/v26.14.0?1796080098588",
+    "title": "Node.js 26.14.0 (LTS)",
+    "summary": "Antoine du Hamel2026-11-30, Version 26.14.0 'Lithium' (LTS), @aduh95 (https://nodejs.org/en/blog/release/v26.14.0#2026-11-30-version-26140-lithium-lts-aduh95)\nNotable Changes (https://nodejs.org/en/bl",
+    "aiSummary": "Node.js 26.14.0 Lithium 버전이 LTS로 새롭게 릴리스되었습니다. 이번 업데이트는 다양한 기능 개선과 성능 최적화, 그리고 의존성 라이브러리의 최신화를 포함하고 있습니다.\n\n주요 변경 사항으로는 child_process 모듈에 subprocess.timedOut 기능이 추가되었고 fs 모듈에 mkstemp 함수가 도입되었습니다. 또한 http 모듈의 성능 개선, AbortSignal 최적화, 그리고 실험적인 기능으로 모듈 내 개인 모듈을 제외할 수 있는 --experimental-strip-private-modules 옵션이 추가되었습니다. 테스트 러너에서는 AsyncLocalStorage 사용과 함께 mockReturnValue 및 프로미스 관련 도우미 기능이 강화되었습니다.\n\n보안 및 암호화 관련해서는 SHA-3 지원 강화, X509Certificate 검사 기능 향상, 그리고 불필요한 오류 처리 로직 최적화 등이 이루어졌습니다. 더불어 빌드 시스템 전반에서 성능과 안정성을 높이기 위한 여러 개선 작업이 진행되었으며 Windows 환경에서의 빌드 및 테스트 지원도 강화되었습니다.\n\n의존성 항목에서는 npm이 11.21.3 버전으로 업그레이드되었으며 nghttp3와 nghttp2 라이브러리가 최신 버전으로 업데이트되었습니다. V8 엔진 또한 다수의 백포트 및 체리픽을 통해 최신 상태를 유지하도록 수정되었습니다. 이번 업데이트는 Node.js 프로젝트의 전반적인 안정성과 효율성을 향상하는 데 중점을 두고 있습니다.",
+    "url": "https://nodejs.org/en/blog/release/v26.14.0",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Node.js Blog",
+    "pubDate": "2026-11-30T23:08:18.000Z",
+    "fetchedAt": "2026-12-01T11:56:44.190Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
     "id": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
     "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
     "summary": "Enterprise Natural Language to SQL (NL2SQL) systems have evolved from single-shot query translators into autonomous data agents. Built with frameworks like Google's Agent Development Kit (ADK) and con",
@@ -254,6 +351,21 @@
     "tags": [
       "Spring",
       "Java"
+    ]
+  },
+  {
+    "id": "https://astro.build/blog/whats-new-november-2026/",
+    "title": "What's new in Astro - November 2026",
+    "summary": "November 2026 - Starlight 0.43, conference videos, and more!",
+    "aiSummary": "2026년 11월 Astro 업데이트 소식입니다. 이번 업데이트에서는 Starlight 0.43 버전이 새롭게 출시되었으며 지난 컨퍼런스 영상들이 공개되었습니다. 그 외에도 주요한 기술적 변화와 소식들이 포함되어 있습니다.",
+    "url": "https://astro.build/blog/whats-new-november-2026/",
+    "category": "프론트엔드",
+    "source": "Astro Blog",
+    "author": "Astro Blog",
+    "pubDate": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-01T11:56:44.190Z",
+    "tags": [
+      "Astro"
     ]
   },
   {
@@ -994,120 +1106,6 @@
       "DeepMind",
       "Gemini",
       "AI"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/1237979735/1.5.16",
-    "title": "1.5.16",
-    "summary": "Added -r and --resume command-line flag aliases for --conversation so you can resume a specific conversation by ID with agy -r  or agy --resume .\nAdded a live step checklist under the status line abov",
-    "aiSummary": "agy 버전 1.5.16 업데이트는 사용자 경험 개선과 기능 확장, 그리고 다수의 버그 수정을 포함합니다.\n\n사용성 측면에서는 --conversation 명령어를 간단하게 사용할 수 있도록 -r 및 --resume 플래그가 추가되었습니다. 멀티 스텝 대화 시에는 상태 표시줄 하단에 진행 상황을 확인할 수 있는 실시간 체크리스트가 도입되었으며, 작업 시간 측정 기능이 세분화되어 Thinking 및 개별 Tool 실행 시간을 각각 확인할 수 있게 되었습니다. 또한, 사용자 전역 Skills 경로가 ~/.agents/skills로 확장되었으며, 모델 쿼터 추적 기능이 강화되어 대화 도중에도 사용량을 실시간으로 동기화합니다.\n\n파일 작업과 관련된 Auto 모드의 규칙이 개선되었습니다. 이제 Git이나 Mercurial 같은 버전 관리 시스템 내의 파일이거나, 기존 내용을 삭제하지 않고 새로운 내용을 추가하는 경우에는 별도의 승인 없이 파일을 생성하거나 편집할 수 있습니다. 또한 터미널 UI의 안정성을 위해 altscreen 모드에서 프롬프트 바를 하단에 고정하는 기능이 적용되었습니다.\n\n관리 및 보안 측면에서는 Gemini Enterprise 플러그인 제어 정책이 변경되어, 외부 플러그인을 차단하더라도 내장 플러그인은 정상적으로 활성화되도록 개선되었습니다.\n\n기술적인 버그 수정으로는 터미널 커서 추적 문제, macOS SSH 환경에서의 Keychain 인증 오류, 그리고 서브 에이전트 작업 시 발생하는 60초 지연 현상을 해결하였습니다. 이와 더불어 /swarm 보드의 알림 오류, Remote Control 브라우저 뷰에서의 음성 인식 문제, 그리고 20MB 이상의 대용량 미디어 파일 처리 오류 등이 수정되어 전반적인 서비스 안정성이 향상되었습니다.",
-    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.16",
-    "category": "IDE & 개발 도구",
-    "source": "Antigravity CLI",
-    "author": "haofan",
-    "pubDate": "2026-11-24T04:07:01.000Z",
-    "fetchedAt": "2026-11-24T06:58:58.539Z",
-    "tags": [
-      "Antigravity",
-      "CLI",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/blog/innovation/piramal-finance-scales-internal-agentic-ai-assistant",
-    "title": "Piramal Finance Scales Its Internal Agentic AI Assistant With MongoDB",
-    "summary": "Piramal Finance Limited is a retail-led upper-layer NBFC with a pan-India presence. It offers a diverse portfolio of retail lending products spanning affordable housing loans, loan against property, m",
-    "aiSummary": "인도의 금융 서비스 기업인 Piramal Finance는 18,000명 이상의 직원을 위한 사내 agentic AI assistant를 구축하여 생산성과 고객 만족도를 크게 높였습니다. 초기에는 Neo4j, PostgreSQL, pgVector 등 여러 도구를 혼합한 복잡한 아키텍처를 사용했으나, 데이터 동기화 지연과 운영 효율성 문제에 직면했습니다.\n\n이를 해결하기 위해 Piramal Finance는 MongoDB Atlas를 기반으로 단일화된 데이터 플랫폼을 구축했습니다. MongoDB Atlas의 유연한 도큐먼트 모델을 활용하여 기존의 복잡한 그래프 데이터 모델을 효율적인 집계 파이프라인으로 전환하였고, MongoDB Search와 MongoDB Vector Search를 통해 데이터 검색 및 처리 속도를 이전 대비 3배 이상 개선하였습니다.\n\n특히 MongoDB Atlas의 내장된 RBAC 기능을 통해 기업용 싱글 사인온 및 Active Directory와 직접 연동함으로써 보안성을 강화하고, 데이터 업데이트 대기 시간을 30분에서 15초로 단축하는 성과를 거두었습니다. 현재 25개 이상의 MongoDB MCP 서버가 가동 중이며, 전 직원의 80% 이상이 매주 이 AI assistant를 활용하고 있습니다.\n\n이 플랫폼은 HR 업무 자동화, 고객 응대 시간 단축, 영업 성과 향상 등 전사적인 업무 혁신을 주도하고 있습니다. 향후 Piramal Finance는 MongoDB Atlas를 중심으로 AI 솔루션을 더욱 확장하여 모든 직원을 위한 개인 맞춤형 코칭 도구로 발전시킬 계획입니다.",
-    "url": "https://www.mongodb.com/company/blog/innovation/piramal-finance-scales-internal-agentic-ai-assistant",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-11-24T01:00:00.000Z",
-    "fetchedAt": "2026-11-24T06:58:58.539Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "/blog/prisma-postgres-is-now-available-in-n8n",
-    "title": "Prisma Postgres is now available in n8n",
-    "summary": "The Prisma Postgres community node for n8n, built by Prisma and verified by n8n, lets a workflow create a database and connect n8n's Postgres node to it in one run.",
-    "aiSummary": "Prisma와 n8n이 협력하여 개발하고 n8n의 검증을 거친 Prisma Postgres 커뮤니티 노드가 출시되었습니다. 이 노드를 활용하면 n8n 워크플로우 내에서 데이터베이스를 즉시 생성하고, 이를 n8n의 Postgres 노드와 곧바로 연결하는 과정을 단일 실행으로 처리할 수 있습니다. 이를 통해 데이터베이스 설정과 워크플로우 통합 과정을 더욱 효율적으로 자동화할 수 있게 되었습니다.",
-    "url": "https://www.prisma.io/blog/prisma-postgres-is-now-available-in-n8n",
-    "category": "백엔드",
-    "source": "Prisma Blog",
-    "author": "Prisma Blog",
-    "pubDate": "2026-11-24T00:00:00.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "Prisma",
-      "ORM",
-      "Database"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/11/24/this-week-in-spring-november-24-2026",
-    "title": "This Week in Spring - November 24th, 2026 ",
-    "summary": "Hi, Spring fans! It’s Thanksgiving week here in the USA! Let me therefore take this time to remind you, dear community, just how grateful I am for you, and all that you do! Happy Thanksgiving to you i",
-    "aiSummary": "Spring AI의 리드 개발자인 Christian Tsolov은 Spring AI 2.1에서 도입된 Humans in the Loop 기능을 소개하며 도구 호출 시 발생하는 승인 프로세스를 지속 가능하게 처리하는 방법을 설명합니다. 이 기능은 세션 API를 통해 대화 상태를 영속적으로 기록하며 에이전트를 일시 중지하거나 JVM을 재시작해도 이전 작업을 이어서 수행할 수 있도록 설계되었습니다.\n\nToshiaki Maki는 Spring MVC.fn을 활용하여 WebAssembly 환경에서 HTTP 핸들러를 구현하는 사례를 공유하였습니다. 또한 Wim Deblauwe는 htmx와 Spring Boot를 결합한 프론트엔드 개발 관련 신간을 발표하였으며 Craig Walls는 AI 에이전트의 기억을 정리하기 위한 일명 드림 기법을 통해 장기 기억의 효율성을 높이는 연구 내용을 다루었습니다.\n\nJetBrains와의 협력도 강화되고 있습니다. JetBrains의 CEO인 Kirill Skrygan과 함께하는 라이브 스트리밍을 통해 JetBrains의 최신 AI 솔루션인 AIR를 포함한 통합 개발 환경 활용 전략과 AI 시대의 개발 도구 발전 방향에 대해 논의할 예정입니다.",
-    "url": "https://spring.io/blog/2026/11/24/this-week-in-spring-november-24-2026",
-    "category": "백엔드",
-    "source": "Spring Engineering",
-    "author": "joshlong",
-    "pubDate": "2026-11-24T00:00:00.000Z",
-    "fetchedAt": "2026-11-25T05:31:01.305Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume",
-    "title": "Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart",
-    "summary": "Spring AI: Tool Call Confirmation (https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/tools/confirmation.html) | Session Extensions (https://spring-ai-community.github.io/spring-ai-session-extens",
-    "aiSummary": "Spring AI 2.1은 에이전트가 특정 도구를 호출할 때 사용자의 확인을 거치도록 하는 도구 호출 확인 기능을 도입하였습니다. 이는 금융 거래와 같이 민감한 작업이 포함된 경우 모델이 임의로 도구를 실행하지 않고 사용자 승인을 기다리게 함으로써 안전성을 확보합니다. 특정 도구에 requiresConfirmation 설정을 추가하거나 별도의 정책 빈을 정의하여 어떤 상황에서 확인이 필요한지 세밀하게 제어할 수 있습니다.\n\n이 기능의 핵심은 도구 호출이 일시 정지되어도 상태가 유지된다는 점입니다. Spring AI 2.1은 도구 호출이 보류된 상태를 일반적인 응답으로 처리하며, 이 정보는 세션 기록에 저장됩니다. 기존에는 애플리케이션이 재시작되면 대기 중인 상태를 유지하기 어려웠으나, Spring AI Community 프로젝트인 Spring AI Session Extensions가 도입되면서 이 문제를 해결하였습니다.\n\nSession Extensions는 세션 API를 확장하여 대화의 특정 턴이 사용자 승인을 기다리는 상태인 파크 상태에 있음을 기록합니다. 이를 통해 애플리케이션이 재시작되거나 다른 인스턴스에서 요청을 처리하더라도, 세션 로그를 통해 보류된 질문을 확인하고 승인 여부를 결정할 수 있습니다. 승인된 작업은 자동으로 도구가 실행된 후 모델이 대화를 마무리하며, 거부된 경우 해당 정보를 바탕으로 고객에게 대응합니다. 이 과정에서 보안을 위해 승인 결정은 신뢰할 수 있는 서버 측에서 이루어져야 하며, 동일한 결정이 반복 실행되지 않도록 관리하는 것이 중요합니다. 현재 버전에서는 타임아웃 기능 부재와 같은 일부 제한 사항이 있으나, 에이전트의 워크플로우를 안정적으로 제어할 수 있는 구조를 제공합니다.",
-    "url": "https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume",
-    "category": "백엔드",
-    "source": "Spring Engineering",
-    "author": "tzolov",
-    "pubDate": "2026-11-24T00:00:00.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/announcing-the-first-distributed-e-maj-version-3452/",
-    "title": "Announcing the first Distributed E-Maj version.\n",
-    "summary": "We are very glad to announce the Distributed E-Maj 0.9.1 version.\nDistributed E-Maj is an add-on to the E-Maj solution that brings the capability to revert data changes recorded on several databases t",
-    "aiSummary": "E-Maj 솔루션의 기능을 확장하는 Distributed E-Maj 0.9.1 버전이 처음으로 공개되었습니다. 이 솔루션은 서로 다른 여러 데이터베이스에 기록된 데이터 변경 사항을 일관된 방식으로 특정 시점으로 복구할 수 있게 지원합니다.\n\n현재 해당 버전은 테스트 목적으로만 배포되며 E-Maj 5.0.1과 호환되고 PostgreSQL 14 버전부터 19 버전까지를 지원합니다. 상세한 문서 정보는 온라인에서 확인할 수 있으며 핵심 확장은 pgxn.org 또는 github.org를 통해 이용이 가능합니다.\n\n기존 E-Maj가 Change Data Capture 솔루션으로서 데이터의 조회, 통계, 재실행 및 특정 시점인 Mark로의 롤백 기능을 제공했다면 Distributed E-Maj는 이러한 데이터 복구 범위를 여러 데이터베이스에 분산된 테이블 그룹까지 확장한 것이 특징입니다. 개발 팀은 사용자들의 다양한 피드백을 기다리고 있습니다.",
-    "url": "https://www.postgresql.org/about/news/announcing-the-first-distributed-e-maj-version-3452/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-11-24T00:00:00.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-    "title": "Issue statuses and repository boards are in public preview",
-    "summary": "Open or closed doesn’t always tell you where an issue stands. You can now use more specific statuses to give your team and agents shared context about what’s in flight…\nThe post Issue statuses and rep",
-    "aiSummary": "GitHub가 Issue statuses와 repository boards 기능을 공개 프리미엄으로 전환했습니다. 기존의 단순한 열림과 닫힘 상태만으로는 프로젝트의 세부적인 진행 상황을 파악하기 어렵다는 점을 개선하기 위한 조치입니다.\n\n사용자는 이제 보다 구체적인 상태 값을 지정하여 팀원과 에이전트 간에 작업의 흐름과 진척 상황을 명확하게 공유할 수 있습니다. 이를 통해 워크플로우를 더욱 세밀하게 관리하고 협업의 효율성을 높일 수 있게 되었습니다.",
-    "url": "https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "Allison",
-    "pubDate": "2026-11-23T20:37:11.000Z",
-    "fetchedAt": "2026-11-24T06:58:58.539Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
     ]
   }
 ]
