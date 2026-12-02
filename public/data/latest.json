@@ -1,5 +1,556 @@
 [
   {
+    "id": "https://code.visualstudio.com/updates/v1_150",
+    "title": "Visual Studio Code 1.150 (Insiders)",
+    "summary": "Learn what is new in Visual Studio Code 1.150 (Insiders)\nRead the full article",
+    "aiSummary": "Visual Studio Code 1.150 Insiders 버전의 주요 변경 사항과 새로운 기능들이 공개되었습니다. 이번 업데이트는 사용자 경험을 개선하고 다양한 개발 환경을 지원하기 위한 기능 강화에 초점을 맞추고 있습니다. 구체적인 업데이트 내용과 개선 사항은 공식 기술 블로그의 상세 아티클을 통해 확인하실 수 있습니다.",
+    "url": "https://code.visualstudio.com/updates/v1_150",
+    "category": "IDE & 개발 도구",
+    "source": "VS Code",
+    "author": "Visual Studio Code Team",
+    "pubDate": "2026-12-02T13:08:51.800Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "VS Code",
+      "Editor"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=763024",
+    "title": "Kotlin 2.5.0 Released",
+    "summary": "The Kotlin 2.5.0 release is out and Kotlin/Wasm is Stable! Here are the main highlights: For the complete list of changes, see What’s new in Kotlin 2.5.0 or the release notes on GitHub. We’ve launched",
+    "aiSummary": "Kotlin 2.5.0 버전이 공식 출시되었습니다. 이번 업데이트의 핵심은 Kotlin/Wasm이 마침내 안정화 단계인 Stable 버전에 도달했다는 점입니다.\n\n개발자는 공식 문서인 What’s new in Kotlin 2.5.0 페이지나 GitHub의 릴리스 노트를 통해 전체 변경 사항을 확인할 수 있습니다.\n\n또한 Kotlin 및 생태계 전반의 보안 업데이트 소식을 정기적으로 제공하기 위해 Kotlin Security Newsletter가 새롭게 시작되었습니다. 새로운 버전을 설치하는 방법은 공식 가이드를 참조하면 됩니다.",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/",
+    "category": "프로그래밍 언어",
+    "source": "Kotlin Blog",
+    "author": "Aleksandra Epanchintseva",
+    "pubDate": "2026-12-02T12:15:24.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Kotlin",
+      "Android"
+    ]
+  },
+  {
+    "id": "/blog/vulnerability/december-2026-security-releases?1796212800000",
+    "title": "Wednesday, December 9, 2026 Security Releases",
+    "summary": "The Node.js ProjectSummary (https://nodejs.org/en/blog/vulnerability/december-2026-security-releases#summary)\nThe Node.js project will release new versions of the\n26.x, 24.x, and 22.x release lines on",
+    "aiSummary": "Node.js 프로젝트는 2026년 12월 9일 수요일 또는 그 직후에 보안 취약점을 해결하기 위한 새로운 업데이트 버전을 배포합니다.\n\n이번 업데이트 대상은 26.x, 24.x, 22.x 릴리스 라인이며 각 버전에서 발견된 최고 등급의 보안 취약점이 HIGH 수준으로 확인되었습니다.\n\nNode.js 측은 보안 사고 예방을 위해 모든 사용자가 최신 버전으로 업데이트할 것을 권장하며, 지원이 종료된 End-of-Life 버전 역시 보안 위험에 노출되어 있으므로 정식 릴리스 일정을 확인하여 최신 버전으로 전환해야 합니다.\n\n보안 관련 공지 사항은 nodejs-sec 메일링 리스트를 통해 구독할 수 있으며, 새로운 취약점 발견 시에는 Node.js 공식 보안 문서에 명시된 절차에 따라 보고해야 합니다.",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Node.js Blog",
+    "pubDate": "2026-12-02T12:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.5.22",
+    "title": "1.5.22",
+    "summary": "Added the agy usage subcommand to check account quota from the command line without starting a conversation, matching agy -p \"/usage\" across terminal, piped, and structured output with --output-format",
+    "aiSummary": "agy 1.5.22 버전 업데이트에서는 사용 편의성 개선, 도구 기능 강화, 그리고 다양한 버그 수정이 이루어졌습니다.\n\n계정 할당량을 명령줄에서 즉시 확인할 수 있는 agy usage 서브커맨드가 추가되었습니다. 이를 통해 터미널 환경이나 파이프 연동, 그리고 json과 같은 구조화된 출력 형식으로 할당량 정보를 조회할 수 있습니다. 또한 edit_file 도구가 원자적 호출 방식으로 여러 비중첩 편집을 동시에 처리하도록 개선되었으며, acp 권한 프롬프트는 편집 단위별로 diff를 미리보기할 수 있도록 업데이트되었습니다.\n\nWindows 환경에서의 명령 실행 방식이 개선되었습니다. PowerShell 7 이상의 pwsh을 사용할 수 없는 경우, Windows PowerShell 5.1 환경에서 범용적인 cmdlets와 환경 변수를 활용하도록 최적화되었습니다. 긴 대화 과정에서 단계별 페이로드를 매번 디스크에서 불러오지 않고 메모리에 캐싱하여 응답 속도를 향상시켰으며, 장기 세션에서 종료된 쉘 명령어의 출력값을 요약본으로만 유지하여 메모리 누수를 방지했습니다.\n\n터미널 및 브라우저 관련 시각적 문제도 해결되었습니다. SSH 연결 시 kitty 및 Ghostty 터미널의 24비트 트루 컬러 지원이 보장되며, 전체 화면 모드에서 스크롤 및 마우스 휠 동작 오류가 수정되었습니다. 또한 Vim 모드에서의 텍스트 객체 선택 오류, 좁은 터미널 환경에서 발생하는 헤더 표시 문제, 그리고 특정 상황에서 발생하는 /permissions 및 /skills 관련 버그들을 해결하였습니다.\n\n서브에이전트 및 워크플로우 운영의 안정성이 강화되었습니다. 하위 에이전트가 부모 세션에 응답하지 않고 유휴 상태로 전환되던 현상, 그리고 워크플로우 실행 중 교착 상태나 초기화 오류가 수정되었습니다. 특히 headless 모드나 워크플로우 세션에서 비용 및 데이터 통합이 누락되던 문제가 해결되어 세션 간 연계성이 개선되었습니다.\n\n마지막으로 음성 인식 및 원격 제어 브라우저 환경에서의 불편함이 대폭 개선되었습니다. 대화 전환 시 마이크가 계속 활성화되는 현상을 수정하고, 계정 정지 상황 발생 시 전체 화면으로 이의 신청 페이지가 즉시 노출되도록 하여 사용자 피드백 절차를 효율화하였습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.22",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-02T07:20:34.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/cern-pgday-2027-schedule-published-3457/",
+    "title": "CERN PGDay 2027: Schedule Published\n",
+    "summary": "Seven PostgreSQL talks, one track, one day at CERN. Registration is open until 8 February.\nCERN PGDay 2027\nA day of PostgreSQL at CERN.\nFri 12 February 2027 · Council Chamber, CERN, Switzerland\nThe sc",
+    "aiSummary": "CERN PGDay 2027 행사의 전체 일정이 공식 홈페이지를 통해 공개되었습니다. 이번 행사는 스위스 제네바의 CERN에서 2027년 2월 12일에 개최되며, 하루 동안 단일 트랙으로 7개의 PostgreSQL 관련 발표가 진행될 예정입니다.\n\n참가 등록은 2027년 2월 8일 23시 59분까지 가능합니다. 사전 등록을 완료하면 행사 당일 방문객 배지를 수령할 수 있으며, SwissPUG 회원과 CERN 관계자 및 졸업생에게는 할인 혜택이 제공됩니다.\n\n행사는 오전 9시에 시작되며 교통편과 와이파이 환경 등 상세한 정보는 공식 indico 페이지에서 확인할 수 있습니다. 본 행사는 SwissPUG와 CERN이 협력하여 비영리 목적으로 운영합니다.",
+    "url": "https://www.postgresql.org/about/news/cern-pgday-2027-schedule-published-3457/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/seqora-a-desktop-client-for-postgresql-with-a-free-explain-visualizer-3458/",
+    "title": "Seqora: a desktop client for PostgreSQL, with a free EXPLAIN visualizer\n",
+    "summary": "Seqora is a new desktop client for PostgreSQL, for Windows, macOS 12 or later and Linux. It also connects to MySQL, MariaDB, SQLite and SQL Server, with fewer features on those.\nAlongside the client t",
+    "aiSummary": "Seqora는 Windows, macOS, Linux 환경을 지원하는 새로운 PostgreSQL용 데스크톱 클라이언트입니다. 기본적으로 PostgreSQL에 최적화되어 있으나 MySQL, MariaDB, SQLite, SQL Server 등 타 데이터베이스 연결도 지원합니다.\n\n핵심 기능으로 제공되는 EXPLAIN 시각화 도구는 웹 페이지를 통해 무료로 이용할 수 있으며, JSON이나 텍스트 형식의 EXPLAIN ANALYZE 계획을 입력하면 브라우저 내에서 즉시 시각화해 줍니다. 데이터 보안을 위해 계획 정보는 외부로 전송되지 않으며 URL 조각을 통해 공유할 수 있습니다.\n\nPostgreSQL 연결 시 제공되는 주요 기능으로는 DDL 실행 전 잠금 상황을 예측하는 Lock forecast, 데이터 그리드와 SQL 에디터에서의 작업 되돌리기 기능, 시각적 EXPLAIN 등이 있습니다. Pro 버전에서는 hypopg 기반의 인덱스 어드바이저와 스키마 설계, 비교, 이력 관리 등의 기능을 추가로 제공합니다.\n\n계정 생성 없이 이용 가능하며 무료 플랜도 상업적 용도로 제한 없이 사용할 수 있습니다. Pro 버전은 구독형 서비스로 운영되며 14일간의 체험판을 제공합니다. 해당 소프트웨어는 1인 개발자에 의해 제작된 클로즈드 소스 프로그램입니다.",
+    "url": "https://www.postgresql.org/about/news/seqora-a-desktop-client-for-postgresql-with-a-free-explain-visualizer-3458/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+    "title": "Upcoming GitHub platform limits protect the customer experience",
+    "summary": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…",
+    "aiSummary": "GitHub은 플랫폼의 안정성과 성능을 유지하고 사용자 경험을 보호하기 위해 2027년 1월 5일부터 주요 엔터프라이즈 및 조직 기능에 대한 새로운 플랫폼 제한 정책을 도입합니다.\n\n이번 조치는 급증하는 사용량 환경에서 서비스의 가용성을 안정적으로 보장하기 위한 목적입니다. 구체적인 제한 사항과 정책 적용 범위에 대한 세부 정보는 추후 공식 채널을 통해 안내될 예정입니다. 사용자들은 해당 시점 이후 서비스 운영에 차질이 없도록 GitHub에서 제공하는 관련 공지와 기술 문서를 사전에 확인할 필요가 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-01T21:10:28.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/laravel-rust",
+    "title": "Laravel Rust: A New Rust Web Framework From Laravel",
+    "summary": "Laravel Rust is a new open-source web framework for Rust with routing, models, auth, queues, and Inertia support, compiled into a single binary.\nThe post Laravel Rust: A New Rust Web Framework From La",
+    "aiSummary": "Laravel Rust는 Laravel의 철학을 Rust 생태계에 도입한 새로운 오픈소스 웹 프레임워크입니다.\n\n이 프레임워크는 라우팅, 데이터 모델, 인증, 큐와 같은 필수적인 웹 개발 기능들을 모두 포함하고 있습니다. 특히 Inertia를 지원하여 현대적인 풀스택 개발 경험을 제공합니다.\n\n모든 기능은 하나의 바이너리로 컴파일되어 배포 및 관리가 용이하다는 특징을 가지고 있습니다.",
+    "url": "https://laravel-news.com/laravel-rust?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Paul Redmond",
+    "pubDate": "2026-12-01T20:20:28.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/laravel-converse-agent-kit",
+    "title": "Laravel Converse and Agent Kit for Chat Bots and AI Agents",
+    "summary": "Laravel Converse is a new first-party package for chat bots in Slack, Telegram, GitHub, and web chat. Agent Kit is a starter kit for AI agents.\nThe post Laravel Converse and Agent Kit for Chat Bots an",
+    "aiSummary": "Laravel Converse는 Slack, Telegram, GitHub 및 웹 환경에서 작동하는 챗봇 개발을 지원하는 새로운 퍼스트 파티 패키지입니다. \n\n함께 공개된 Agent Kit는 인공지능 에이전트 개발을 시작하는 개발자들을 위한 스타터 키트 역할을 수행합니다. \n\n이 도구들은 개발자들이 효율적으로 대화형 봇과 AI 에이전트 기능을 구축할 수 있도록 돕습니다.",
+    "url": "https://laravel-news.com/laravel-converse-agent-kit?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Paul Redmond",
+    "pubDate": "2026-12-01T20:18:52.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+    "title": "The GitHub command palette, rebuilt",
+    "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to…",
+    "aiSummary": "GitHub가 5년간의 기능 미리 보기 단계를 마치고 완전히 새롭게 설계된 command palette를 정식으로 출시했습니다.\n\n이번 업데이트를 통해 개발자는 더욱 직관적인 키보드 중심의 탐색과 검색 기능을 경험할 수 있게 되었습니다. \n\n사용자는 이를 통해 GitHub 내에서의 작업 효율성을 높이고 보다 원활한 인터페이스 환경에서 프로젝트를 관리할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-01T20:08:10.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/laravel-reimagined",
+    "title": "Laravel, reimagined",
+    "summary": "Taylor's letter to the community.\nThe post Laravel, reimagined appeared first on Laravel News.\nJoin the Laravel Newsletter to get Laravel articles like this directly in your inbox.",
+    "aiSummary": "Laravel의 창시자인 Taylor Otwell이 커뮤니티를 대상으로 Laravel의 새로운 방향성과 미래에 대한 비전을 담은 서신을 공개했습니다.\n\n이번 발표는 기존 프레임워크의 구조를 재해석하고 발전시키려는 의지를 담고 있으며 커뮤니티 전반에 걸쳐 큰 주목을 받고 있습니다. 상세한 기술적 변화와 구체적인 로드맵은 Laravel News를 통해 확인할 수 있습니다.",
+    "url": "https://laravel-news.com/laravel-reimagined?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Eric L. Barnes",
+    "pubDate": "2026-12-01T19:04:59.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=blog&p=763492",
+    "title": "JetBrains at 26: Our Priorities",
+    "summary": "Why we’re introducing a Voluntary Departure and Support Programme, and what this means for our products and customers. Today we’re introducing a Voluntary Departure and Support Programme that gives el",
+    "aiSummary": "JetBrains가 창립 26주년을 맞아 자발적 퇴사 및 지원 프로그램을 도입합니다. 이는 회사의 우선순위를 재조정하고 조직 효율성을 높이기 위한 전략적 결정입니다.\n\n해당 프로그램은 자격을 갖춘 직원들에게 퇴직금과 지원 패키지를 제공하며 참여 여부는 전적으로 직원의 자율적인 선택에 맡깁니다.\n\n이번 변화가 JetBrains의 주요 제품 개발이나 기존 고객 서비스에 미치는 영향은 없을 것이며 회사는 앞으로도 개발자 도구의 품질과 혁신에 집중할 방침입니다. 향후 지속 가능한 성장을 목표로 제품 로드맵을 유지하며 고객들에게 변함없는 가치를 제공할 계획입니다.",
+    "url": "https://blog.jetbrains.com/blog/2026/12/01/jetbrains-at-26-our-priorities/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Kirill Skrygan",
+    "pubDate": "2026-12-01T18:45:57.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+    "title": "Google Cloud Next 2027 registration is officially open",
+    "summary": "Google Cloud Next is heading back to Mandalay Bay Convention Center on April 13–15, 2027, and registration is live. If you lock in your ticket before January 28, 2027, you can get it for $1,099 USD, a",
+    "aiSummary": "Google Cloud Next 2027 행사의 사전 등록이 공식적으로 시작되었습니다. 이번 행사는 2027년 4월 13일부터 15일까지 라스베이거스의 Mandalay Bay Convention Center에서 개최됩니다. 2027년 1월 28일까지 티켓을 구매하면 1,099 달러의 할인된 가격으로 등록할 수 있으며 숙소 예약 우선권도 제공받을 수 있습니다.\n\n이번 행사에서는 기업의 핵심 과제로 떠오른 agentic transformation을 주제로 하며 실무에 적용 가능한 AI 기술과 최신 클라우드 전략을 다룰 예정입니다. 주요 프로그램으로는 Google Cloud 경영진이 발표하는 기조연설을 비롯해 전문가들의 세션, Gemini와 같은 AI 기술을 직접 경험할 수 있는 Showcase, 실전 코딩 역량을 겨루는 Builder Hub 등이 마련되어 있습니다.\n\n참가자들은 이번 행사를 통해 최신 기술 동향을 파악하고 업계 동료들과 네트워크를 형성하며 자격증 취득과 같은 실질적인 성과를 얻을 수 있습니다. 또한 모든 행사 일정이 종료된 후에는 참가자들을 위한 프라이빗 콘서트인 Next at Night가 진행되어 커뮤니티 간의 교류와 휴식의 시간을 제공할 계획입니다.",
+    "url": "https://cloud.google.com/blog/topics/google-cloud-next/google-cloud-next-27-registration-is-open/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "The Google Cloud Next Team "
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-01T18:30:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-embedding-reranking-now-available-on-aws",
+    "title": "MongoDB Atlas Embedding and Reranking Is Now Available on AWS",
+    "summary": "If your applications run on Amazon Web Services (AWS), your AI retrieval stack can now run there too. Voyage AI by MongoDB models are now available on AWS in public preview through the Embedding and R",
+    "aiSummary": "MongoDB Atlas의 Embedding 및 Reranking API 서비스와 Automated Embedding 기능을 이제 AWS 환경에서 직접 이용할 수 있게 되었습니다. 이를 통해 사용자는 데이터를 저장하는 MongoDB Atlas 클러스터와 동일한 AWS 데이터 평면 내에서 추론 과정을 처리함으로써 인프라 통합성을 높일 수 있습니다.\n\n이번 업데이트로 인해 AWS 인프라를 활용하는 방식은 크게 두 가지로 나뉩니다. 첫째는 AWS 전용 API 키를 사용하여 직접 API를 호출하는 방식이며, 둘째는 Atlas Vector Search의 Automated Embedding 기능을 활성화하여 별도의 관리 포인트 없이 자동으로 인프라를 운영하는 방식입니다. 이를 통해 AWS Marketplace를 통한 결제나 기존 AWS 약정 금액을 활용한 비용 정산이 가능해져 기업의 예산 관리 효율성이 향상됩니다.\n\n특히 조직 차원에서 인프라 정책을 준수해야 하는 경우 Atlas Resource Policies를 통해 특정 클라우드 제공업체로 키 생성을 제한할 수 있습니다. 또한 추론이 실행되는 클라우드 환경을 개별 설정할 수 있으며 기존 애플리케이션 코드의 수정 없이도 설정만으로 인프라 최적화가 가능합니다. 결과적으로 AI 검색 스택을 AWS 생태계 내에 완전히 통합함으로써 보안과 관리 편의성을 동시에 확보하게 되었습니다.",
+    "url": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-embedding-reranking-now-available-on-aws",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-01T18:05:41.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "/blog/upcoming-nextjs-security-release-december-2026",
+    "title": "Upcoming Next.js December Security Release",
+    "summary": "Next.js is preparing a scheduled December security release for December 15, 2026.",
+    "aiSummary": "Next.js는 오는 2026년 12월 15일에 예정된 보안 업데이트를 배포할 계획입니다. 이번 업데이트는 정기적인 보안 패치 차원에서 진행될 예정입니다.",
+    "url": "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026",
+    "category": "프론트엔드",
+    "source": "Next.js Blog",
+    "author": {
+      "name": [
+        "Andrew Imm"
+      ]
+    },
+    "pubDate": "2026-12-01T18:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Next.js",
+      "React"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+    "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+    "summary": "I work on latency-sensitive AI inference services, where understanding why\nrequests slow down matters. CPU utilization is one of the first things I check\nwhen investigating performance issues. But it ",
+    "aiSummary": "Kubernetes 환경에서 성능 문제를 진단할 때 전통적인 CPU 사용량 지표는 프로세스가 CPU를 기다리는 대기 시간을 정확히 반영하지 못한다는 한계가 있습니다. 이러한 문제를 해결하기 위해 Linux 커널의 PSI 기술을 활용하는 것이 효과적입니다. PSI는 작업이 CPU를 사용할 준비가 되었음에도 불구하고 자원 경쟁으로 인해 실제로는 대기하고 있는 시간 비율을 측정합니다.\n\nKubernetes v1.36부터는 kubelet을 통해 PSI 지표가 안정적으로 제공되며, 이를 통해 고부하 상황에서 성능 저하의 근본 원인을 파악할 수 있습니다. 예를 들어, 동일한 CPU 사용률을 보이더라도 PSI 지표를 확인하면 실제 자원 경쟁이 발생하는 상황인지, 아니면 CPU 제한 설정으로 인한 스로틀링 상황인지를 명확히 구분할 수 있습니다.\n\n성능 분석 시 CPU 사용량이 높으면서 PSI가 낮다면 자원이 적절히 활용되고 있는 상태로 판단할 수 있습니다. 반면, CPU 사용량이 높고 PSI도 높다면 노드 내 자원 경쟁이 발생하고 있는 것이므로 스케줄링이나 리소스 할당을 재검토해야 합니다. 또한, 전체적인 CPU 사용량이 낮음에도 불구하고 PSI가 높게 나타난다면 해당 Pod에 설정된 CPU 제한에 따른 스로틀링이 원인일 가능성이 크므로 스로틀링 카운터를 확인해야 합니다. 결론적으로, 지연 시간에 민감한 AI 추론 서비스와 같은 환경에서는 CPU 사용량뿐만 아니라 PSI 지표를 함께 모니터링하여 복합적인 성능 병목 현상을 진단하는 것이 필수적입니다.",
+    "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-01T18:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
+    "id": "6ddbba8d80cf5717e08c98c0a5c1063fa7122015",
+    "title": "AWS builds for more ambitious agents",
+    "summary": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
+    "aiSummary": "AWS는 최근 개최된 re:Invent 행사에서 더욱 야심 찬 AI 에이전트 구축을 지원하기 위한 신규 서비스와 기술을 발표했습니다. \n\n우선 새로운 에이전트 프레임워크인 Amazon Ergo와 AWS Greenlight를 공개하며 고객이 AI 에이전트를 대규모로 원활하게 운영할 수 있는 환경을 마련했습니다.\n\n또한 향상된 성능의 Bedrock 기능과 함께 차세대 칩셋인 Graviton5, 그리고 고성능 컴퓨팅을 위한 Trainium의 새로운 역량을 선보였습니다. 이를 통해 고객은 AI 에이전트 운영 시 필요한 품질과 비용 효율성, 그리고 정밀한 제어 능력을 동시에 확보할 수 있게 되었습니다.",
+    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
+    "category": "클라우드 & 인프라",
+    "source": "AWS News Blog",
+    "author": "Dr. Matt Wood",
+    "pubDate": "2026-12-01T17:52:24.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "AWS",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "Dec 01, 2026\n                \n                \n                  |\n                \n              \n\n\n            \n            \n              \n                Our new open model predicts how human cell",
+    "aiSummary": "Google DeepMind는 인간 세포의 치료 반응을 예측하는 오픈 파운데이션 모델인 CellGemma를 공개했습니다. 이 모델은 Gemma 4 E4B 아키텍처를 기반으로 설계되어 고가의 클라우드 인프라 없이도 일반 워크스테이션 GPU에서 효율적으로 대규모 가상 스크리닝을 수행할 수 있습니다.\n\nCellGemma는 5억 6,400만 개 이상의 세포 상태를 학습하여 화학 약물, 사이토카인, CRISPR 유전자 교정, 그리고 실제 환자 유래 치료 데이터에 대한 세포 반응을 예측합니다. 특히 유전자를 개별 토큰으로 처리하는 고유한 어휘 체계와 생물학적 맥락 분석 기능을 통해, 기존 모델보다 훨씬 정밀하게 치료 특이적인 유전자 활성 변화를 포착합니다.\n\n실제 연구 협력을 통해 CellGemma는 CAR T 면역 항암제에 내성을 가진 종양 세포를 치료하는 데 성공했습니다. 연구진은 가상 시뮬레이션을 통해 종양 세포의 항원 발현을 높이는 약물을 선별했고, 이를 실험실 환경에서 검증하여 CAR T 세포가 내성 암세포를 효과적으로 제거할 수 있음을 확인했습니다.\n\nGoogle DeepMind는 CellGemma를 Apache 2.0 라이선스로 공개하여 전 세계 연구자들이 치료 저항성 문제를 해결하고 신약 후보 물질을 탐색하는 데 활용할 수 있도록 지원합니다. 관련 모델 가중치와 코드는 Hugging Face, Google Colab, Google AI Studio 등을 통해 이용 가능합니다.",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-01T17:01:46.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+    "title": "Process your PDFs for scalable search and analytics with BigQuery document AI",
+    "summary": "You can now build an end-to-end retrieval-augmented generation and document analytics pipeline over complex PDFs and documents in BigQuery using standard SQL. By combining layout-aware document parsin",
+    "aiSummary": "BigQuery는 복잡한 PDF 및 문서를 효율적으로 분석하고 활용할 수 있도록 두 가지 핵심 함수인 AI.CHUNK_DOCUMENT와 AI.PARSE_DOCUMENT를 정식 출시하였습니다. 이를 통해 사용자는 외부 파이프라인 구축 없이 표준 GoogleSQL을 사용하여 비정형 문서를 구조화하고, 검색 및 분석 가능한 상태로 변환할 수 있습니다.\n\nAI.CHUNK_DOCUMENT는 문서의 제목, 표, 단락 등 레이아웃을 인식하여 의미론적으로 일관된 덩어리로 분할합니다. 이는 기존의 단순 텍스트 분할 방식에서 발생하는 문맥 끊김 문제를 해결하며, 검색 증강 생성(RAG) 파이프라인 구축에 최적화되어 있습니다. 반면 AI.PARSE_DOCUMENT는 문서 내 모든 요소를 JSON 구조로 추출하며, 특히 복잡한 표를 HTML 형식으로 변환하여 데이터의 정밀한 제어와 추출이 가능하게 합니다.\n\n이러한 기능들은 BigQuery의 분산 실행 엔진을 활용하여 수백만 개의 대규모 문서를 처리할 수 있도록 확장성을 제공합니다. 사용자는 Google Cloud Storage의 경로를 직접 입력하여 데이터를 불러올 수 있으며, AI.EMBED를 통한 자동 임베딩 생성과 AI.SEARCH를 활용한 시맨틱 검색을 결합하여 복잡한 데이터 분석을 수행할 수 있습니다.\n\n특히 이번 업데이트는 비정형 데이터와 기존의 정형 데이터를 하나의 쿼리 안에서 결합할 수 있다는 점에서 강력한 이점을 가집니다. 별도의 인프라 관리나 유휴 비용 없이, SQL 기반의 파이프라인만으로 문서 분석부터 구조적 데이터 결합까지 전체 RAG 워크플로우를 효율적으로 자동화할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Joe Malone"
+      ],
+      "title": [
+        "Product Manager, BigQuery"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-01T17:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+    "title": "From borderless data to borderless context: context engineering for cross-cloud agents",
+    "summary": "In our previous post, Cross-cloud conversational analytics made simple with open standards, we showed how Google Cloud's borderless Lakehouse lets you query Snowflake, Databricks and AWS Glue data in ",
+    "aiSummary": "Google Cloud의 borderless Lakehouse를 활용하여 Snowflake와 Databricks에 분산된 데이터를 BigQuery에서 직접 쿼리하는 환경에서, AI 에이전트가 비즈니스 맥락을 올바르게 이해하고 활용할 수 있도록 하는 Context Engineering 기법을 소개합니다.\n\n기업 내 각 부서가 사용하는 툴에 따라 핵심 지표의 정의가 다를 경우, 단순 데이터 연결만으로는 AI 에이전트가 잘못된 해석을 내릴 위험이 있습니다. 이를 해결하기 위해 Knowledge Catalog를 사용하여 각 시스템의 시맨틱 모델과 메트릭 정의를 통합하고, Context set을 구성하여 서로 다른 데이터 소스 간의 관계를 정의합니다.\n\nKnowledge Catalog는 Snowflake의 시맨틱 뷰와 Databricks의 메트릭 뷰를 가져와 공식, 설명, 관계 정보를 관리하며, Gemini Enterprise와 연동됩니다. Gemini Enterprise는 쿼리 수행 전 Knowledge Catalog를 조회하여 데이터의 물리적 구조뿐만 아니라 해당 기업이 정의한 비즈니스 규칙을 참조합니다.\n\n실제 테스트 결과, 맥락 정보가 없는 상태의 Gemini Enterprise는 매출 정의를 임의로 추측하여 오류를 범했지만, Knowledge Catalog를 통해 맥락을 제공받았을 때는 Finance 팀의 매출 정의와 Marketing 팀의 로열티 티어 기준을 정확히 반영하여 올바른 분석 결과를 도출하였습니다.\n\n추가적인 권장 사항으로 쿼리의 결정론적 처리를 위해 BigQuery 메저를 활용하거나, 재무 달력 및 시스템 간 진실 공급원과 같은 비즈니스 규칙을 Context set 문서에 상세히 기술할 수 있습니다. 또한, 사용자별 자격 증명 기반의 검색을 통해 데이터 접근 권한을 보안성 있게 관리하는 것이 중요합니다.",
+    "url": "https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Praveen Kumar"
+      ],
+      "title": [
+        "Customer Engineer, Data & AI"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-01T17:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
+    "title": "Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)",
+    "summary": "Since we first introduced AI.AGG() in Preview, data teams have used it to synthesize millions of rows of unstructured text and multimodal data directly in SQL, from distilling product feedback to inve",
+    "aiSummary": "BigQuery의 AI.AGG() 함수가 정식 출시(GA)되었습니다. 이 기능은 SQL 환경 내에서 비정형 데이터나 멀티모달 데이터를 Gemini 모델을 활용해 요약하고 분석할 수 있게 해줍니다.\n\n가장 큰 변화는 새로운 output_schema 매개변수의 추가입니다. 기존에는 요약 결과가 자유로운 형식의 텍스트로 반환되었으나, 이제는 사용자가 정의한 스키마에 따라 텍스트, 숫자, 불리언, 리스트 등 구조화된 데이터 형태로 결과를 받을 수 있습니다. 이를 통해 자동화된 데이터 파이프라인 구축이나 BI 대시보드 연동이 훨씬 용이해졌습니다.\n\n주요 활용 사례로는 버그 리포트의 자동 중복 제거, 고객 피드백의 카테고리별 감성 분석, AI 챗봇 품질 모니터링, 로그 기반의 사고 분석, 이커머스 재고 관리 등이 있습니다.\n\n성공적인 구현을 위해 구글은 네 가지 모범 사례를 제안합니다. 필수 항목에는 NOT NULL을 지정하여 누락을 방지하고, 프롬프트 내에 출력 예시를 포함하며, 필드별 서식 규칙은 스키마 설명에 명시하여 프롬프트를 간결하게 유지하는 것이 좋습니다. 또한 토큰 제한을 고려하여 리스트 추출 시 개수를 지정하는 것이 권장됩니다.\n\n사용자는 이제 토큰 기반의 비용 관리 제어 기능을 통해 예측 가능한 비용으로 프로덕션 수준의 의미론적 집계 파이프라인을 운영할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Thomas Anchor"
+      ],
+      "title": [
+        "Software Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-01T17:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
+    "title": "Customers cite 319% ROI with Gemini in Google Security Operations",
+    "summary": "The most time-consuming part of a security investigation usually happens before anyone makes a decision. Analysts look up indicators, jump between the SIEM, EDR, and cloud consoles to piece together w",
+    "aiSummary": "Google Security Operations에 통합된 Gemini가 보안 운영 센터인 SOC의 업무 효율성을 혁신하며 기업들에 319%의 3년 투자 수익률을 안겨주고 있습니다. IDC의 조사에 따르면 보안 분석가들은 Gemini를 통해 사건 조사 업무를 48% 더 효율적으로 수행하며, 이는 38%의 팀 전체 업무 효율 향상과 함께 인력 채용 절감 효과로 이어지고 있습니다. 특히 초기 분석과 사례 요약 기능을 통해 주니어 분석가들도 고숙련 업무를 처리할 수 있게 되어 조직 전체의 역량이 상향 평준화되는 결과를 보입니다.\n\nOmdia의 기술 검증 보고서는 Threat Hunt agent, Detection Engineering agent, Parser Extension agent 등 3가지 핵심 에이전트의 성과를 집중 조명했습니다. 이들 에이전트는 기존에 수일이 소요되던 위협 헌팅, 탐지 규칙 생성, 로그 파싱 작업을 30분 내외로 단축하는 놀라운 속도를 보여주었습니다. 특히 전문 분석가가 투입되던 복잡한 위협 헌팅 과정을 자동화함으로써 고숙련 인력의 업무 부담을 크게 덜어줍니다.\n\n성공적인 도입을 위해 보고서는 네 가지 핵심 조건을 제시합니다. 첫째, 데이터 통합 및 정규화를 최우선으로 실행해야 하며, 둘째, 에이전트 기능을 분석가의 기존 워크플로우 내에 직접 통합해야 합니다. 셋째, AI가 수행한 1차 분석 결과는 반드시 사람이 검토하고 최종 판단을 내려야 하며, 넷째, 도입 전후의 업무 처리 시간과 탐지 커버리지 등 성과 지표를 체계적으로 기록하여 가치를 증명해야 합니다. 결과적으로 Gemini는 보안 인력의 증원 없이도 보안 환경 변화에 유연하게 대응할 수 있는 기반을 제공합니다.",
+    "url": "https://cloud.google.com/blog/products/identity-security/customers-cite-319-percent-roi-with-gemini-in-google-security-operations/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Nolan Karpinski"
+      ],
+      "title": [
+        "Group Product Manager"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-01T17:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+    "aiSummary": "Google Antigravity가 과학 문헌을 데이터셋과 검증된 원고로 변환하는 새로운 과학 문헌 맞춤화 기능을 도입합니다. 이 기술은 방대한 과학 데이터를 정밀하게 큐레이션하고 논문 내 인용 정보를 철저히 검증하여 연구의 정확성을 높이는 데 초점을 맞춥니다. 연구자들은 이 기능을 통해 수집된 자료를 구조화된 데이터 형태로 활용할 수 있으며, 연구 결과의 신뢰성을 확보하는 과정을 자동화할 수 있습니다.",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-01T16:58:29.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=763422",
+    "title": "Compose Multiplatform 1.13.0 Released",
+    "summary": "Compose Multiplatform 1.13.0 is now available, bringing improvements to the iOS, web, and desktop development experience. Read on for the highlights: Want the complete picture? Check out What’s new in",
+    "aiSummary": "Compose Multiplatform 1.13.0 버전이 공식 출시되었습니다. 이번 업데이트는 iOS와 웹, 그리고 데스크톱 개발 경험을 개선하는 데 중점을 두었습니다.\n\n특히 SwiftUI 및 UIKit 내에 포함된 Compose 뷰에 대해 콘텐츠 기반의 크기 조정 기능을 지원합니다. 개발자들은 상세한 변경 사항을 확인하기 위해 공식 블로그의 What’s new in Compose Multiplatform 1.13.0 게시물이나 GitHub의 릴리스 노트를 참고할 수 있습니다.",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-1-13-0/",
+    "category": "프로그래밍 언어",
+    "source": "Kotlin Blog",
+    "author": "Elvira Mustafina",
+    "pubDate": "2026-12-01T16:35:53.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Kotlin",
+      "Android"
+    ]
+  },
+  {
+    "id": "e087561219f1e2654bc09dda850bd02364b0229a",
+    "title": "AWS is making a higher standard of security possible",
+    "summary": "At AWS re:Invent, AWS expanded AWS Continuum with new capabilities for software supply chain, threats, and agents, launched AWS Assurance, and added AWS WAF and Certificate Manager features, helping s",
+    "aiSummary": "AWS는 re:Invent를 통해 AWS Continuum의 기능을 소프트웨어 공급망, 위협 탐지, 그리고 에이전트 분야까지 확장하며 보안 역량을 강화했습니다.\n\n새롭게 도입된 AWS Assurance와 AWS WAF 및 Certificate Manager의 업데이트는 보안팀이 AI 기술을 활용하여 더욱 높은 수준의 보안 체계를 구축할 수 있도록 지원합니다.\n\n이번 발표는 클라우드 환경에서 발생할 수 있는 복합적인 위협에 효과적으로 대응하고, 더욱 자동화된 보안 표준을 정립하는 데 초점을 맞추고 있습니다.",
+    "url": "https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/",
+    "category": "클라우드 & 인프라",
+    "source": "AWS News Blog",
+    "author": "Dr. Matt Wood",
+    "pubDate": "2026-12-01T16:32:44.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "AWS",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/product-release-announcements/introducing-atlas-managed-mcp-vercel-talk-to-your-data-without-leaving-vercel",
+    "title": "Introducing MongoDB Atlas Managed MCP for Vercel: Talk to Your Atlas Data Without Leaving Vercel",
+    "summary": "Last September, we announced that MongoDB Atlas was available in the Vercel Marketplace as a native integration. Developers could create an Atlas cluster from the Vercel dashboard, with billing throug",
+    "aiSummary": "MongoDB는 Vercel 사용자가 플랫폼을 벗어나지 않고도 데이터를 관리할 수 있도록 MongoDB Atlas Managed MCP Server를 Vercel의 Agent Tools와 v0에 통합했습니다. 이 기능을 통해 개발자는 자연어를 사용하여 MongoDB Atlas 클러스터의 데이터를 조회하고 수정하며 관리할 수 있습니다.\n\n이번 통합은 Vercel 환경 내에서 직접 MCP 서버를 호스팅하므로 별도의 설치나 패치 과정이 필요하지 않습니다. 또한 Vercel 통합을 통해 인증이 자동으로 처리되므로 사용자가 직접 연결 문자열을 관리할 필요가 없으며, 선택한 클러스터 컨텍스트 내에서 즉시 작업이 가능합니다.\n\nAI 에이전트는 데이터 조회와 집계는 물론 문서 삽입 및 수정, 인덱스 관리, 클러스터 리소스 제어, 성능 튜닝, 벡터 인덱스 생성 등의 다양한 작업을 수행할 수 있습니다. \n\n보안을 위해 모든 대화는 기본적으로 읽기 전용 모드로 시작하며, 데이터 수정을 위해서는 사용자가 직접 설정을 변경해야 합니다. 또한 모든 작업 권한은 사용자의 Vercel 역할에 따라 제한되므로 안전한 데이터 관리가 가능합니다. 이 기능은 Vercel Pro 및 Enterprise 플랜 사용자라면 MongoDB Atlas 통합을 설치한 후 즉시 사용할 수 있습니다.",
+    "url": "https://www.mongodb.com/company/blog/product-release-announcements/introducing-atlas-managed-mcp-vercel-talk-to-your-data-without-leaving-vercel",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-01T15:00:02.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://www.docker.com/?p=96491",
+    "title": "Announcing Docker VMM GA",
+    "summary": "Docker VMM is now generally available in Docker Desktop 4.101 for macOS, Windows (x86), and Linux, with faster file access and memory returned after jobs.",
+    "aiSummary": "Docker Desktop 4.101 버전에서 Docker VMM이 정식 출시되었습니다.\n\n이번 업데이트는 macOS, Windows x86, Linux 환경을 모두 지원합니다. 기존 방식 대비 더욱 빠른 파일 접근 속도를 제공하며, 작업 완료 후 사용하지 않는 메모리를 시스템에 효율적으로 반환하는 기능이 개선되었습니다.",
+    "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "Docker Blog",
+    "author": "Colin Hemmings",
+    "pubDate": "2026-12-01T14:07:23.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Docker",
+      "Infra"
+    ]
+  },
+  {
+    "id": "https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/",
+    "title": "Welcome Our Executive Director",
+    "summary": "We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director.\nPaola brings more than 19 years of experience in nonprofit fundraising, international economic ",
+    "aiSummary": "Django Software Foundation이 Paola Ferrario를 초대 Executive Director로 임명하였습니다. 지난 19년간 비영리 단체 모금, 국제 경제 개발, 파트너십 분야에서 쌓아온 폭넓은 경험을 바탕으로 앞으로 Django의 지속 가능성을 높이기 위한 자원 확보와 커뮤니티 기여자 지원 업무를 총괄할 예정입니다.\n\nPaola Ferrario는 Floating Museum의 개발 이사직을 역임했으며 AgTech 액셀러레이터 설립 및 여러 국제기구에서의 통역 활동 등 다채로운 이력을 보유하고 있습니다. 특히 6개 국어를 구사하는 능력을 활용하여 글로벌 커뮤니티인 Django 내에서 문화적, 언어적 장벽을 넘어선 소통을 이끌어낼 것으로 기대됩니다.\n\n이번 채용은 지난 2년간 Django Software Foundation 이사회가 추진해 온 핵심 과제로 Caktus Group, Lincoln Loop, Six Feet Up, Cuttlesoft, OddBird, Two Rock Software, Read the Docs 등 여러 기업과 후원자들의 적극적인 지원을 통해 성사되었습니다. 향후 Paola Ferrario는 Django 기반 기업 및 커뮤니티와의 협력을 강화하며 재단 운영을 주도할 계획입니다.",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director/",
+    "category": "백엔드",
+    "source": "Django Weblog",
+    "author": "Jeff Triplett and the DSF Board",
+    "pubDate": "2026-12-01T14:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Django",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=air&p=763252",
+    "title": "Control Agents in JetBrains IDEs Right From Your Phone",
+    "summary": "Air, the agentic layer for JetBrains IDEs, is now available as a handy mobile app for both iOS and Android. The app connects to the Air plugin in your JetBrains IDE, so you can start an agent, walk aw",
+    "aiSummary": "JetBrains IDE용 에이전트 레이어인 Air가 iOS와 Android용 모바일 애플리케이션으로 출시되었습니다. \n\n사용자는 이 모바일 앱을 JetBrains IDE에 설치된 Air 플러그인과 연동하여 외부에서도 에이전트 작업을 제어할 수 있습니다. 이를 통해 책상을 떠나 있는 상황에서도 에이전트가 추가적인 입력이나 승인을 요청할 때 스마트폰을 통해 즉각적으로 대응하며 업무를 이어갈 수 있습니다.",
+    "url": "https://blog.jetbrains.com/air/2026/12/air-mobile-app/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Vladimir Gromozdin",
+    "pubDate": "2026-12-01T11:30:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.5.21",
     "title": "1.5.21",
     "summary": "Added mouse support to /diff and the full-screen diff opened with f from file-edit confirmation prompts: click tabs, files, commits, lines, or fold dividers, scroll lists and diffs with the wheel or b",
@@ -14,6 +565,52 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://inside.java/2026/12/01/devoxxbelgium-java-next/",
+    "title": "Java Next - From Valhalla to Leyden, from Babylon to Panama, from Amber to Detroit",
+    "summary": "(Recorded at Devoxx Belgium 2026 (https://www.devoxx.com/event/devoxx-belgium-2026) - for more, check our Devoxx Belgium 2026 playlist (https://www.youtube.com/playlist?list=PLDH5XPPpzxzc).)\n\t\t\tJava's",
+    "aiSummary": "Java의 현재와 미래를 이끌어가는 주요 프로젝트들은 언어의 효율성과 확장성을 지속적으로 향상하고 있습니다.\n\nProject Valhalla는 Java 타입 시스템의 구조적 개선을 목표로 하며, Project Leyden은 애플리케이션의 시작 및 예열 시간을 단축하는 데 집중합니다.\n\nProject Babylon은 Java를 외부 프로그래밍 모델 및 하드웨어로 확장하며, Project Panama는 Java와 네이티브 코드 간의 원활한 상호작용을 지원합니다.\n\nProject Amber는 언어의 표현력을 높여 현대적인 개발 환경에 대응하고, Project Loom은 효율적이고 구조화된 동시성 처리를 가능하게 합니다.\n\n새롭게 언급된 Project Detroit는 Python 및 JavaScript와의 간편한 상호 운용성을 제공할 계획입니다. 이러한 프로젝트들은 향후 몇 년간 Java가 진화하는 핵심 동력이 될 것입니다.",
+    "url": "https://inside.java/2026/12/01/devoxxbelgium-java-next/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Nicolai Parlog",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
+    "id": "https://svelte.dev/blog/whats-new-in-svelte-december-2026",
+    "title": "What’s new in Svelte: December and November 2026",
+    "summary": "I was busy and totally forgot to write November’s newsletter! But don’t you worry... This month’s post will cover two months’ worth of updates 😎 The biggest news came out of Svelte Summit in Ljubljan",
+    "aiSummary": "Svelte 커뮤니티는 10주년을 맞아 Svelte Summit을 개최하고 주요 성과를 공유했습니다. 이번 업데이트에는 SvelteKit 3 이후 출시된 기능들과 다양한 도구의 개선 사항이 포함되어 있습니다.\n\nSvelte는 개발 시간 컴포넌트 메타데이터 지원 강화와 비동기 모드의 신뢰성 개선을 진행했습니다. 특히 실험적 기능으로 커스텀 렌더러 API를 제공하여 네이티브 앱, 터미널 UI, PDF 렌더링 등이 가능해졌습니다.\n\nSvelteKit은 새로운 공식 어댑터인 adapter-bun을 출시하여 독립형 Bun 서버 구축을 지원하며, CSP 보안 강화, 서버 트레이싱 추적 기능 개선, Vite DevTools 도킹 지원 등을 추가했습니다. Cloudflare 어댑터는 Cloudflare Pages 지원을 중단하고 Workers 기반의 배포로 전환하는 등 주요 변경 사항이 적용되었습니다.\n\nCLI와 DevTools 부문에서는 sv add-on 기능을 통해 개발 환경 설정을 자동화하고, Vite DevTools를 공식 애드온으로 채택하여 성능 모니터링과 컴포넌트 추적을 간소화했습니다. 또한 ai-tools를 통해 다양한 에이전트와 연동할 수 있는 기능을 확장했습니다.\n\n커뮤니티에서는 mdsvex 1.0 정식 출시를 비롯하여 Music, 생산성 도구, 개발 유틸리티 등 Svelte를 활용한 다양한 애플리케이션과 라이브러리가 꾸준히 등장하고 있습니다. 상세한 기술적 수정 사항과 성과물은 공식 CHANGELOG 및 Svelte Summit 발표 자료를 통해 확인할 수 있습니다.",
+    "url": "https://svelte.dev/blog/whats-new-in-svelte-december-2026",
+    "category": "프론트엔드",
+    "source": "Svelte Blog",
+    "author": "Dani Sandoval",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "Svelte"
+    ]
+  },
+  {
+    "id": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+    "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+    "summary": "Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model.\nRead the full article",
+    "aiSummary": "GitHub Copilot이 새로운 통합 인라인 코드 편집 모델을 공개하며 관련 기술 보고서를 발표했습니다. 이번 보고서에는 해당 모델의 학습 과정과 성능 평가 방법 그리고 편집기 설계 방식에 대한 상세한 내용이 담겨 있습니다. 개발자는 이 기술 문서를 통해 GitHub Copilot이 코드를 제안하고 편집하는 새로운 메커니즘의 기반 기술을 확인할 수 있습니다.",
+    "url": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+    "category": "IDE & 개발 도구",
+    "source": "VS Code",
+    "author": "Julia Gong, Ben Liggett, Shengjie Ma, Ulugbek Abdullaev, Zhehui Liao",
+    "pubDate": "2026-12-01T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T13:08:51.800Z",
+    "tags": [
+      "VS Code",
+      "Editor"
     ]
   },
   {
@@ -768,344 +1365,6 @@
       "NestJS",
       "Node.js",
       "TS"
-    ]
-  },
-  {
-    "id": "https://blog.jetbrains.com/?post_type=qodana&p=760429",
-    "title": "Qodana 2026.3 Release: What’s New",
-    "summary": "Qodana 2026.3 release brings Dart and Flutter projects into Qodana, so you can review code analysis findings together with your team. Baseline matching is now more accurate: In targeted validation acr",
-    "aiSummary": "Qodana 2026.3 버전이 출시되면서 Dart와 Flutter 프로젝트에 대한 코드 분석 지원이 추가되어 팀 단위의 협업 효율이 향상되었습니다.\n\nBaseline matching 기능이 대폭 개선되어 기존 파일의 이동, 이름 변경, 리팩토링이 발생하더라도 동일한 문제를 인식하는 정확도가 기존 45퍼센트에서 90퍼센트로 크게 향상되었습니다.\n\n이번 업데이트를 통해 개발자들은 코드 품질 관리 과정에서 더욱 정확하고 신뢰할 수 있는 분석 결과를 확인할 수 있게 되었습니다.",
-    "url": "https://blog.jetbrains.com/qodana/2026/11/qodana-2026-3-release/",
-    "category": "IDE & 개발 도구",
-    "source": "JetBrains Blog",
-    "author": "Efim Samoylov",
-    "pubDate": "2026-11-25T12:02:33.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "JetBrains",
-      "IDE"
-    ]
-  },
-  {
-    "id": "https://blog.jetbrains.com/?post_type=youtrack&p=750190",
-    "title": "YouTrack Adds More Ways to Use AI on Your Terms",
-    "summary": "YouTrack 2026.3 introduces Ask YouTrack, a new built-in agentic AI chat, where you can ask questions in natural language and take action on tasks, tickets, and articles. You can connect your preferred",
-    "aiSummary": "YouTrack 2026.3 업데이트를 통해 새로운 AI 에이전트 서비스인 Ask YouTrack이 도입되었습니다. 사용자는 자연어로 질문을 던져 작업이나 티켓, 문서와 관련된 구체적인 업무를 처리할 수 있습니다.\n\n이번 업데이트의 핵심은 사용자 정의 모델을 연결할 수 있는 유연성에 있습니다. 사용자가 선호하는 AI 모델을 직접 선택하여 사용할 수 있으며 관리자는 사용자별로 토큰 사용량을 모니터링하여 효율적인 관리가 가능합니다. 이를 통해 기업은 보안과 비용 효율성을 고려하면서도 업무 자동화 수준을 높일 수 있습니다.",
-    "url": "https://blog.jetbrains.com/youtrack/2026/11/youtrack-adds-more-ways-to-use-ai-on-your-terms/",
-    "category": "IDE & 개발 도구",
-    "source": "JetBrains Blog",
-    "author": "Elena Pishkova",
-    "pubDate": "2026-11-25T11:56:27.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "JetBrains",
-      "IDE"
-    ]
-  },
-  {
-    "id": "https://www.php.net/archive/2026.php#2026-11-25-1",
-    "title": "Laracon EU 2027",
-    "summary": "Laracon EU 2027 brings together PHP and Laravel developers from around the world in Amsterdam, the Netherlands, from April 5–7, 2027.\n\n     The conference features two days of inspiring talks and a de",
-    "aiSummary": "Laracon EU 2027 행사가 2027년 4월 5일부터 7일까지 네덜란드 암스테르담에서 개최됩니다. 전 세계의 PHP 및 Laravel 개발자들이 모이는 이번 행사는 이틀간의 기술 발표 세션과 하루의 전용 워크샵으로 구성됩니다.\n\n주요 다루는 주제는 Laravel, 현대적인 PHP 개발, 소프트웨어 아키텍처, 인공지능, 성능 최적화, 테스팅 및 실제 애플리케이션 구축입니다. 경력 수준에 관계없이 모든 개발자가 업계 전문가로부터 기술을 배우고 새로운 트렌드를 파악하며 글로벌 커뮤니티와 교류할 수 있는 기회를 제공합니다. 티켓 예매와 상세 정보는 공식 웹사이트인 https://laracon.eu/에서 확인할 수 있습니다.",
-    "url": "https://www.php.net/conferences/index.php#2026-11-25-1",
-    "category": "프로그래밍 언어",
-    "source": "PHP News",
-    "author": "PHP News",
-    "pubDate": "2026-11-25T11:18:19.000Z",
-    "fetchedAt": "2026-11-27T05:09:42.308Z",
-    "tags": [
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://blog.jetbrains.com/?post_type=ai&p=758354",
-    "title": "Mellum2.1 Instruct Is Out, Bringing Faster Answers for Coding Agents",
-    "summary": "The faster sibling of Mellum2.1 Thinking, built for sub-agents, tool loops, and chat. In October, we released Mellum2.1 Thinking, an open 12B mixture-of-experts model with 2.5B active parameters, trai",
-    "aiSummary": "Mellum2.1 Instruct가 새롭게 출시되었습니다. 이 모델은 지난 10월 공개된 Mellum2.1 Thinking의 형제 모델로, 코딩 에이전트 환경에서 더욱 빠른 응답 속도를 제공하기 위해 개발되었습니다.\n\nMellum2.1 Instruct는 기존의 12B 파라미터 기반 Mixture-of-experts 구조와 2.5B의 활성 파라미터 설계를 그대로 유지하고 있습니다. 서브 에이전트 작업이나 툴 루프, 일반적인 대화형 인터페이스에서 효율적으로 작동하도록 최적화된 것이 특징입니다.\n\n동일한 아키텍처를 기반으로 학습되어 코딩 작업을 수행하는 환경에서 기존 모델보다 즉각적인 반응성을 보여줍니다. 이를 통해 개발자는 복잡한 추론 과정보다 빠른 처리 속도가 요구되는 상황에서 더욱 유연하게 모델을 활용할 수 있습니다.",
-    "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/",
-    "category": "IDE & 개발 도구",
-    "source": "JetBrains Blog",
-    "author": "Gleb Ingman",
-    "pubDate": "2026-11-25T11:00:00.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "JetBrains",
-      "IDE"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v11.2.12",
-    "title": "v11.2.12",
-    "summary": "What's changed\n@nestjs/platform-fastify\n\nfix(deps): update dependency @fastify/middie to v9.3.8 — #18687, by @anthgrim; a request target that is neither origin-form nor an http(s) absolute-form URL, a",
-    "aiSummary": "NestJS의 @nestjs/platform-fastify 버전 11.2.12가 출시되었습니다.\n\n이번 업데이트에서는 @fastify/middie 의존성을 v9.3.8 및 v9.3.9로 업데이트하여 주요 버그들을 수정하였습니다. 우선 유효하지 않은 형식의 URL이 요청될 경우 기존의 404 처리 대신 400 에러를 반환하도록 변경되었습니다. 또한, Nest 미들웨어와 동일하게 Fastify 플러그인에 미들웨어를 추가하는 방식이 개선되었습니다.\n\n기술적인 환경 요구사항도 변경되었습니다. @fastify/middie 9.3.7 버전 이후부터는 path-to-regexp 9를 ES 모듈 방식으로 불러오기 때문에, 이번 업데이트를 사용하려면 Node.js 20.19 이상 또는 22.12 이상의 버전이 필수적으로 요구됩니다. 이전 버전의 Node.js를 사용할 경우 ERR_REQUIRE_ESM 오류가 발생하므로 주의가 필요합니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v11.2.12",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-11-25T08:40:38.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v12.6.1",
-    "title": "v12.6.1",
-    "summary": "v12.6.1 (2026-11-25)\nNotable changes\nNew features\nRabbitMQ server: nackOnInternalError (false by default). With noAck: false, the message of a handler that fails with an internal error (an exception o",
-    "aiSummary": "NestJS 프레임워크의 v12.6.1 버전 업데이트가 발표되었습니다. 이번 버전에서는 주요 기능 추가와 함께 다양한 버그 수정 및 동작 개선이 이루어졌습니다.\n\n마이크로서비스 분야에서는 RabbitMQ 서버에 nackOnInternalError 옵션이 추가되었습니다. 이를 통해 내부 오류 발생 시 메시지를 재요청 없이 부정 응답 처리하여 데드 레터 큐로 보낼 수 있게 되었습니다. 또한 RabbitMQ fanout 설정과 NATS 헤더 처리, 다양한 클라이언트의 연결 종료 시 상태 관리 등이 개선되었습니다.\n\n공통 기능과 관련해서는 ParseDatePipe의 날짜 검증 규칙이 강화되어 형식에 맞지 않는 날짜 입력을 더 엄격하게 거부합니다. ParseEnumPipe는 수치형보다 정확한 일치값을 우선하며, ConsoleLogger는 URL 내의 민감한 정보나 헤더, FormData 등을 마스킹하여 로그 보안을 강화하였습니다. 또한 applyDecorators를 통한 데코레이터 합성 동작이 TypeScript 표준과 동일하게 변경되었습니다.\n\n플랫폼별 변화로는 @nestjs/platform-express에서 프로토타입 오염 공격을 방지하기 위한 필드명 검증이 강화되었으며, @nestjs/platform-fastify의 업로드 제한 설정 오류 수정 및 미들웨어 처리 방식이 개선되었습니다. 또한 여러 소켓 통신 및 서버 설정에서 발생하던 예외 처리 누락과 비정상적인 종료 로직들이 안정화되었습니다.\n\n전반적으로 이번 v12.6.1은 보안 강화와 예외 처리의 엄격함을 높이는 데 중점을 두고 있습니다. 구체적인 변경 사항과 커밋 정보는 공식 문서를 통해 확인할 수 있습니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v12.6.1",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-11-25T08:37:29.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/1237979735/1.5.17",
-    "title": "1.5.17",
-    "summary": "Added mouse cursor placement and text selection inside the prompt box in the full screen (altscreen) rendering mode: click to move the cursor, or drag and double-click (and double-click-drag by word) ",
-    "aiSummary": "이번 업데이트 1.5.17 버전에서는 인터페이스 개선과 함께 안정성 강화에 초점을 맞추었습니다.\n\n전체 화면 모드에서 프롬프트 박스 내 마우스 커서 위치 지정과 텍스트 선택 기능이 추가되었습니다. 클릭이나 드래그를 통한 텍스트 강조, 복사, 잘라내기 등이 가능해졌으며, Vim 모드 사용 시 마우스 선택 동작이 Visual 모드와 연동되도록 개선되었습니다.\n\n백그라운드 쉘 명령 추적 방식을 효율화하여 CLI가 장시간 실행되는 명령을 더욱 정확하게 감지하도록 변경하였습니다. Orchestrator 기능에서는 Planner와 Executor에 동일한 모델과 Effort 수준을 선택할 경우 단일 에이전트 모드로 직접 실행하여 문맥 창 활용도를 높였습니다. 또한, 24시간 이상 남은 할당량 갱신 시간을 일, 시간, 분 단위로 직관적으로 표시하도록 하였습니다.\n\nMCP 서버 인증 체계를 개선하여 offline_access 범위를 명시적으로 요청함으로써 리프레시 토큰을 통해 지속적인 연결이 가능해졌습니다. Slash 명령어 자동 완성 메뉴에서 Tab 키가 정상 작동하지 않던 문제를 수정하였으며, 특정 패널에서 스크롤 동작 시 배경 화면이 움직이던 레이아웃 오류를 해결하였습니다.\n\n터미널 출력 형식과 관련해서는 업데이트 상태 표시줄의 들여쓰기 문제를 수정하였습니다. 서비스 안정성 면에서는 Google OAuth 토큰 만료 시 발생하는 401 오류를 방지하기 위해 자동 갱신 및 재시도 로직을 강화하였고, Gemini 모델 응답 도중 발생하는 503 오류 발생 시 중단 없이 재개할 수 있도록 처리하였습니다.\n\nGemini Enterprise 계정의 잔액 부족 시 사용자에게 정확한 안내를 제공하도록 수정하였으며, 권한 설정이 우회되던 보안 문제를 해결하였습니다. 이 외에도 Windows 환경에서의 인증 토큰 문제, 원격 제어 브라우저 뷰에서의 모델 선택기 잠금 현상, 그리고 LaTeX 수식 렌더링 오류 등 다양한 버그가 수정되었습니다.",
-    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.17",
-    "category": "IDE & 개발 도구",
-    "source": "Antigravity CLI",
-    "author": "haofan",
-    "pubDate": "2026-11-25T07:23:12.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "Antigravity",
-      "CLI",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://inside.java/2026/11/25/quality-heads-up/",
-    "title": "JDK 28: New jlink Security Properties Plugin - Quality Outreach Heads-up",
-    "summary": "The OpenJDK Quality Group (https://wiki.openjdk.org/display/quality/Quality+Outreach) promotes the testing of FOSS projects with OpenJDK early-access builds as a way to improve the overall quality of ",
-    "aiSummary": "OpenJDK Quality Group은 JDK 28부터 jlink 도구에 새로운 security-properties 플러그인이 추가되었음을 발표했습니다. 이 플러그인은 개발자가 커스텀 런타임을 생성할 때 보안 속성을 손쉽게 구성할 수 있도록 지원합니다.\n\n사용자는 --security-properties 옵션을 통해 속성 파일 이름을 지정하여 런타임 이미지 내 conf/security/java.security 파일을 업데이트하거나 새로운 속성을 추가할 수 있습니다. 해당 플러그인은 파일 내 주석을 무시하며 중복된 속성이 있을 경우 마지막 값을 적용합니다.\n\n또한 include 문을 포함하는 속성 파일을 사용할 경우, 해당 문장은 생성된 구성 파일의 끝에 배치됩니다. 이때 참조된 파일이 빌드 시점에 존재하지 않아도 되며, 대상 시스템에서 런타임이 실행될 때 보안 설정의 일부로 읽히게 됩니다. 다만 원본 java.security 파일에는 중복 속성이나 include 문이 포함되어 있어서는 안 됩니다. 더 자세한 내용은 관련 버그 리포트인 JDK-8381580을 통해 확인할 수 있습니다.",
-    "url": "https://inside.java/2026/11/25/quality-heads-up/",
-    "category": "프로그래밍 언어",
-    "source": "Inside Java",
-    "author": "Ana-Maria Mihalceanu",
-    "pubDate": "2026-11-25T00:00:00.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "Java"
-    ]
-  },
-  {
-    "id": "https://svelte.dev/blog/ten-years-of-svelte",
-    "title": "Celebrating ten years of Svelte",
-    "summary": "It started with a commit — specifically, this one. Ten years later, we’re far from done; software never is. But we’ve come an awful long way. Last week the community gathered in Ljubljana, at the thir",
-    "aiSummary": "Svelte가 출시 10주년을 맞이하여 슬로베니아 류블랴나에서 세 번째 Svelte Summit을 개최했습니다. AI가 주도하는 최신 소프트웨어 개발 환경 속에서도 커뮤니티는 여전히 강력한 활기를 보였으며, 다양한 기술적 진보와 함께 새로운 도구들이 발표되었습니다.\n\n주요 발표 내용으로는 네이티브 앱, 터미널 UI, PDF 구축을 지원하는 커스텀 렌더러의 실험적 도입과 프로덕션 준비 단계에 있는 Async Svelte가 포함되었습니다. 또한 Vite DevTools와 통합된 vite-devtools-svelte의 조직 합류 및 1.0 출시 준비, Rust 기반의 초고속 툴체인인 rsvelte의 등장, Storybook 공식 지원, mdsvex 1.0 출시 등 생태계 전반의 기술적 성과가 공개되었습니다.\n\nAI와 에이전트 개발에 대한 논의도 활발하게 이루어졌으며, 발표된 많은 도구가 MCP 서버 지원이나 대규모 애플리케이션의 에이전트 협업 효율화 등 AI 환경에 최적화된 기능을 갖추고 있습니다. Svelte는 지난 10년의 성과를 발판 삼아 앞으로도 더 큰 도약을 준비하고 있으며, 이번 행사의 상세 강연 영상은 Svelte Society 유튜브 채널을 통해 순차적으로 공개될 예정입니다.",
-    "url": "https://svelte.dev/blog/ten-years-of-svelte",
-    "category": "프론트엔드",
-    "source": "Svelte Blog",
-    "author": "Rich Harris",
-    "pubDate": "2026-11-25T00:00:00.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "Svelte"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-13-44-0",
-    "title": "Form Request Model Lookups and PHP 8.6 Support in Laravel 13.44",
-    "summary": "Laravel 13.44 adds model() helpers to form requests, alerts for long-running transactions, lockForNoKeyUpdate() for PostgreSQL, and PHP 8.6 support.\nThe post Form Request Model Lookups and PHP 8.6 Sup",
-    "aiSummary": "Laravel 13.44 버전이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 Form Request 내에서 모델을 간편하게 조회할 수 있는 model 헬퍼가 추가된 점입니다.\n\n또한 장시간 실행되는 트랜잭션에 대한 알림 기능이 도입되었고, PostgreSQL을 위한 lockForNoKeyUpdate 메서드가 새롭게 지원됩니다. 더불어 최신 PHP 버전인 PHP 8.6에 대한 공식 지원도 이번 릴리스에 포함되었습니다.",
-    "url": "https://laravel-news.com/laravel-13-44-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Paul Redmond",
-    "pubDate": "2026-11-24T22:07:17.000Z",
-    "fetchedAt": "2026-11-25T18:01:46.847Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://www.percona.com/?p=56790",
-    "title": "Percona Database Service Is Now Open Source",
-    "summary": "We have some exciting news to share: Percona Database Service (PDS) is now open source! The source code is available on GitHub under the Apache 2.0 license, and we’ve also launched a redesigned PDS we",
-    "aiSummary": "Percona가 자사의 Database 관리 솔루션인 Percona Database Service를 오픈 소스로 전환했습니다.\n\n관련 소스 코드는 Apache 2.0 라이선스를 적용하여 GitHub를 통해 공개되었으며 누구나 자유롭게 접근하고 활용할 수 있습니다.\n\n이번 발표와 함께 사용자가 서비스를 더 쉽게 탐색하고 시작할 수 있도록 웹사이트 디자인도 새롭게 개편되었습니다. Percona는 이번 조치를 통해 데이터베이스 배포와 운영 효율성을 높이려는 사용자들에게 더욱 개방적인 환경을 제공하고자 합니다.",
-    "url": "https://www.percona.com/blog/percona-database-service-open-source/",
-    "category": "데이터베이스",
-    "source": "MySQL Blog (Percona)",
-    "author": "Andrey Glazkov",
-    "pubDate": "2026-11-24T19:03:50.000Z",
-    "fetchedAt": "2026-11-25T05:31:01.305Z",
-    "tags": [
-      "MySQL",
-      "Database"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
-    "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
-    "summary": "For over 20 years, we have protected 4 billion users and 13 million organizations in Workspace, and critical enterprise and government systems on Google Cloud. From personal and financial records to b",
-    "aiSummary": "Google은 Google Workspace와 Google Cloud 전반에서 AI 에이전트의 보안과 신뢰성을 강화하기 위한 새로운 기술 환경을 공개했습니다. 기존 REST API는 사람의 의도를 확인하는 방식이었으나 AI 에이전트가 자율적으로 활동함에 따라 보안 요구사항이 더욱 엄격해졌습니다. 이에 따라 정책 검사와 데이터 보호 기능을 내장한 새로운 에이전트 전용 인터페이스를 도입합니다.\n\n새롭게 정식 출시된 Workspace MCP 서버와 Workspace CLI는 Gmail, Google Drive, Docs 등 주요 서비스에 대한 표준화된 접근 방식을 제공합니다. 이를 통해 개발자는 내장된 DLP 체크와 사용자 확인 절차를 거치는 안전한 에이전트를 구축할 수 있습니다. 또한 Google Cloud Agent Gateway는 LLM 및 MCP 트래픽을 처리하며 Agent Registry를 통해 에이전트의 신원을 검증하고 IAM 정책을 강제합니다.\n\n모든 에이전트 워크플로우에는 일관된 보안 제어가 적용됩니다. 2027년 2월부터는 모든 AI 에이전트가 기존 REST API 대신 Workspace MCP 서버나 CLI를 사용하도록 의무화하며 모든 요청은 조직의 권한 정책을 따르게 됩니다. 에이전트에게는 별도의 식별 정보가 부여되어 권한을 최소화하고 사용량 제한을 설정하며 핵심적인 작업에는 반드시 사람의 승인이 포함되도록 설계되었습니다.\n\n관리자는 관리 콘솔을 통해 에이전트 활동을 감시하고 언제든지 접근 권한을 철회할 수 있습니다. 또한 데이터 보안을 위해 모델 학습이나 데이터 무단 저장을 엄격히 금지하는 새로운 Workspace AI Tools Addendum을 시행합니다. Google Cloud 환경에서는 VPC Service Controls과 Sensitive Data Protection 등을 통해 민감한 데이터를 보호하며 기업이 AI 에이전트를 안전하게 확장할 수 있는 환경을 마련했습니다.",
-    "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Chandu Thota"
-      ],
-      "title": [
-        "VP, Engineering, Workspace"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-11-24T17:00:00.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
-    "title": "More predictable notifications on GitHub.com",
-    "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of a",
-    "aiSummary": "GitHub는 2026년 12월 1일부터 일주일 동안 GitHub.com의 알림 시스템을 순차적으로 마이그레이션합니다.\n\n이번 업데이트의 목적은 구독 관리의 예측 가능성을 높이고, 기존 알림 시스템에서 발생하던 예기치 않은 동작을 수정하며, 지속적으로 증가하는 사용자 활동 규모를 효과적으로 지원하는 것입니다.",
-    "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "Allison",
-    "pubDate": "2026-11-24T16:40:59.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-    "title": "See what 5 builders are making with Gemini 4 Neon",
-    "summary": "See five projects builders created with Gemini 4 Neon, from a glowing 3D Earth and Three.js butterflies to an interactive black hole.",
-    "aiSummary": "Gemini 4 Neon을 활용하여 개발자들이 제작한 5가지 혁신적인 프로젝트가 공개되었습니다.\n\n주요 사례로는 빛나는 3D 지구 모델과 Three.js를 이용한 나비 애니메이션, 그리고 상호작용이 가능한 블랙홀 시뮬레이션 등이 포함되어 있습니다. 이는 Gemini 4 Neon의 뛰어난 시각적 구현 능력과 개발 도구로서의 잠재력을 잘 보여줍니다.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
-    "category": "인공지능",
-    "source": "Google Gemini Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Zahra Thompson"
-      ],
-      "title": [
-        "Contributor"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-11-24T16:00:00.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "Google",
-      "Gemini",
-      "AI"
-    ]
-  },
-  {
-    "id": "c2ba2dc45c5f6d0f3d50ffb444e6dae226deff4f",
-    "title": "AWS Weekly Roundup: Local Zone in Bogotá, 30-minute Lambda timeout, and more (November 24, 2026)",
-    "summary": "Some limits shape architecture more than any feature does. AWS Lambda launched in 2014 with a 60-second timeout, moved to 5 minutes in 2015 and to 15 minutes in 2018, and then stayed there for eight y",
-    "aiSummary": "AWS Lambda의 실행 시간 제한이 기존 15분에서 30분으로 확대되었습니다. 이는 2018년 이후 8년 만에 이루어진 변경으로 보다 긴 실행 시간이 필요한 작업 처리의 유연성을 크게 높여줍니다.\n\n또한 AWS Lambda는 이제 GPU를 활용한 실행을 지원하기 시작했습니다. 이를 통해 AI 모델 추론이나 복잡한 데이터 처리 등 고성능 컴퓨팅 리소스가 요구되는 워크로드를 서버리스 환경에서 더욱 효율적으로 수행할 수 있게 되었습니다.\n\n아울러 AWS는 콜롬비아 Bogotá에 새로운 Local Zone을 개설했습니다. 이를 통해 해당 지역의 사용자와 애플리케이션은 지연 시간을 더욱 단축하고 로컬 데이터 처리 성능을 개선할 수 있는 기반을 갖추게 되었습니다.",
-    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-local-zone-in-bogota-30-minute-lambda-timeout-and-more-november-24-2026/",
-    "category": "클라우드 & 인프라",
-    "source": "AWS News Blog",
-    "author": "Daniel Abib",
-    "pubDate": "2026-11-24T15:39:59.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "AWS",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/blog/product-release-announcements/mastra-integration-adds-hybrid-search-auto-embedding-reranking",
-    "title": "MongoDB Mastra Integration Adds Hybrid Search, Auto Embedding, and Reranking",
-    "summary": "Builders use Mastra, an open-source TypeScript framework, to create increasingly capable agents with MongoDB. But preparing retrieval for those agents can mean copying operational data into a separate",
-    "aiSummary": "TypeScript 기반 오픈소스 프레임워크인 Mastra와 MongoDB가 통합되어 더욱 효율적인 에이전트 구축 환경을 제공합니다. 기존에는 검색을 위해 데이터를 별도의 컬렉션으로 복사하고 임베딩을 동기화해야 하는 번거로움이 있었으나, 이번 업데이트를 통해 이러한 복잡한 과정을 단일 쿼리로 통합했습니다.\n\n주요 기능으로 Hybrid Search는 의미론적 검색과 키워드 검색을 결합하여 별도의 조율 없이 최적의 결과를 도출합니다. Automated Embedding은 텍스트 필드의 임베딩 생성 및 관리를 자동화하여 애플리케이션 측의 부담을 줄여줍니다. 또한 BYOC를 활용하면 원본 MongoDB 컬렉션을 직접 검색할 수 있어 데이터 복제나 동기화 작업이 불필요해집니다.\n\n여기에 Pre-filtering을 통해 검색 범위를 정밀하게 제한하고 Native Reranking을 적용하여 결과의 관련성을 높일 수 있습니다. 이러한 기능들은 데이터 수집부터 최종 결과 도출까지의 전 과정을 간소화하며, 특히 가격이나 재고 등 구체적인 제약 조건이 포함된 질문에 대해서도 정교한 대응이 가능하게 합니다. 최신 통합 기능을 활용하려면 MongoDB Atlas 버전 9.0 이상이 필요합니다.",
-    "url": "https://www.mongodb.com/company/blog/product-release-announcements/mastra-integration-adds-hybrid-search-auto-embedding-reranking",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-11-24T15:17:15.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/",
-    "title": "Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium",
-    "summary": "Editor’s note: Founded in 1988 in Kota, Rajasthan, ALLEN is one of India’s leading coaching institutions, serving over 400,000 students across 350+ classroom campuses in 78 cities. Here, the IT and Cy",
-    "aiSummary": "인도의 대형 교육 기관인 ALLEN은 40만 명 이상의 학생과 5천 명 이상의 교직원 및 외부 협력업체 직원이 사용하는 디지털 환경을 보호하기 위해 Chrome Enterprise Premium을 도입했습니다. 기존의 파편화된 브라우저 환경과 가상 데스크톱 인프라 환경에서는 보안 정책을 일관되게 적용하고 가시성을 확보하는 데 어려움이 있었으나, Chrome Enterprise Premium을 통해 이를 통합 관리 체계로 전환했습니다.\n\nALLEN의 IT 및 사이버 보안 팀은 Google Admin 콘솔을 활용해 기기 상태와 사용자 ID, 네트워크 상황 등을 종합적으로 판단하는 Zero Trust 아키텍처를 구현했습니다. 특히 학생들의 개인정보 보호를 위한 DLP 규칙을 적용하여 민감한 데이터의 복사, 붙여넣기, 다운로드 및 업로드를 제어하고 있으며, 별도의 무거운 보안 소프트웨어를 설치하지 않고도 브라우저 차원에서 위협을 차단하는 효율적인 보안 환경을 조성했습니다.\n\n이번 도입을 통해 ALLEN은 Windows, macOS, ChromeOS, iOS, Android 등 다양한 플랫폼 환경에서 일관된 보안 정책을 실행하게 되었습니다. 결과적으로 보안 유지와 사용자 편의성이라는 두 가지 과제를 동시에 해결하였으며, 인도 디지털 개인정보 보호법인 DPDPA를 비롯한 규제 준수 역량을 강화하고 관리 효율성을 높이는 성과를 거두었습니다.",
-    "url": "https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Rishabh Chhajer"
-      ],
-      "title": [
-        "Vice President – IT & Cybersecurity"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        "ALLEN Career Institute Pvt. Ltd."
-      ]
-    },
-    "pubDate": "2026-11-24T15:02:00.000Z",
-    "fetchedAt": "2026-11-24T18:58:12.097Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-    "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
-    "aiSummary": "Mass Spec Skills는 과학자들이 Google Antigravity를 활용하여 탠덤 질량 분석 데이터를 해석할 수 있도록 지원하는 도구입니다. 이 기술은 복잡한 질량 스펙트럼 정보를 바탕으로 분자의 구조를 식별하는 과정을 자동화하고 효율화하는 데 목적이 있습니다. 연구자들은 이 기능을 통해 분자 분석의 정확도를 높이고 데이터 해석에 소요되는 시간을 단축할 수 있습니다.",
-    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
-    "category": "인공지능",
-    "source": "Google DeepMind",
-    "author": "Google DeepMind",
-    "pubDate": "2026-11-24T13:07:53.000Z",
-    "fetchedAt": "2026-11-27T17:32:18.369Z",
-    "tags": [
-      "DeepMind",
-      "Gemini",
-      "AI"
     ]
   }
 ]
