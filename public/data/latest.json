@@ -1,5 +1,246 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+    "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+    "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…",
+    "aiSummary": "GitHub는 코드 내 보안 취약점을 탐지하고 수정하는 정적 분석 엔진인 CodeQL의 신규 버전 2.27.5와 2.27.6을 공개했습니다.\n\n이번 업데이트를 통해 코드 분석의 정확도가 향상되었으며 취약점 탐지 능력이 더욱 개선되었습니다. 또한 번들로 제공되는 JDK 버전이 최신으로 업데이트되어 안정성과 호환성이 강화되었습니다. 개발자는 새로운 버전을 통해 더욱 효율적인 보안 스캔 기능을 활용할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-04T09:57:29.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.5.24",
+    "title": "1.5.24",
+    "summary": "Added the /theme slash command to open the Color Scheme picker directly with live preview, or switch schemes immediately with /theme  and tab completion.\nAdded voice dictation support (/voice, /record",
+    "aiSummary": "이번 업데이트에서는 사용자 편의성 향상을 위해 /theme 명령어를 통한 색상 체계 실시간 미리보기 및 변경 기능을 추가하고, --remote-agent 세션 내 음성 받아쓰기 기능을 지원합니다. Rex 터미널 에뮬레이터에서 Kitty 그래픽 프로토콜과 24비트 트루컬러를 사용할 수 있게 되었으며, SSH 환경에서의 시작 지연 시간과 기능 감지 성능이 최적화되었습니다. 또한 원격 에이전트의 명령어 라우팅 구조를 개선하여 로컬과 원격 간의 작업 효율을 높였습니다.\n\n프롬프트 관리 및 메모리 최적화도 진행되었습니다. 설정 규칙, 스킬, MCP 도구의 우선순위 처리를 개선하여 워크스페이스 간 충돌을 방지하였으며, 대화 기록 로딩 시 메모리 사용량과 응답 속도를 개선했습니다. 여러 저장소 프로젝트의 로딩 속도를 향상하고 Git 브랜치 로딩 방식을 병렬 처리로 최적화하여 대규모 작업 환경에서의 성능을 강화했습니다.\n\n보안 및 안정성 측면에서는 다수의 버그 수정이 이루어졌습니다. CLI 모드에서 민감한 파일 경로 보호 기능이 우회되던 문제를 해결하였고, 세션 간 비정상적인 대화 자동 재개 현상을 수정하였습니다. 또한 터미널 종료 시 제어 문자가 쉘 프롬프트로 유출되는 문제를 방지하고, HTTP 403 오류 발생 시 명확한 에러 메시지를 제공하도록 개선했습니다.\n\n이 외에도 enterprise 관리자의 MCP 화이트리스트 검증 오류, 파일 기반 OAuth 토큰 저장 시 기존 자격 증명이 삭제되던 문제, 다중 바이트 UTF-8 문자가 잘릴 때 발생하는 손상 문제 등 광범위한 버그가 수정되었습니다. 특히 원격 제어 브라우저 뷰에서 발생하는 음성 받아쓰기 오작동, UI 포커스, 텍스트 선택 버그 등을 해결하여 전반적인 사용자 경험을 안정화하였습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-04T06:02:58.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+    "title": "GitHub Copilot server-to-server authentication is now generally available",
+    "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l…",
+    "aiSummary": "GitHub Copilot의 서버 간 인증 기능이 정식으로 출시되었습니다. 지난해 10월 공개 시험판으로 처음 선보인 이 기능은 Copilot SDK를 활용하여 구축된 서비스와 에이전트가 단기적인 인증 토큰을 사용하여 안전하게 통신할 수 있도록 지원합니다.\n\n이번 정식 출시를 통해 개발자들은 더욱 견고한 보안 환경에서 에이전트 간 상호 작용을 구현할 수 있게 되었습니다. 이는 복잡한 워크플로우를 처리하는 서비스 간 연결성을 높이고 인증 과정을 표준화하여 GitHub Copilot 생태계의 확장성을 강화합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-04T01:29:34.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+    "title": "Pull request Overview updates for comments and reviews",
+    "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.\nThe post Pull request Overview updates for comments and reviews appear",
+    "aiSummary": "GitHub의 Pull request Overview 페이지가 개선되어 브랜치 업데이트와 머지 큐 관리가 더욱 간편해졌습니다. 또한 이번 업데이트를 통해 Pull request 내의 댓글과 리뷰 내용을 이전보다 훨씬 효율적으로 확인하고 스캔할 수 있게 되었습니다. 이러한 기능 개선은 개발자들이 협업 과정에서 코드 리뷰 흐름을 파악하고 관리하는 데 도움을 줍니다.",
+    "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-04T00:30:02.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://inside.java/2026/12/04/jep548-target-jdk28/",
+    "title": "JEP targeted to JDK 28: 548: Vector API (13th Incubator)",
+    "summary": "The following JEP is targeted to JDK 28: 548: Vector API (13th Incubator)\n\t\t\t\t\n\t\t\t\n\t\t\tMore at https://openjdk.org/jeps/548.",
+    "aiSummary": "JDK 28 버전을 대상으로 하는 JEP 548인 Vector API의 13번째 인큐베이터 단계가 발표되었습니다.\n\nVector API는 벡터 연산을 표현하기 위한 인큐베이터 모듈로, 복잡한 하드웨어 명령어 세트를 명확하게 활용하여 향상된 성능을 제공하는 것을 목표로 합니다. 이번 13번째 인큐베이터를 통해 해당 API에 대한 지속적인 개선과 검증 작업이 이어질 예정입니다. 상세한 내용은 OpenJDK 공식 사이트의 JEP 548 문서를 통해 확인할 수 있습니다.",
+    "url": "https://inside.java/2026/12/04/jep548-target-jdk28/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Paul Sandoz",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_kpart-version-20-released-3461/",
+    "title": "pg_kpart version 2.0 released\n",
+    "summary": "Goteburg, Sweden - December 03, 2026\npg_kpart - Reject queries that scan all partitions without using the partition key\npg_kpart is a PostgreSQL extension that rejects queries which would scan every p",
+    "aiSummary": "PostgreSQL 확장 프로그램인 pg_kpart가 버전 2.0으로 업데이트되었습니다. pg_kpart는 파티션 키를 사용하지 않아 전체 파티션을 스캔하려는 쿼리를 사전에 차단함으로써 의도치 않은 성능 저하를 방지하는 역할을 수행합니다.\n\n이번 v2.0 업데이트는 PostgreSQL 19 버전을 새롭게 지원하며, 트래픽이 집중되는 시간대에 파티션 생성으로 인해 발생하는 락 문제를 방지하는 기능을 추가했습니다. 사용자는 새롭게 도입된 pg_kpart.deny_partition_creation 설정을 통해 특정 시간대를 지정하여 파티션 생성을 제한할 수 있습니다.\n\n또한 시스템 보안 강화를 위해 슈퍼유저가 아닌 일반 사용자의 설정 변경을 금지하는 pg_kpart.nouser_change 옵션이 추가되었습니다. 해당 프로젝트는 오픈 소스로 운영되며 GitHub를 통해 상세 문서와 변경 이력을 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_kpart-version-20-released-3461/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg-cve-mcp-201-released-3459/",
+    "title": "pg-cve-mcp 2.0.1 Released\n",
+    "summary": "We are pleased to announce the release of pg-cve-mcp 2.0.1, an MCP server that\ngives AI assistants direct access to curated PostgreSQL security intelligence —\nCVEs, yanked releases, known exploits and",
+    "aiSummary": "PostgreSQL의 보안 취약점 정보를 AI가 직접 조회할 수 있도록 돕는 MCP 서버인 pg-cve-mcp 2.0.1 버전이 출시되었습니다. 이 도구는 수동으로 검증된 PG_CVE 데이터셋을 기반으로 하며, Claude Desktop이나 Cursor와 같은 AI 어시스턴트가 버전별 안전성 여부나 업그레이드 경로를 구조화된 JSON 데이터로 빠르게 확인할 수 있게 지원합니다.\n\n이번 업데이트에서는 총 5개의 에이전트 전용 도구를 통해 CVE 목록, 버전 비교, 업그레이드 경로, 익스플로잇 정보 등을 제공하며, 새롭게 갱신된 데이터셋을 포함하여 최신 취약점인 CVE-2026-19385를 비롯한 122개의 CVE와 14개의 익스플로잇 정보를 다룹니다. 특히 get_upgrade_path 기능이 강화되어 DBA 관점의 실질적인 보안 업그레이드 권장 사항을 제공하며, 안정성을 위해 최신 메이저 버전 대신 이전의 검증된 메이저 버전을 우선적으로 추천합니다.\n\n기술적으로는 MCP Python SDK v2를 기반으로 구축되었으며 stdio와 HTTP 전송 방식을 모두 지원합니다. 또한 패키징 메타데이터를 SPDX 표준인 Apache-2.0 라이선스 형식으로 업데이트하였으며, 모든 주요 매니페스트 파일과 PyPI 및 공식 MCP 레지스트리에 최신 버전이 반영되었습니다. 자세한 내용은 GitHub 저장소와 공식 문서를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pg-cve-mcp-201-released-3459/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/cfp-is-open-for-posette-an-event-for-postgres-2027-3460/",
+    "title": "CFP is open for POSETTE: An Event for Postgres 2027\n",
+    "summary": "The Call for Proposals (CFP) for POSETTE: An Event for Postgres 2027 is open now—we'd love to hear your Postgres story!\nCFP is open until: Sun 3 Jan 2027 at 11:59pm PST (UTC-8)\nSpeakers notified: Wed ",
+    "aiSummary": "Microsoft와 AMD가 공동 주최하는 Postgres 개발자 행사인 POSETTE 2027의 발표자 모집이 시작되었습니다. 제안서 제출 기한은 2027년 1월 3일 오후 11시 59분 PST까지이며, 발표자로 선정된 인원에게는 1월 13일에 개별 통보가 이루어집니다. 올해 행사는 20분 분량의 일반 세션과 5분 분량의 라이트닝 토크 중 하나를 선택하여 지원할 수 있습니다.\n\n이번 POSETTE 2027은 2027년 3월 30일부터 31일까지 온라인으로 진행되며, 교육을 주제로 Postgres와 관련된 모든 기술적 경험과 지식을 공유하는 자리가 될 예정입니다. 발표자는 별도의 이동 없이 사전 녹화 방식으로 참여하며, 행사 후 영상은 17개 언어 자막과 함께 YouTube에 공개되어 전 세계 개발자들과 지식을 나눌 수 있습니다.\n\n발표 주제는 Postgres의 내부 구조와 성능 튜닝, 데이터 모델링, AI 앱 개발, 보안, Azure Database for PostgreSQL 활용 사례 등 기술 전반을 폭넓게 다룹니다. 1인당 최대 4개까지 제안서를 제출할 수 있으며, 관련 상세 정보와 가이드는 공식 CFP 페이지에서 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/cfp-is-open-for-posette-an-event-for-postgres-2027-3460/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/highavailabilitydata-11-adds-production-ready-postgresql-19-support-3456/",
+    "title": "HighAvailabilityData 1.1 adds production-ready PostgreSQL 19 support\n",
+    "summary": "HighAvailabilityData 1.1, a free on-premise console for Patroni-based PostgreSQL clusters, is a stable release that deploys PostgreSQL 19 and upgrades existing clusters to it.\nHighAvailabilityData is ",
+    "aiSummary": "HighAvailabilityData 1.1 버전이 출시되었습니다. 이번 업데이트는 Patroni 기반의 PostgreSQL 클러스터를 위한 온프레미스 콘솔로서, 운영 환경에서 즉시 사용할 수 있는 안정성을 제공하며 PostgreSQL 19에 대한 정식 지원을 포함합니다.\n\n신규 클러스터 생성 시 PostgreSQL 15부터 19 버전까지 선택할 수 있으며, 지원이 종료된 PostgreSQL 14는 제외되었습니다. 기존 클러스터는 pg_upgrade 또는 논리적 복제를 통한 블루/그린 방식으로 19 버전으로 업그레이드할 수 있으며, 업그레이드 과정에서 레플리카 재구축 및 동기 복구 기능이 자동화됩니다.\n\n업그레이드 과정에서는 PostgreSQL 19 변경 사항을 반영하여 제거된 파라미터를 정리하고 max_locks_per_transaction 설정을 조정합니다. 또한 RADIUS 인증 사용 시 업그레이드를 차단하는 안전장치를 추가했으며, pg_upgrade 수행 시 오픈 파일 제한을 최적화하여 io_uring 환경에서도 안정적인 작동을 지원합니다.\n\n콘솔 자체 보안 기능도 강화되었습니다. HTTPS 프로토콜을 8443 포트로 기본 제공하여 자체 서명 인증서나 사용자의 인증서를 적용할 수 있으며, 이중화된 콘솔 간 통신도 HTTPS를 통해 이루어집니다. 추가적인 업그레이드 가이드와 상세 정보는 공식 웹사이트의 리소스 페이지에서 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/highavailabilitydata-11-adds-production-ready-postgresql-19-support-3456/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+    "title": "Moving to post-quantum cryptography: How enterprises can prepare now",
+    "summary": "On December 2, the National Security Agency (NSA) issued new cybersecurity guidance urging organizations to speed up their transition to post-quantum cryptography (PQC). While there is no immediate cr",
+    "aiSummary": "NSA는 최근 기업들을 대상으로 양자 컴퓨팅 위협에 대비한 PQC 도입 가속화를 권고하는 새로운 사이버 보안 지침을 발표했습니다. 양자 컴퓨터가 암호 체계를 무력화할 수 있는 미래의 위협에 대비하여 하이브리드 PQC 배포, 암호화 민첩성 확보, 주기적인 키 교체 등의 대응 전략이 중요해졌습니다.\n\nGoogle은 2015년부터 이러한 위협에 대비해 왔으며 NIST 표준 PQC 알고리즘을 자사 인프라와 서비스에 통합하고 있습니다. 특히 2029년까지 완전한 PQC 전환을 목표로 로드맵을 수립하고 고객을 위한 기술 지원을 이어가고 있습니다.\n\n조직은 보안 위협을 최소화하기 위해 다음의 단계적 접근을 권장합니다. 우선 클라우드 자산 인벤토리와 CBOM을 활용해 암호화 자산의 현황을 파악하고 우선순위를 설정해야 합니다. 또한 TLS 1.3과 같은 최신 프로토콜을 도입하고 Google Cloud SDK 및 Google Tink와 같은 도구를 활용하여 암호화 민첩성을 구축하는 것이 필수적입니다.\n\n이외에도 기존 애플리케이션을 양자 안전 API 환경에서 사전 검증하고 Gemini Notebook 등을 통해 제공되는 가이드를 참고하여 전환 전략을 구체화해야 합니다. Google은 기업들이 이러한 변화에 적응할 수 있도록 클라우드 로드 밸런서 지원 및 전문 컨설팅 서비스를 제공하며 보안 생태계 전반의 PQC 전환을 뒷받침하고 있습니다.",
+    "url": "https://cloud.google.com/blog/products/identity-security/moving-to-post-quantum-cryptography-how-enterprises-can-prepare-now/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Chris Betz"
+      ],
+      "title": [
+        "CISO, Google Cloud"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-03T23:55:00.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+    "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+    "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.\nThe post Copilot code ",
+    "aiSummary": "GitHub의 Copilot code review 기능이 업데이트되어 이제 풀 리퀘스트 단계에서 의존성 취약점과 라이선스 준수 여부를 자동으로 검사합니다.\n\n해당 기능은 코드를 병합하기 전에 위험한 의존성을 즉시 감지하여 개발자가 사전에 문제를 해결할 수 있도록 돕습니다. 현재 두 가지 스캔 기능 모두 퍼블릭 프리뷰 상태로 제공되며 향후 변경될 가능성이 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-03T23:47:58.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+    "title": "Focused issue timeline in public preview",
+    "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation.\nThe post Focused issue timeline in public preview appeared first on The Gi",
+    "aiSummary": "GitHub이 이슈 추적의 효율성을 높이기 위해 Focused issue timeline 기능을 퍼블릭 프리뷰로 공개합니다.\n\n기존에는 이슈의 진행 과정을 파악하기 위해 긴 타임라인을 일일이 스크롤하거나 Load more 버튼을 반복해서 눌러야 하는 불편함이 있었습니다. 이번 기능은 이러한 번거로움을 해결하여 사용자가 이슈의 핵심 맥락을 보다 빠르고 직관적으로 파악할 수 있도록 돕습니다. 이를 통해 개발자는 전체 대화 흐름을 일일이 확인하지 않아도 이슈의 진행 상태를 효과적으로 관리할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-03T20:26:56.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "title": "The latest AI news we announced in November 2026",
+    "summary": "Here are Google’s latest AI updates from November 2026",
+    "aiSummary": "Google은 2026년 11월을 맞아 자사의 최신 AI 기술 업데이트를 발표하였습니다. 이번 발표에는 Google의 다양한 서비스와 플랫폼에 적용된 혁신적인 AI 기능들이 포함되어 있습니다. 사용자 경험을 개선하고 생산성을 극대화하기 위한 새로운 도구와 알고리즘 개선 사항들이 주요 골자입니다. 구체적인 세부 사항을 통해 Google의 AI 생태계가 어떻게 확장되고 발전하고 있는지를 확인할 수 있습니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "News from Google Team"
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-03T17:00:00.000Z",
+    "fetchedAt": "2026-12-04T11:34:20.863Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
     "id": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
     "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
     "summary": "Do you have a workload that needs a lot of nodes, stat? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that leve",
@@ -1694,69 +1935,6 @@
       "Antigravity",
       "CLI",
       "AI"
-    ]
-  },
-  {
-    "id": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-    "title": "Announcing Rust 1.100.1",
-    "summary": "The Rust team has published a new point release of Rust, 1.100.1. Rust is a programming language that is empowering everyone to build reliable and efficient software.\nIf you have a previous version of",
-    "aiSummary": "Rust 팀이 새로운 포인트 릴리스인 Rust 1.100.1 버전을 공식 발표했습니다. 기존 rustup 사용자는 rustup update stable 명령어를 통해 간편하게 최신 버전으로 업데이트할 수 있습니다.\n\n이번 1.100.1 버전에서는 Rust 1.100.0에서 발생했던 타입 추론 관련 회귀 버그가 수정되었습니다. 구체적으로는 특정 타입이 Iterator 구현을 가지고 있음에도 불구하고 이를 올바르게 인식하지 못했던 문제가 해결되었습니다. 이는 Rust 1.100.0에서 적용되었던 Iterator의 불안정한 const 버전 변경 사항을 되돌리면서 발생했던 오류를 바로잡은 조치입니다.\n\n개발팀은 안정적인 소프트웨어 구축을 돕기 위해 지속적으로 언어를 개선하고 있으며, 향후 릴리스를 테스트하고자 하는 사용자들에게는 beta 또는 nightly 채널을 활용해 버그를 제보해 줄 것을 권장하고 있습니다. 이번 업데이트는 많은 기여자의 협력을 통해 이루어졌습니다.",
-    "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-    "category": "프로그래밍 언어",
-    "source": "Rust Blog",
-    "author": "The Rust Release Team",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "fetchedAt": "2026-11-28T04:47:02.532Z",
-    "tags": [
-      "Rust"
-    ]
-  },
-  {
-    "id": "https://rubyonrails.org/2026/11/27/this-week-in-rails",
-    "title": "credentials:keys, bulk Action Text, and more!",
-    "summary": "You can now list credential keys without printing their values, Action Text stops querying once per attachment, and Action Mailer boots without Active Job. Here’s what’s new in Rails:\nAdd bin/rails cr",
-    "aiSummary": "Rails 최신 업데이트를 통해 보안성, 효율성, 그리고 개발 편의성이 대폭 향상되었습니다.\n\n먼저 보안 및 설정 측면에서 credentials:keys 명령어가 추가되어 실제 값을 노출하지 않고도 프로덕션 환경의 키를 확인할 수 있게 되었습니다. 또한 암호화된 파일의 키 길이를 검증하여 잘못된 키 사용을 방지하며, Action Mailbox의 라우트를 로컬 환경에서만 노출하도록 변경하여 보안을 강화했습니다.\n\nAction Mailer는 Active Job 없이도 실행 가능하도록 개선되어 해당 gem을 사용하지 않는 환경에서도 원활하게 부팅됩니다. 또한 이메일 생성 실패 시 전달 콜백이 실행되지 않도록 수정되었으며, Action Text의 첨부 파일 쿼리 방식을 최적화하여 대량의 레코드를 처리할 때 쿼리 성능을 크게 높였습니다.\n\n데이터베이스 및 컨트롤러 기능도 개선되었습니다. PostgreSQL 19 이상에서 CHECK 제약 조건을 동적으로 제어할 수 있는 enforced 옵션이 추가되었고, ActionController::Live 스트리밍 시 발생하던 캐시 오염 및 컨텍스트 공유 문제를 해결하여 안정성을 높였습니다. Rack::BadRequest 관련 예외 발생 시 서버 에러가 아닌 적절한 400 상태 코드를 반환하도록 처리 방식이 변경되었습니다.\n\n그 외에도 SQLite 최소 지원 버전을 3.37.0으로 상향 조정하였고, Dockerfile 생성 및 패키지 관리 방식을 최적화했습니다. 또한 Arel::Table 초기화 시 이름 지정을 명시적으로 변경하는 등 코드의 표준화와 지속적인 유지보수를 위한 다양한 개선 작업이 이루어졌습니다.",
-    "url": "https://rubyonrails.org/2026/11/27/this-week-in-rails",
-    "category": "백엔드",
-    "source": "Ruby on Rails",
-    "author": "Emmanuel Hayford",
-    "pubDate": "2026-11-27T00:00:00.000Z",
-    "fetchedAt": "2026-11-28T04:47:02.532Z",
-    "tags": [
-      "Rails",
-      "Ruby"
-    ]
-  },
-  {
-    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=761744",
-    "title": "Advent of Code 2026: ’Tis the Season to Code in Kotlin",
-    "summary": "December is almost here, and so is one of our favorite coding traditions! We’re excited to take part in Advent of Code once again and invite you to join us for another season of festive puzzles, cleve",
-    "aiSummary": "Advent of Code 2026 시즌이 다가옴에 따라 Kotlin 언어를 활용한 프로그래밍 축제가 다시 시작됩니다. 이번 행사는 매일 제공되는 알고리즘 퍼즐을 풀며 Kotlin 기술을 연마하고 개발자들과 선의의 경쟁을 펼칠 수 있는 기회를 제공합니다. 새로운 지식을 습득하고 즐겁게 코딩 실력을 향상하고자 하는 개발자들의 많은 참여를 독려하고 있습니다.",
-    "url": "https://blog.jetbrains.com/kotlin/2026/11/advent-of-code-2026-in-kotlin/",
-    "category": "프로그래밍 언어",
-    "source": "Kotlin Blog",
-    "author": "Ksenia Shneyveys",
-    "pubDate": "2026-11-26T22:35:00.000Z",
-    "fetchedAt": "2026-11-27T05:09:42.308Z",
-    "tags": [
-      "Kotlin",
-      "Android"
-    ]
-  },
-  {
-    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=761744",
-    "title": "Advent of Code 2026: ’Tis the Season to Code in Kotlin",
-    "summary": "December is almost here, and so is one of our favorite coding traditions! We’re excited to take part in Advent of Code once again and invite you to join us for another season of festive puzzles, cleve",
-    "aiSummary": "매년 12월에 진행되는 프로그래밍 이벤트인 Advent of Code가 다시 시작됩니다. 이번 시즌에도 많은 개발자가 참여하여 축제 분위기 속에서 복잡한 퍼즐을 해결하고 지식을 공유할 예정입니다. 특히 이번 행사에서는 Kotlin 언어를 활용한 창의적인 문제 해결 방식과 함께 사용자 간의 친근한 경쟁이 장려됩니다. 새로운 기술을 습득하고 프로그래밍 실력을 쌓을 좋은 기회가 될 것입니다.",
-    "url": "https://blog.jetbrains.com/kotlin/2026/11/advent-of-code-2026-in-kotlin/",
-    "category": "IDE & 개발 도구",
-    "source": "JetBrains Blog",
-    "author": "Ksenia Shneyveys",
-    "pubDate": "2026-11-26T22:35:00.000Z",
-    "fetchedAt": "2026-11-27T05:09:42.308Z",
-    "tags": [
-      "JetBrains",
-      "IDE"
     ]
   }
 ]
