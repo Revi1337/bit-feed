@@ -1,5 +1,181 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+    "title": "GitHub Copilot in VS Code, November 2026 releases",
+    "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.\nThe post GitHub Copilot in VS Code, November 2026 releases appeared first on Th",
+    "aiSummary": "GitHub Copilot in VS Code의 2026년 11월 릴리스 소식을 전합니다. 이번 업데이트는 11월 한 달 동안 배포된 VS Code v1.145, v1.146, v1.147, v1.148 버전의 주요 변경 사항을 포함하고 있습니다. 상세한 업데이트 내역은 공식 GitHub Blog를 통해 확인할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-04T20:53:47.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://devblogs.microsoft.com/typescript/?p=5512",
+    "title": "Announcing TypeScript 7.1 RC",
+    "summary": "Today we’re excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let’s take a look at what’s new in TypeScript 7.1! What’s New Since the Beta? Since TypeScrip",
+    "aiSummary": "TypeScript 7.1 Release Candidate 버전이 발표되었습니다. 이번 버전은 지난 Beta 버전 이후 다양한 기능 추가와 개선 사항을 포함하며 성능 최적화에 집중했습니다. 특히 컴파일 속도와 메모리 사용량 측면에서 유의미한 향상을 이루어 냈습니다. 관심 있는 사용자들은 npm install -D typescript@rc 명령어를 통해 해당 버전을 설치하여 확인할 수 있습니다.",
+    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+    "category": "프로그래밍 언어",
+    "source": "TypeScript Blog",
+    "author": "Daniel Rosenwasser",
+    "pubDate": "2026-12-04T18:47:44.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "TypeScript",
+      "JS"
+    ]
+  },
+  {
+    "id": "https://www.docker.com/?p=96595",
+    "title": "Docker and the move to post-quantum cryptography",
+    "summary": "On December 2, the NSA advised organizations to speed up their move to post-quantum cryptography. A joint statement from ONCD, NSA and CISA said recent advances do not present an immediate and widespr",
+    "aiSummary": "NSA를 포함한 미국 주요 기관들은 12월 2일 발표를 통해 조직들이 양자 내성 암호인 Post-Quantum Cryptography로의 전환을 가속화할 것을 권고하였습니다. 현재의 기술 발전 수준이 즉각적이고 광범위한 위협을 초래하는 것은 아니지만 장기적인 보안을 위해 선제적인 대응이 필요하다는 판단입니다. Docker는 이러한 정책 방향성에 동의하며 자사 플랫폼의 보안 강화를 위해 관련 전환 작업을 서두르고 있습니다.",
+    "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
+    "category": "클라우드 & 인프라",
+    "source": "Docker Blog",
+    "author": "PeiFang Sung",
+    "pubDate": "2026-12-04T18:07:50.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "Docker",
+      "Infra"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+    "title": "Repository code coverage view is now in public preview",
+    "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…",
+    "aiSummary": "GitHub는 현재 모든 리포지토리에 대해 코드 커버리지를 시각적으로 확인할 수 있는 기능을 퍼블릭 프리뷰로 제공하기 시작했습니다.\n\n코드 커버리지는 테스트 과정에서 실행된 소스 코드 라인의 비율을 측정하는 지표입니다. 이번 업데이트를 통해 개발자들은 별도의 외부 도구 없이도 리포지토리 내에서 테스트가 얼마나 포괄적으로 이루어지고 있는지 직관적으로 파악할 수 있게 되었습니다.\n\n이 기능을 활용하면 코드의 품질을 유지하고 테스트의 사각지대를 효과적으로 관리할 수 있습니다. 개발자는 이제 GitHub 환경 내에서 간편하게 코드 커버리지 데이터를 확인하여 프로젝트의 안정성을 더욱 정밀하게 높일 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-04T18:06:45.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.percona.com/?p=56505",
+    "title": "Three Conferences, Three Countries, and one Raspberry Pi Cluster",
+    "summary": "While packing for three conferences in three countries, I decide to bring a Raspberry Pi cluster I’ve been using for demos. I’ll be meeting coworkers I usually only see online, and I want to show them",
+    "aiSummary": "필자는 해외에서 열리는 3개의 컨퍼런스에 참석하며 평소 온라인으로만 소통하던 동료들에게 직접 개발한 성과물을 보여주기 위해 Raspberry Pi 클러스터를 휴대하기로 결정합니다. 몬테비데오에서 열린 Percona University를 시작으로 이어지는 일정 속에서 이 소박한 결정은 예상치 못한 규모로 확대되며 흥미로운 여정을 예고합니다. 이동과 준비 과정에서 발생하는 기술적 도전과 동료들과의 만남이 해당 기사의 핵심 내용입니다.",
+    "url": "https://www.percona.com/blog/three-conferences-three-countries-and-one-raspberry-pi-cluster/",
+    "category": "데이터베이스",
+    "source": "MySQL Blog (Percona)",
+    "author": "Ivan Zaytsev",
+    "pubDate": "2026-12-04T17:11:35.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "MySQL",
+      "Database"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+    "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
+    "summary": "As enterprise AI usage evolves from isolated model experiments to massive multi-node training runs and long-context agentic inference, the primary bottleneck shifts from raw compute to intensive data ",
+    "aiSummary": "대규모 AI 모델 학습과 추론 과정에서 발생하는 데이터 이동 병목 현상은 가속기인 GPU와 TPU의 효율을 저하시키는 핵심 요인입니다. 기존의 노드 로컬 방식인 NVMe SSD는 아키텍처적 제약과 데이터 복제 시간으로 인해 비효율적이며, 가속기의 유휴 시간을 늘리는 원인이 됩니다. 구글 클라우드는 DDN과 협력하여 GKE 환경에 최적화된 Managed Lustre를 제공하며, 이는 공유 POSIX 네임스페이스를 통해 대규모 병렬 데이터 처리를 지원함으로써 이러한 한계를 극복합니다.\n\nAtlassian의 사례를 보면 Managed Lustre 도입 후 체크포인트 저장 속도가 기존 대비 5.6배 빨라졌으며, 데이터 전송 지연을 제거하여 70% 향상된 GPU 활용률과 5배 높은 처리량을 달성했습니다. 이는 스팟 인스턴스 사용 시 노드가 선점되더라도 단 5분 만에 복구가 가능하여 대규모 분산 학습의 안정성을 크게 높여줍니다. 또한 Harmonic은 Managed Lustre를 지역별 핫 캐시로 활용하여 데이터 검색 속도를 15배 향상하고 학습 실험 주기를 2배 이상 단축했습니다.\n\n추론 영역에서는 긴 컨텍스트 처리를 위해 Managed Lustre를 KV 캐시 오프로딩 솔루션으로 활용할 수 있습니다. GPU와 TPU의 메모리가 부족할 때 호스트 RAM을 넘어 Managed Lustre를 3계층 메모리 구조의 일부로 사용함으로써, 재계산 비용을 절감하고 지연 시간을 획기적으로 줄입니다. 특히 llm-d 1.0 스택과 결합할 경우 Llama-3.3-70B 모델 기준으로 GPU 사용 시간을 60% 절감하고 총소유비용을 50% 이상 낮추는 효과를 거둘 수 있습니다. \n\n이러한 Managed Lustre는 GKE Managed Lustre CSI 드라이버를 통해 표준 쿠버네티스 인터페이스로 간편하게 프로비저닝할 수 있으며, 특정 벤더에 종속되지 않는 오픈 소스 기반의 유연한 아키텍처를 제공합니다. 결과적으로 Managed Lustre는 분산 학습, 체크포인트 관리, 실시간 추론 등 현대적인 AI 워크로드가 요구하는 고성능 데이터 인프라 역할을 수행합니다.",
+    "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Nishtha Jain"
+      ],
+      "title": [
+        "Software Engineering Manager"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-04T17:00:00.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+    "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+    "summary": "As one of the Middle East’s leaders in crafting cryptocurrency policy and the first country in the region to mandate open banking, it’s natural that the Kingdom of Bahrain now has a vision of becoming",
+    "aiSummary": "바레인의 BBK가 Google Cloud의 GCUL을 도입하여 국가 간 결제 시스템의 현대화를 성공적으로 수행하였습니다. 기존 은행 시스템은 중개 은행을 거치는 과정에서 결제 지연과 복잡한 조정 작업이 발생했으나, BBK는 Google Cloud와의 협업을 통해 바레인과 쿠웨이트 법인 간의 자금 이동을 실시간으로 처리하는 파일럿 프로젝트를 완료하였습니다.\n\n해당 프로젝트는 기존 코어 뱅킹 인프라를 교체하지 않고도 GCUL을 연결하는 오버레이 방식의 아키텍처를 채택하여 4개월 만에 구현되었습니다. 이를 통해 BBK는 결제 속도를 수일에서 수 초로 단축하였고 24시간 365일 즉각적인 정산이 가능한 환경을 구축하였습니다. \n\n기술적으로는 원자적 전송 방식을 도입하여 다중 통화 결제 시 오류 발생을 방지하고, 매일 자동으로 일반 원장 정산 내역을 생성하여 회계 운영의 연속성을 확보하였습니다. 또한 보안을 최우선으로 고려하여 내부 가상 데스크톱 인프라를 통한 접속 환경과 mTLS 기반의 은행 간 전송, PKCS#11 표준의 키 관리 방식을 적용함으로써 엄격한 규제 환경을 준수하였습니다.\n\n이번 파일럿의 성공은 은행이 인프라를 완전히 바꾸지 않고도 최신 결제 기술을 도입할 수 있음을 증명하였습니다. 향후 BBK는 규제 기관과 협력하여 서비스 대상을 확대하고 토큰화 자산 및 프로그래밍 가능한 결제 영역까지 사업을 확장해 나갈 계획입니다.",
+    "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Mona Al-Sayed"
+      ],
+      "title": [
+        "General Manager, Operations, BBK"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-04T17:00:00.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+    "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+    "summary": "With Gemini, you can bring third-party agents from leading enterprise applications into one place and use them together to answer complex questions. But those agents don't know how the entities in one",
+    "aiSummary": "Google Cloud의 Gemini는 다양한 기업용 애플리케이션의 AI 에이전트를 결합하여 복합적인 질문을 처리할 수 있는 환경을 제공합니다. 하지만 각 에이전트는 독립적인 도메인 지식만을 보유하고 있어 시스템 간의 복잡한 관계를 이해하는 데 한계가 있습니다. 이를 해결하기 위해 Neo4j Agent를 도입하여 Gemini에 지식과 문맥을 제공하는 그래프 계층을 추가하는 전략을 제시합니다.\n\nNeo4j Agent는 Salesforce, Workday, Adobe, ServiceNow 등 여러 시스템에 분산된 데이터와 엔티티 간의 관계를 지식 그래프 형태로 구조화합니다. Gemini는 이 그래프를 활용하여 서로 다른 플랫폼에 걸친 에이전트들을 효과적으로 조율합니다. 예를 들어 신규 영업 사원 채용 시 Workday와 Salesforce의 데이터를 연동하여 계정 할당 오류를 식별하는 등 도메인 간의 지능적인 추론과 업무 수행이 가능해집니다.\n\n과거에는 지식 그래프 구축을 위해 복잡한 온톨로지 설계와 데이터 마이그레이션이 필요했으나, 이제는 Gemini의 자연어 이해 능력과 Neo4j Agent를 결합하여 자동으로 살아있는 지식 그래프를 생성할 수 있습니다. 런타임 시 Gemini는 이 그래프를 참조하여 필요한 정보만 효율적으로 추출하므로 컨텍스트 토큰 오버헤드를 70퍼센트 이상 줄이고 추론 비용을 최대 4배까지 절감할 수 있습니다.\n\n실제 연구 결과에 따르면 지식 그래프 기반의 에이전트 흐름은 모델의 환각 현상을 절반으로 줄이고 작업 성공률을 두 배 향상시키는 효과가 있습니다. Google Cloud Marketplace에서 제공하는 Neo4j Agent와 ARD와 같은 에이전트 프로토콜을 사용하면 기업 환경에서 여러 시스템을 아우르는 정교하고 신뢰도 높은 멀티 에이전트 워크플로우를 구현할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Dr. Ali Arsanjani"
+      ],
+      "title": [
+        "Sr. Director, Applied AI Engineering"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-04T17:00:00.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
     "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
     "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…",
@@ -62,6 +238,38 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited",
+    "title": "Managed Secrets with Spring Vault revisited",
+    "summary": "Managing Secrets with Vault (https://spring.io/blog/2016/06/24/managing-secrets-with-vault) was our first blog post on how Vault helps to manage secrets at scale. Here we are again, 10 years later. Th",
+    "aiSummary": "이 기사는 10년 전 Vault를 처음 소개한 이후 발전해 온 Spring Vault의 자격 증명 관리와 최근 도입된 ManagedSecret 기능을 상세히 다루고 있습니다. \n\nVault는 초기 키-값 저장소로 시작했으나 현재는 동적 및 정적 역할을 지원하며 자격 증명을 주기적으로 교체하는 핵심적인 역할을 수행합니다. 그러나 데이터베이스 연결 풀과 같은 애플리케이션 컴포넌트는 자격 증명 교체 시 발생하는 연결 끊김이나 권한 오류에 대응하기 어렵다는 기술적 한계가 존재해 왔습니다. 기존에는 리스너와 요청 비밀 정보를 개별적으로 관리해야 했기 때문에 코드의 결합도가 높고 유지보수가 복잡했습니다.\n\n이를 해결하기 위해 Spring Vault 4.1 버전에서는 ManagedSecret API가 도입되었습니다. ManagedSecret은 비밀 정보의 선언과 이를 소비하는 소비자 로직을 하나의 함수형 프로그래밍 모델로 결합하여, 비밀 정보가 생성되거나 교체될 때 람다를 통해 즉각적으로 업데이트를 수행할 수 있게 합니다. 이 방식은 이전의 흩어진 설정들을 하나로 통합하여 가독성과 표현력을 크게 높였습니다.\n\n또한 기사는 Spring Cloud Vault를 사용할 때 설정 데이터 가져오기와 ManagedSecret 빈 등록 시 발생하는 초기 비밀 정보 전달 과정의 주의 사항을 설명합니다. 마지막으로 이번 글은 2부작 중 첫 번째 파트로, 다음 편에서는 PKI 엔진을 활용한 관리형 인증서 관리에 대해 다룰 것임을 예고합니다.",
+    "url": "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "mp911de",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/4/this-week-in-rails",
+    "title": "This Week in Rails: December 4, 2026",
+    "summary": "Hi, it’s Greg. Let’s explore this week’s changes in the Rails codebase.\nUpdate the default Bun version to 1.4.5 for new applications\n1.0.1 to 1.4.5, used for ARG BUN_VERSION in the generated Dockerfil",
+    "aiSummary": "이번 Rails 업데이트는 개발 생산성 향상과 안정성 강화, 그리고 Ractor 호환성 개선에 집중했습니다.\n\n먼저 Bun 1.4.5 버전을 기본값으로 설정하고 Action View의 Prism 버전 제약 조건을 완화하여 최신 환경과의 호환성을 높였습니다. \n\nActive Record 관련 주요 변경 사항으로 lock, lock!, with_lock 메서드에 :update, :share, :no_key_update, :key_share와 같은 명명된 잠금 강도를 추가하여 데이터베이스 제어권을 강화했습니다. 또한 STI(Single Table Inheritance) 사용 시 조건 병합 로직을 개선하여 데이터 누락이나 오류를 방지했으며, 비동기 쿼리 알림 페이로드에 예외 정보를 포함하도록 수정했습니다.\n\nAction Text 및 Action View와 관련해서는 원격 이미지의 alt 태그 렌더링을 지원하고, Action Text 첨부 파일 렌더링 시 로컬 변수 전달을 가능하게 했습니다. 이외에도 Scaffold 생성 시 네임스페이스 처리를 개선하고, JSON 요청 매개변수의 잘못된 인코딩 키를 미리 제거하여 오류 발생을 방지했습니다.\n\n성능 및 보안 부문에서는 ActionController의 렌더러와 fragment_cache_keys, serialized attribute 데코레이터 등을 Ractor 환경에서 공유 가능하도록 개선했습니다. 또한 Frozen 객체에 대한 불필요한 변경 시도를 차단하여 FrozenError 발생을 해결했으며, 보안 측면에서 http_basic_authenticate_with 사용 시 빈 암호 전달을 더 이상 허용하지 않도록 폐기 예정임을 알렸습니다.\n\n그 외에도 MySQL에서 remove_column 사용 시 제약 옵션이 무시되던 현상을 수정하고, Journey::Scanner의 리터럴 토큰화 오류와 다양한 테스트 헬퍼 및 쿼리 처리 과정에서의 예외 처리 문제를 해결하여 전반적인 프레임워크의 안정성을 높였습니다.",
+    "url": "https://rubyonrails.org/2026/12/4/this-week-in-rails",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Greg",
+    "pubDate": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T22:37:53.529Z",
+    "tags": [
+      "Rails",
+      "Ruby"
     ]
   },
   {
