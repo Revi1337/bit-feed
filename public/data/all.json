@@ -1,5 +1,117 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.165.2",
+    "title": "0.165.2",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI 버전 0.165.2가 업데이트되었습니다. 이번 업데이트에서는 코딩 에이전트가 새로운 기능과 권장 패턴을 활용하도록 돕는 공식 기술이 포함되었으며 uvx library-skills 명령어를 통해 프로젝트에 설치할 수 있습니다.\n\n주요 수정 사항으로 OpenTelemetry 1.46 버전과의 로깅 호환성 문제가 해결되었습니다. 또한 문서 업데이트를 통해 Pydantic의 Json 타입을 사용할 때 발생할 수 있는 CSRF 위험성에 대한 안내가 추가되었습니다. 내부적으로는 Artifact Viewer를 활용하여 커버리지 보고서를 게시하도록 개선되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.165.2",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-05T12:53:02.000Z",
+    "fetchedAt": "2026-12-05T16:27:42.025Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.5.25",
+    "title": "1.5.25",
+    "summary": "Added opt-in Kitty graphics protocol passthrough inside tmux (3.3+ with set -g allow-passthrough on) when AGY_CLI_GRAPHICS=kitty is set, enabling inline artifact images, diagrams, math, and /swarm boa",
+    "aiSummary": "이번 1.5.25 업데이트에서는 터미널 그래픽 및 원격 에이전트 기능이 대폭 개선되었습니다. Kitty 그래픽 프로토콜을 tmux 내부에서 사용할 수 있도록 지원하여 이미지나 다이어그램 등을 로컬 및 SSH 환경에서 인라인으로 표시할 수 있습니다. 또한 원격 에이전트 세션의 프로젝트 생성 시 Setup Script 단계를 추가하여 설정을 미리 확인하거나 편집할 수 있도록 개선했습니다. 환경 변수 명칭을 CLI_GRAPHICS에서 AGY_CLI_GRAPHICS로 변경하였으며, 터미널 기능 감지 범위를 iTerm2, WezTerm, Alacritty 등 15종의 터미널로 확대하여 24비트 트루컬러 지원을 강화했습니다.\n\nMCP 서버 도구 이름 접두사 검증 기능과 /swarm 조정 기능의 안정성이 향상되었습니다. 다중 모달 요청 시 비디오, 오디오, 문서 처리 메타데이터를 포함하도록 개선하여 외부 빌드와의 호환성을 높였으며, 조직의 AI 크레딧 소진 시 안내 문구와 링크를 명확히 표시하도록 업데이트했습니다. \n\n그 외에도 다양한 버그 수정이 이루어졌습니다. 윈도우와 macOS 환경에서 시스템 프록시가 설정된 경우의 인증 타임아웃 문제를 해결하고, OAuth 토큰 갱신 시 기존 파일이 삭제되던 결함을 수정했습니다. 원격 제어 연결 시 네트워크 불안정으로 인한 연결 지연을 방지하기 위해 HTTP/2 킵얼라이브를 도입하고, 5시간 사용량 제한 안내 메시지의 정확성을 높였습니다. \n\n사용자 인터페이스 측면에서는 /theme 테마 미리보기 기능을 개선하고, 라이트 모드에서 커서 가시성을 확보하기 위해 반전 색상을 적용했습니다. 대화창 내의 멀티바이트 문자 깨짐 현상과 마크다운 URL 줄바꿈 문제를 해결하였으며, 텍스트 복사 시 불필요한 줄바꿈이 삽입되던 현상을 수정했습니다. 마지막으로 Remote Control 브라우저 뷰에서 발생하는 웹 워커 오류, 취소 버튼의 레이스 컨디션, 경로 표기 오류 등을 수정하여 전반적인 안정성을 크게 향상시켰습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-05T06:20:01.000Z",
+    "fetchedAt": "2026-12-05T16:27:42.025Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://inside.java/newscast/118/",
+    "title": "Everything Great in JDK 28 - Inside Java Newscast #118",
+    "summary": "Also available as Inside Java Podcast #77:\n\t\t\t\t\n\t\t\t\n\t\t\tJDK entered ramp-down phase 1 a few days ago, which means its feature set is now frozen. Time to go over all improvments: the finalization of the",
+    "aiSummary": "JDK 28이 램프다운 1단계에 진입하며 주요 기능이 확정되었습니다. 이번 업데이트는 Java 플랫폼의 성능 향상과 현대화를 위한 다양한 API 개선 및 새로운 기술 도입을 포함합니다.\n\n우선 PEM API와 구조적 동시성 API가 최종 확정되었습니다. 또한 ZGC에 대한 주요 성능 개선 사항과 AOT 코드 컴파일 기술이 도입되어 메모리 관리 효율과 실행 속도가 한층 강화되었습니다.\n\n미리보기 기능으로는 Value Classes, 엄격한 필드 초기화, Lazy Constants가 추가되어 개발자들에게 더 유연하고 효율적인 프로그래밍 방식을 제공합니다.\n\n마지막으로 인큐베이션 단계로 JSON API와 Vector API가 포함되었습니다. 해당 API들은 Java 표준 라이브러리 내에서 데이터 처리와 고성능 컴퓨팅 작업을 보다 쉽게 수행할 수 있도록 설계되었습니다.",
+    "url": "https://inside.java/newscast/118/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Nicolai Parlog",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-05T16:27:42.025Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_dbms_job-v21-released-3466/",
+    "title": "pg_dbms_job v2.1 released\n",
+    "summary": "Jonkoping, Sweden - December 04, 2026\nPostgreSQL DBMS_JOB compatibility extension\npg_dbms_job is a new PostgreSQL extension to create, manage and use Oracle-style DBMS_JOB scheduled job. The use and b",
+    "aiSummary": "PostgreSQL에서 Oracle 스타일의 DBMS_JOB 기능을 구현할 수 있게 해주는 확장 프로그램인 pg_dbms_job의 v2.1 버전이 출시되었습니다. 이번 업데이트의 핵심은 서버 운영 중 스케줄러가 종료될 경우 이를 자동으로 재시작하도록 수정한 것입니다. 이전 버전에서는 특정 종료 신호 발생 시 스케줄러가 비정상적으로 정지되어 서버 재시작 전까지 작업이 실행되지 않는 문제가 있었으나, 이번 조치로 안정성이 향상되었습니다.\n\npg_dbms_job은 PostgreSQL 환경에서 예약된 작업을 생성하고 관리할 수 있도록 지원하며, SQL 명령어나 plpgsql 코드, 기존 저장 프로시저를 비동기적으로 실행할 수 있습니다. 작업은 큐를 통해 예약하거나 즉시 실행할 수 있으며, 실행 간격 및 다음 실행 일시를 지정하여 유연하게 관리할 수 있습니다.\n\n이 시스템은 별도의 데몬 프로세스를 통해 작업을 실행하며, 데이터베이스에 작업이 제출되거나 변경될 때 발생하는 NOTIFY 이벤트를 감지하여 실시간성을 확보합니다. 이벤트가 없는 경우 기본적으로 5초 간격으로 작업 대기열을 확인합니다. 기본적으로 최대 1,000개의 작업을 동시에 처리할 수 있으며, 안정적인 운영을 위해 백그라운드 워커 대신 외부 스케줄러 데몬 방식을 채택하고 있습니다. 해당 프로젝트는 PostgreSQL 라이선스를 따르는 오픈 소스로 운영되며, Hexacluster Corp.의 Gilles Darold에 의해 개발되었습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_dbms_job-v21-released-3466/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-05T16:27:42.025Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/how-2027-call-for-proposals-is-open-3465/",
+    "title": "HOW 2027 Call for Proposals Is Open\n",
+    "summary": "HOW 2027 is accepting proposals for its PostgreSQL and IvorySQL conference through February 18, 2027. HOW 2027 is also listed in the PostgreSQL Events calendar.\nHOW is a community-driven technical con",
+    "aiSummary": "PostgreSQL 및 IvorySQL 기술 컨퍼런스인 HOW 2027이 발표 제안을 접수하기 시작했습니다. 2027년 4월 16일부터 18일까지 중국 베이징에서 개최되는 이번 행사는 개발자, 데이터베이스 관리자, 오픈 소스 기여자들을 대상으로 하며 PostgreSQL 관련 기술과 오픈 소스 데이터베이스 전반을 다룹니다.\n\n발표 주제는 PostgreSQL 내부 구조, 쿼리 성능 최적화, 고가용성, 운영 노하우, AI 및 벡터 검색, IvorySQL과 데이터베이스 마이그레이션 등입니다. 발표 언어는 영어와 중국어 만다린어 중에서 선택할 수 있으며, 경험이 풍부한 연사뿐만 아니라 신규 연사도 환영합니다.\n\n제안서 제출 마감 기한은 2027년 2월 18일 오후 11시 59분(베이징 시간 기준)입니다. 별도의 계정 생성 없이 HOW 2027 공식 웹사이트를 통해 제출할 수 있으며, 관련 문의는 지정된 이메일로 가능합니다.",
+    "url": "https://www.postgresql.org/about/news/how-2027-call-for-proposals-is-open-3465/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-05T16:27:42.025Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgbadger-v134-has-been-released-3463/",
+    "title": "pgbadger v13.4 has been released\n",
+    "summary": "Jonkoping, Sweden - December 04, 2026\npgBadger\npgBadger is a PostgreSQL performance analyzer, built for speed with\nfully detailed reports based on your PostgreSQL log files.\npgBadger 13.4 was released",
+    "aiSummary": "PostgreSQL 성능 분석 도구인 pgBadger가 버전 13.4로 업데이트되었습니다. 이번 릴리스는 기존 사용자들이 제기한 문제들을 해결하고 기능을 개선한 유지보수 버전입니다.\n\n주요 변경 사항으로 호스트별 연결 수를 확인할 수 있는 시계열 그래프가 추가되었습니다. 이제 특정 기간 동안 호스트별 연결 변화를 추적할 수 있으며, 상위 호스트를 설정하여 그래프를 효율적으로 시각화할 수 있습니다. 또한 쿼리 및 세션 시간 히스토그램이 기록된 로그 지속 시간에 따라 자동으로 조정되도록 개선되어 별도의 설정 없이도 유연한 분석이 가능해졌습니다.\n\n클라우드 환경에 대한 지원도 강화되었습니다. Google Cloud Logging을 통해 내보낸 AlloyDB 및 CloudSQL 로그 파싱을 지원하며, Azure Database for PostgreSQL의 아카이브 로그에 대한 자동 인식 및 분석 기능이 추가되었습니다.\n\n이 외에도 HTML 보고서 내 쿼리 및 에러 항목에 영구 링크(Permalink)를 추가하여 특정 항목을 직접 참조할 수 있게 개선되었습니다. 또한 밀리초 단위로 반올림되던 실행 시간 데이터를 소수점 셋째 자리까지 표시하도록 변경하여 정밀한 성능 측정이 가능해졌습니다. 자세한 변경 사항은 GitHub의 릴리스 노트를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgbadger-v134-has-been-released-3463/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-05T16:27:42.025Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/ivorysql-60-released-based-on-postgresql-190-with-new-oracle-compatibility-features-and-real-time-query-analytics-3464/",
+    "title": "IvorySQL 6.0 Released - Based on PostgreSQL 19.0 with new Oracle Compatibility Features and Real-time Query Analytics\n",
+    "summary": "Dear Community,\nWe are pleased to announce the release of IvorySQL 6.0, based on PostgreSQL 19.0. This major release expands Oracle compatibility, introduces real-time query analytics capabilities, br",
+    "aiSummary": "IvorySQL 6.0이 PostgreSQL 19.0을 기반으로 정식 출시되었습니다. 이번 업데이트의 핵심은 Oracle 호환성을 대폭 강화하고 실시간 쿼리 분석 기능을 도입한 것입니다.\n\nPostgreSQL 19.0 커널을 채택함에 따라 새로운 REPACK 명령어, 자동 I/O 스케일링, 향상된 논리적 복제 기능 등 최신 성능 개선 사항을 모두 포함하고 있습니다. Oracle 호환성 측면에서는 CREATE TYPE을 통한 객체 타입 정의, PL/iSQL의 자율 트랜잭션 및 다양한 내장 패키지, 그리고 Oracle 스타일의 SQL 함수와 DDL 구문을 대거 추가하여 기존 Oracle 사용자의 전환 편의성을 높였습니다.\n\n실시간 분석을 위해 Apache Iceberg 컬럼 미러링을 지원하며, pg_duckdb와 pg_mooncake 등의 업데이트를 통해 트랜잭션 테이블에 대한 효율적인 분석 쿼리 수행이 가능해졌습니다.\n\n사용성 개선을 위해 PGNexus 플랫폼을 통한 클라우드 샌드박스 환경을 제공하며, 설치 없이 브라우저에서 바로 기능을 체험할 수 있습니다. 또한 x86, ARM, MIPS, LoongArch 등 다양한 아키텍처를 지원하고, Docker Compose나 Helm 등을 활용한 컨테이너 기반의 배포도 더욱 간편해졌습니다.\n\n이외에도 기여자를 위한 자동 CLA 서명 시스템 도입, 34종에 달하는 외부 확장 프로그램 지원, 그리고 데이터베이스 수명 주기를 통합 관리하는 IvorySQL Cloud 6.0 플랫폼 공개를 통해 전반적인 생태계 완성도를 높였습니다.",
+    "url": "https://www.postgresql.org/about/news/ivorysql-60-released-based-on-postgresql-190-with-new-oracle-compatibility-features-and-real-time-query-analytics-3464/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-05T16:27:42.025Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
     "title": "Billing contact email verification is now available",
     "summary": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit…",
