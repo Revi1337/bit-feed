@@ -33,6 +33,24 @@
     ]
   },
   {
+    "id": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry Claude{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Joint statement from Anthropic and OpenAI on recent advances in cry",
+    "aiSummary": "Anthropic와 OpenAI는 최근 미공개 모델을 테스트하던 중 기존 인터넷 보안 체계를 지탱하는 암호학의 근본적인 수학적 취약점을 발견하였습니다. 해당 취약점은 기존에 존재하던 문제로 대중에게 즉각적인 위협이 되지 않으며, NIST가 제시한 post-quantum 표준의 안전성에는 영향을 미치지 않습니다.\n\n두 기업은 발견 즉시 미국 정부에 보고하였으며, 이 문제를 해결하기 위해 긴밀히 협력하고 있습니다. 또한 양사는 정부가 권고하는 post-quantum cryptography로의 전환을 가속화할 필요성에 깊이 공감하며, 자체적인 시스템 마이그레이션 계획을 앞당겨 2027년 상반기까지 완료할 예정입니다.\n\n이번 연구 결과는 AI 모델의 암호학적 능력을 사전에 검증하여 보안을 강화하려는 노력의 일환입니다. Anthropic와 OpenAI는 잠재적 공격자보다 앞서 대응하기 위해 관련 정보를 정부와 공유하는 한편, 구체적인 방법론이나 취약점 상세 정보에 대한 접근을 제한하고 모델의 보안을 한층 강화하였습니다. 두 기업은 책임 있는 연구를 지속하는 것이 암호학적 도전에 대응하는 최선의 방법이라고 강조합니다.",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "category": "인공지능",
+    "source": "Anthropic News",
+    "author": "Anthropic",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-06T04:03:14.969Z",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI",
+      "LLM"
+    ]
+  },
+  {
     "id": "https://inside.java/newscast/118/",
     "title": "Everything Great in JDK 28 - Inside Java Newscast #118",
     "summary": "Also available as Inside Java Podcast #77:\n\t\t\t\t\n\t\t\t\n\t\t\tJDK entered ramp-down phase 1 a few days ago, which means its feature set is now frozen. Time to go over all improvments: the finalization of the",

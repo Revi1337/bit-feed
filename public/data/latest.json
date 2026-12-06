@@ -33,6 +33,24 @@
     ]
   },
   {
+    "id": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry Claude{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Joint statement from Anthropic and OpenAI on recent advances in cry",
+    "aiSummary": "Anthropic와 OpenAI는 최근 미공개 모델을 테스트하던 중 기존 인터넷 보안 체계를 지탱하는 암호학의 근본적인 수학적 취약점을 발견하였습니다. 해당 취약점은 기존에 존재하던 문제로 대중에게 즉각적인 위협이 되지 않으며, NIST가 제시한 post-quantum 표준의 안전성에는 영향을 미치지 않습니다.\n\n두 기업은 발견 즉시 미국 정부에 보고하였으며, 이 문제를 해결하기 위해 긴밀히 협력하고 있습니다. 또한 양사는 정부가 권고하는 post-quantum cryptography로의 전환을 가속화할 필요성에 깊이 공감하며, 자체적인 시스템 마이그레이션 계획을 앞당겨 2027년 상반기까지 완료할 예정입니다.\n\n이번 연구 결과는 AI 모델의 암호학적 능력을 사전에 검증하여 보안을 강화하려는 노력의 일환입니다. Anthropic와 OpenAI는 잠재적 공격자보다 앞서 대응하기 위해 관련 정보를 정부와 공유하는 한편, 구체적인 방법론이나 취약점 상세 정보에 대한 접근을 제한하고 모델의 보안을 한층 강화하였습니다. 두 기업은 책임 있는 연구를 지속하는 것이 암호학적 도전에 대응하는 최선의 방법이라고 강조합니다.",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "category": "인공지능",
+    "source": "Anthropic News",
+    "author": "Anthropic",
+    "pubDate": "2026-12-05T00:00:00.000Z",
+    "fetchedAt": "2026-12-06T04:03:14.969Z",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI",
+      "LLM"
+    ]
+  },
+  {
     "id": "https://inside.java/newscast/118/",
     "title": "Everything Great in JDK 28 - Inside Java Newscast #118",
     "summary": "Also available as Inside Java Podcast #77:\n\t\t\t\t\n\t\t\t\n\t\t\tJDK entered ramp-down phase 1 a few days ago, which means its feature set is now frozen. Time to go over all improvments: the finalization of the",
@@ -2271,38 +2289,6 @@
     "tags": [
       "ElasticSearch",
       "NoSQL"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/1237979735/1.5.20",
-    "title": "1.5.20",
-    "summary": "Added agy conversations compact to shrink idle saved conversations by deduplicating repeated turn metadata while keeping the original files as backups, with --dry-run, --yes, --undo, and --delete-back",
-    "aiSummary": "agy conversations compact 기능을 추가하여 중복된 메타데이터를 제거함으로써 유휴 저장된 대화 파일의 크기를 효율적으로 줄였습니다. 이 과정에서 원본 파일을 백업으로 유지하며 dry-run, yes, undo, delete-backups 옵션을 통해 백업 파일의 미리보기, 복구 및 삭제를 지원합니다. 또한 agy conversations list를 통해 백업 디스크 사용량을 확인하고 agy conversations clean으로 불필요한 백업을 삭제할 수 있습니다.\n\nconfig 메뉴의 사용자 경험을 개선하여 Editor Mode와 Voice와 같은 다중 설정 그룹을 단일 요약 행으로 통합했습니다. 해당 행은 Enter나 화살표 키로 상세 설정 페이지에 접근할 수 있으며 Esc 키로 이전 화면으로 돌아갈 수 있습니다. 검색 상자에서는 여전히 모든 하위 설정을 직접 검색할 수 있습니다.\n\nGemini API 등을 포함한 커스텀 모델 설정에서 xhigh 및 max 추론 노력을 지정할 수 있도록 개선되었으며 max 옵션은 Gemini Developer API 요청 코드에서 직접 처리하도록 변경되었습니다.\n\n다른 애플리케이션에서 저장한 대화 세션이 목록에 노출되거나 로드 시 오류가 발생하던 문제를 해결했습니다. 이제 타사 앱의 세션은 목록에서 숨겨지며 로드 시 명확한 JSON-RPC 오류 메시지를 반환합니다.\n\n헤드리스 세션 실행 시 존재하지 않는 대화 ID를 입력하면 자동으로 새로운 대화를 생성하던 버그를 수정하여 이제 오류와 함께 즉시 종료됩니다. 또한 터미널 화면을 다시 그릴 때 인라인 렌더링 모드에서 대화 내용이 지워지던 표시 오류를 수정하였습니다.",
-    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20",
-    "category": "IDE & 개발 도구",
-    "source": "Antigravity CLI",
-    "author": "haofan",
-    "pubDate": "2026-11-29T03:17:50.000Z",
-    "fetchedAt": "2026-11-29T03:49:10.715Z",
-    "tags": [
-      "Antigravity",
-      "CLI",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://inside.java/2026/11/29/jvm-memory-debugging/",
-    "title": "Transforming JVM Memory Troubleshooting: AI Agents and LangChain4j in Action",
-    "summary": "Memory-related issues remain a common challenge in Java-based applications, leading to heap exhaustion, performance degradation, and even system failures. Out-of-memory errors are particularly devasta",
-    "aiSummary": "Java 기반 애플리케이션에서 발생하는 힙 부족이나 성능 저하, 시스템 중단과 같은 메모리 관련 문제는 여전히 개발자들에게 큰 과제입니다. 이번 세션에서는 heap dump, GC log, NMT output 등 다양한 진단 데이터를 수집하고 분석하는 전통적인 방식과 함께 AI를 활용한 혁신적인 문제 해결 전략을 제시합니다.\n\n특히 LangChain4j를 기반으로 구축된 AI 에이전트가 어떻게 복잡한 진단 데이터를 신속하게 분석하고 오류 간의 상관관계를 파악하여 구체적인 해결책을 제안할 수 있는지 설명합니다. 이러한 AI 기반 접근 방식은 메모리 문제를 빠르게 식별하여 다운타임을 줄이고 애플리케이션의 성능을 최적화하는 데 중요한 역할을 합니다. JavaOne 2026 재생 목록을 통해 관련 전략과 실무 사례를 더욱 상세히 확인할 수 있습니다.",
-    "url": "https://inside.java/2026/11/29/jvm-memory-debugging/",
-    "category": "프로그래밍 언어",
-    "source": "Inside Java",
-    "author": "Poonam Parhar",
-    "pubDate": "2026-11-29T00:00:00.000Z",
-    "fetchedAt": "2026-11-29T16:23:30.861Z",
-    "tags": [
-      "Java"
     ]
   }
 ]
