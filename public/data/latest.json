@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://www.cursor.com/changelog/multiplayer-slack",
+    "title": "Multiplayer Agents Everywhere you Work",
+    "summary": "Dec 7, 2026 · ChangelogMultiplayer Agents Everywhere you Work\nCloud Agents are now built for multiplayer teamwork and steering by default. Mention @Build in any channel, thread, epic, or PR, and teamm",
+    "aiSummary": "Cloud Agents가 다수의 팀원이 협업하고 에이전트를 공동 제어할 수 있는 멀티플레이어 환경을 기본적으로 지원합니다. Slack, Microsoft Teams, Linear, GitHub, Jira와 같은 공유 플랫폼에서 @Build를 언급하면 팀원들이 즉시 에이전트의 작업에 참여하여 맥락을 추가하거나 진행 방향을 수정할 수 있습니다.\n\n에이전트는 개인 계정이 아닌 팀 소유의 서비스 계정으로 운영되어 개인 자격 증명이나 파일이 외부로 노출되지 않는 보안 환경을 보장합니다. 또한 작업 수행 시 각 사용자의 권한, 인증, 청구 정보를 개별적으로 적용하므로, 작업 책임이 명확하며 협업 과정에서 보안 사고를 방지합니다.\n\n협업 효율을 위해 에이전트는 실시간으로 작업 현황을 공유하며, 필요한 경우 스레드 내에서 적절한 권한을 가진 팀원에게 직접 승인을 요청합니다. 이러한 시스템을 활용하기 위해서는 팀 단위의 설정 확인이 필요하며, 기존의 개인별 설정이나 로컬 환경 기반의 워크플로우를 팀 레벨의 구성으로 전환해야 합니다.",
+    "url": "https://www.cursor.com/changelog/multiplayer-slack",
+    "category": "IDE & 개발 도구",
+    "source": "Cursor Changelog",
+    "author": "Cursor Team",
+    "pubDate": "2026-12-07T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T04:21:08.158Z",
+    "tags": [
+      "Cursor",
+      "Editor"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.165.2",
     "title": "0.165.2",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
@@ -2160,149 +2176,6 @@
     "source": "Elastic Blog",
     "author": "Oksana Abramovych",
     "pubDate": "2026-11-30T05:00:00.000Z",
-    "fetchedAt": "2026-11-30T20:23:21.473Z",
-    "tags": [
-      "ElasticSearch",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
-    "title": "This Week in Spring - December 1st, 2026 ",
-    "summary": "Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the",
-    "aiSummary": "Spring AI 2.1이 공식 출시되었습니다. 이번 업데이트는 Java 개발자가 Spring 생태계 내에서 ChatClient, RAG, 도구 호출, 세션 메모리, MCP 지원 및 관측 가능성 기능을 활용하여 AI 애플리케이션을 직접 구축할 수 있도록 지원합니다. 또한, 새롭게 추가된 DecisionModel API는 예/아니오, 선택, 점수 확인 등의 정형화된 질문에 대해 확률값을 제공하며 Ollama, OpenAI 등을 지원하여 로컬 환경에서 빠른 응답 속도를 보여줍니다.\n\n로컬 환경에서의 AI 활용 사례도 주목받고 있습니다. Qxotic을 활용해 클라우드 서비스 의존 없이 Spring AI와 Spring Boot 앱에서 음성 입출력을 구현하는 방법이 소개되었으며, 개발자 콘솔인 BootUI 2.6.0은 로컬 실행 환경을 검사하고 AI 에이전트에게 런타임 컨텍스트를 제공하는 기능을 개선하였습니다.\n\n개발 환경 및 언어와 관련해서는 JVM 라이브러리 사용이 코딩 에이전트의 비용 효율성에 미치는 영향이 분석되었습니다. 연구 결과 컴파일된 라이브러리의 바이트코드를 그대로 읽는 방식은 비용 효율적이며 토큰 사용량 증가는 주로 부족한 정보로 인해 발생하는 추가 작업 때문임이 확인되었습니다. 이 외에도 Rust 1.100에서 Never 타입이 도입된 소식과 JetBrains의 CEO Kirill Skrygan과 함께 나눈 AI 시대의 IDE 미래에 대한 토론, 사용자 맞춤형 인터페이스를 지향하는 Living Software 개념이 함께 다루어졌습니다. 마지막으로 Spring Boot와 Thymeleaf, Shadleaf를 사용하여 도움말 데스크 앱을 구축한 실무 사례가 공유되었습니다.",
-    "url": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
-    "category": "백엔드",
-    "source": "Spring Engineering",
-    "author": "joshlong",
-    "pubDate": "2026-11-30T04:19:24.596Z",
-    "fetchedAt": "2026-11-30T04:19:24.596Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://astro.build/blog/whats-new-november-2026/",
-    "title": "What's new in Astro - November 2026",
-    "summary": "November 2026 - Starlight 0.43, conference videos, and more!",
-    "aiSummary": "2026년 11월 Astro 업데이트 소식입니다. 이번 업데이트에서는 Starlight 0.43 버전이 새롭게 출시되었으며 지난 컨퍼런스 영상들이 공개되었습니다. 그 외에도 주요한 기술적 변화와 소식들이 포함되어 있습니다.",
-    "url": "https://astro.build/blog/whats-new-november-2026/",
-    "category": "프론트엔드",
-    "source": "Astro Blog",
-    "author": "Astro Blog",
-    "pubDate": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-01T11:56:44.190Z",
-    "tags": [
-      "Astro"
-    ]
-  },
-  {
-    "id": "https://inside.java/2026/11/30/quality-heads-up/",
-    "title": "JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up",
-    "summary": "The OpenJDK Quality Group (https://wiki.openjdk.org/display/quality/Quality+Outreach) promotes the testing of FOSS projects with OpenJDK early-access builds as a way to improve the overall quality of ",
-    "aiSummary": "OpenJDK Quality Group은 JDK 28에서 jlink 도구의 strip-debug 플러그인 기능이 변경됨을 알렸습니다. 기존에는 외부 네이티브 디버그 파일이 포함된 모듈을 링크할 때 해당 파일들이 런타임 이미지에 그대로 복사되는 문제가 있었습니다.\n\nJDK 28부터는 strip-debug 플러그인이 이러한 외부 디버그 심볼 파일을 생성되는 이미지에서 제외합니다. 플랫폼별로 리눅스와 AIX의 .debuginfo 및 .diz 파일, macOS의 .dSYM 번들과 .diz 파일, 그리고 윈도우의 .pdb, .map, .diz 파일이 삭제 대상에 포함됩니다.\n\n기존과 같이 외부 디버그 파일을 유지해야 하는 사용자는 기존 플러그인 대신 --strip-java-debug-attributes와 --strip-native-debug-symbols=exclude-debuginfo-files 옵션을 조합하여 사용해야 합니다. 관련 상세 정보는 JDK-8387324에서 확인할 수 있습니다.",
-    "url": "https://inside.java/2026/11/30/quality-heads-up/",
-    "category": "프로그래밍 언어",
-    "source": "Inside Java",
-    "author": "Ana-Maria Mihalceanu",
-    "pubDate": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-30T20:23:21.473Z",
-    "tags": [
-      "Java"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
-    "title": "From ChatMemory to the Session API in Spring AI 2.1",
-    "summary": "Spring AI: Session API (https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/memory/session/index.html) | Migrating to Session Memory (https://docs.spring.io/spring-ai/reference/2.1-SNAPSHOT/upgrad",
-    "aiSummary": "Spring AI 2.1 버전이 출시되면서 기존 ChatMemory API와 관련 저장소 및 MessageChatMemoryAdvisor가 비권장(deprecated) 대상으로 지정되었으며, 이는 향후 Spring AI 3.0.0에서 완전히 제거될 예정입니다. 이를 대체하기 위해 새롭게 도입된 Session API는 대화 내용을 추가 전용(append-only) 이벤트 로그 형태로 기록하여 보다 정교한 상태 관리를 가능하게 합니다.\n\n이전의 ChatMemory는 대화 메시지 목록을 단순히 저장하고 일정 크기를 넘으면 오래된 메시지를 삭제하는 방식을 취했으나, Session API는 도구 호출과 결과를 포함한 전체 대화 이력을 보존합니다. 모델은 이 전체 로그 중에서 필요한 부분만 뷰(view)를 통해 확인하며, 이 과정에서 대화 이력의 삭제 없이 컴팩션(compaction) 기술을 통해 모델의 컨텍스트를 효율적으로 관리합니다.\n\n마이그레이션 방법은 크게 세 단계로 진행됩니다. 먼저 기존 의존성을 Session 관련 스타터로 교체하고, 기존 메모리 어드바이저를 SessionAdvisors로 변경한 뒤, 각 호출 시점에 세션 아이디를 전달하도록 코드를 수정해야 합니다. Session API는 JDBC를 기반으로 하며 다양한 데이터베이스를 지원합니다.\n\n컴팩션은 특정 트리거와 전략에 따라 수행되며, 필요 시 ChatModelSummarizer를 사용하여 제거된 이벤트 내용을 요약한 뒤 이를 뷰에 포함할 수 있습니다. 또한 세션 로그에 보존된 전체 이력은 SessionRecallTools를 통해 모델이 직접 검색하여 활용할 수 있습니다. 이러한 설계는 영속적인 세션 상태와 실행 주체를 분리함으로써 이벤트 소싱 원칙을 준수하고, 보다 견고한 에이전트 시스템을 구축할 수 있도록 돕습니다.",
-    "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
-    "category": "백엔드",
-    "source": "Spring Engineering",
-    "author": "tzolov",
-    "pubDate": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-30T20:23:21.473Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "/blog/race-conditions-in-serverless-apps",
-    "title": "Race conditions in serverless apps: fix them in Postgres",
-    "summary": "Why serverless apps oversell stock, double-book slots and lose updates, and four Postgres fixes with SQL and Prisma ORM 8 code: atomic updates, FOR UPDATE, version columns and constraints.",
-    "aiSummary": "Serverless 환경에서 발생하는 동시성 제어 문제는 재고 초과 판매, 중복 예약, 데이터 업데이트 손실 등 심각한 오류를 야기할 수 있습니다. 이러한 Race conditions 문제를 해결하기 위해 Postgres와 Prisma ORM을 활용한 네 가지 핵심 전략을 제시합니다.\n\n첫 번째는 Atomic updates를 사용하는 방법입니다. SQL의 SET 쿼리를 활용해 데이터베이스 수준에서 직접 값을 증감시킴으로써 애플리케이션 상태와 무관한 일관성을 유지할 수 있습니다.\n\n두 번째는 SELECT FOR UPDATE 구문을 사용하는 방식입니다. 특정 로우를 조회하는 동안 해당 행에 잠금을 설정하여 다른 트랜잭션이 접근하지 못하도록 제어함으로써 데이터 무결성을 보장합니다.\n\n세 번째는 버전 컬럼을 활용한 낙관적 락 전략입니다. 레코드마다 버전 번호를 부여하고 업데이트 시 해당 버전이 일치하는지 확인하여, 데이터가 변경되었을 경우 업데이트를 차단하거나 재시도하는 방식을 취합니다.\n\n네 번째는 데이터베이스의 제약 조건인 Constraints를 적극적으로 활용하는 것입니다. CHECK 제약 조건 등을 통해 비즈니스 로직의 규칙을 데이터베이스 수준에서 강제함으로써 논리적 오류가 데이터에 반영되는 것을 원천적으로 방지합니다.",
-    "url": "https://www.prisma.io/blog/race-conditions-in-serverless-apps",
-    "category": "백엔드",
-    "source": "Prisma Blog",
-    "author": "Prisma Blog",
-    "pubDate": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-30T20:23:21.473Z",
-    "tags": [
-      "Prisma",
-      "ORM",
-      "Database"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/",
-    "title": "pgDay Paris 2027: A PostgreSQL rendezvous in Paris\n",
-    "summary": "pgDay Paris 2027 returns on Thursday, March 18, 2027, at the Paris Marriott Opera Ambassador. Whether you work with PostgreSQL every day or tinker with it in your spare time, join us for a day of talk",
-    "aiSummary": "PostgreSQL 커뮤니티 행사인 pgDay Paris 2027이 오는 2027년 3월 18일 파리 Marriott Opera Ambassador에서 개최됩니다. 이번 행사는 PostgreSQL과 관련된 다양한 개발 경험과 운영 노하우를 공유하는 자리로 구성됩니다.\n\n발표 세션 모집인 Call for Papers는 2027년 1월 10일까지 진행하며 개발, 운영, 성능 최적화, 도구 활용 등 실무적인 경험을 가진 발표자들의 참여를 기다립니다. 참가 등록은 현재 가능하며 2월 18일까지는 얼리버드 티켓 혜택을 제공합니다.\n\n기업들을 위한 후원 프로그램인 Call for Sponsors는 2026년 12월 3일부터 시작됩니다. Partner와 Supporter 등 두 가지 후원 등급을 통해 PostgreSQL 커뮤니티와 교류하고 조직의 가치를 알릴 기회를 제공합니다.",
-    "url": "https://www.postgresql.org/about/news/pgday-paris-2027-a-postgresql-rendezvous-in-paris-3455/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-30T20:23:21.473Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/",
-    "title": "arcodash 0.2: open-source SQL dashboards with scheduled data checks, with PostgreSQL support\n",
-    "summary": "arcodash is a new open-source (AGPL-3.0) project for SQL dashboards and data checks. You write SQL against a data source, build dashboards, and attach checks for freshness, null rate and row counts th",
-    "aiSummary": "arcodash 0.2는 SQL 기반의 데이터 대시보드 구축과 데이터 검증을 지원하는 오픈소스 프로젝트입니다. 사용자는 데이터 소스에 대해 SQL 쿼리를 작성하여 대시보드를 생성하고 데이터의 최신성, 결측치 비율, 행 개수 등을 확인하는 검사 기능을 설정할 수 있습니다. 검사 과정에서 오류가 발생하면 Slack이나 이메일을 통해 즉시 알림을 받을 수 있습니다.\n\n이 프로젝트는 데이터 소스로 PostgreSQL을 지원하며 자체 상태 정보인 쿼리, 대시보드, 일정, 검사 이력 등을 저장하는 용도로도 PostgreSQL을 활용합니다. 데이터 소스 연결 시에는 읽기 전용 권한만으로 충분합니다.\n\n백엔드와 워커는 Rust 언어로 개발되었으며 작업 대기열 관리를 위해 Valkey를 사용합니다. Docker Compose를 통한 자체 호스팅 방식을 지원하며 현재 버전 0.2.0은 초기 베타 단계입니다.",
-    "url": "https://www.postgresql.org/about/news/arcodash-02-open-source-sql-dashboards-with-scheduled-data-checks-with-postgresql-support-3453/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-30T20:23:21.473Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.elastic.co/blog/elastic-aws-data-competency",
-    "title": "Elastic achieves the new AWS Data Competency",
-    "summary": "Elastic has been recognized in the new AWS Data Competency in five categories: Data Analytics Platforms; Data Governance and Security; Data Integration and Preparation; Specialized Databases; and BI &",
-    "aiSummary": "Elastic이 AWS로부터 새로운 AWS Data Competency를 획득하였습니다.\n\n이번 인증은 Data Analytics Platforms, Data Governance and Security, Data Integration and Preparation, Specialized Databases, 그리고 BI & Data Visualization 등 총 5개 부문에 걸쳐 이루어졌습니다. 이는 해당 분야에서 Elastic의 기술적 역량과 서비스 품질이 AWS로부터 공식적으로 인정받았음을 의미합니다.",
-    "url": "https://www.elastic.co/blog/elastic-aws-data-competency",
-    "category": "데이터베이스",
-    "source": "Elastic Blog",
-    "author": "Udayasimha Theepireddy,Brian Bergholm,Jennifer Michel",
-    "pubDate": "2026-11-30T00:00:00.000Z",
-    "fetchedAt": "2026-11-30T20:23:21.473Z",
-    "tags": [
-      "ElasticSearch",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://www.elastic.co/blog/security-partner-activation-for-revenue-kickstart",
-    "title": "Powering partner growth with Elastic Security",
-    "summary": "Introducing SPARK (Security Partner Activation for Revenue Kickstart), a framework that accelerates security growth for Elastic partners through flexible business models, role-based training, and rewa",
-    "aiSummary": "Elastic은 자사 보안 솔루션 파트너의 성장을 지원하기 위해 새로운 프레임워크인 SPARK를 공개했습니다.\n\nSPARK는 Security Partner Activation for Revenue Kickstart의 약자로 파트너사들이 유연한 비즈니스 모델을 구축하고 역할 기반의 교육을 받으며 다양한 보상을 얻을 수 있도록 설계되었습니다. 이를 통해 파트너사는 보안 비즈니스를 신속하게 확장하고 고객에게 더욱 강력한 보안 성과를 제공할 수 있게 됩니다.",
-    "url": "https://www.elastic.co/blog/security-partner-activation-for-revenue-kickstart",
-    "category": "데이터베이스",
-    "source": "Elastic Blog",
-    "author": "Jesse Sladek",
-    "pubDate": "2026-11-30T00:00:00.000Z",
     "fetchedAt": "2026-11-30T20:23:21.473Z",
     "tags": [
       "ElasticSearch",
