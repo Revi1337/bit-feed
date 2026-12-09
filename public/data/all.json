@@ -1,5 +1,473 @@
 [
   {
+    "id": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+    "title": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations",
+    "summary": "Terraform Enterprise 2.1: Advancing governance, automation, and infrastructure operations \nManaging Terraform at enterprise scale means more than provisioning infrastructure. Platform teams need to en",
+    "aiSummary": "Terraform Enterprise 2.1은 거버넌스 강화, 자동화 효율성 증대, 그리고 인프라 운영 최적화를 중심으로 다수의 기능을 개선하였습니다.\n\n주요 기능인 Terraform Policy는 HCL 기반의 선언적 프레임워크를 도입하여, 기존의 Sentinel 및 Open Policy Agent(OPA)와 함께 정책 정의와 테스트를 더욱 유연하게 지원합니다. 또한, 워크스페이스 태그 기반의 정책 세트 적용과 프로젝트 단위의 런 태스크 설정을 통해 대규모 환경에서의 거버넌스 관리 부담을 대폭 완화하였습니다.\n\n인프라 오케스트레이션 측면에서는 Terraform Stacks로의 전환을 돕는 실험적 CLI 마이그레이션 도구가 추가되었으며, No Code Search 기능을 통해 HCL 작성 없이도 미관리 리소스를 탐색하고 가져올 수 있게 되었습니다. 운영 효율성을 높이기 위해 도입된 전용 Actions 페이지는 리소스 프로비저닝 이외의 운영 작업을 체계적으로 관리할 수 있도록 지원합니다.\n\n금융 거버넌스를 위해 IBM Cloudability와의 통합(공개 베타) 기능을 제공하여 Terraform 워크플로우 내에서 비용 추정 및 FinOps 정책 평가가 가능해졌습니다. 이를 통해 배포 전 인프라 변경에 따른 비용 영향을 사전에 파악할 수 있습니다.\n\n관리자 편의성과 시스템 회복성도 한층 강화되었습니다. 실수로 삭제된 워크스페이스와 Stacks를 복구하는 기능이 도입되었으며, 데이터 보존 정책을 세밀하게 제어할 수 있게 되었습니다. 이 외에도 Node Drain Status API를 통한 유지보수 가시성 확보, 다중 SAML 인증 지원, 토큰 관리 도구 강화, IBM Cloud 배포 지원 등 운영 안정성을 높이기 위한 다양한 엔터프라이즈급 기능이 대거 추가되었습니다.",
+    "url": "https://www.hashicorp.com/blog/terraform-enterprise-21-advancing-governance-automation-and-infrastructure-operat",
+    "category": "클라우드 & 인프라",
+    "source": "Terraform Blog",
+    "author": "Jacob Plicque",
+    "pubDate": "2026-12-09T01:20:21.187Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Terraform",
+      "IaC"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/160919119/0.166.0",
+    "title": "0.166.0",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI의 새로운 버전인 0.166.0이 공개되었습니다. 이번 업데이트에서는 코딩 에이전트가 설치된 버전에 맞춰 새로운 기능과 권장 패턴을 사용할 수 있도록 돕는 공식 스킬이 추가되었습니다. 해당 기능은 uvx library-skills 명령어를 통해 프로젝트에 설치하여 사용할 수 있습니다.\n\n또한 주요 변경 사항으로 수명 주기 의존성인 lifespan dependencies 기능이 새롭게 도입되었습니다. 이 기능은 @tiangolo가 기여한 PR #16891을 통해 적용되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.166.0",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-09T00:19:57.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.5.27",
+    "title": "1.5.27",
+    "summary": "Added multimodal audio, video, and PDF prompt support in agy acp, advertising promptCapabilities.audio in initialize, accepting inline audio content blocks and embedded audio/*, video/*, and applicati",
+    "aiSummary": "업데이트 1.5.27 버전에서는 멀티모달 기능 강화와 전반적인 성능 및 보안 개선이 이루어졌습니다.\n\n오디오, 비디오, PDF 프롬프트 지원이 추가되어 인라인 콘텐츠 블록과 임베디드 리소스를 세션 내에서 활용할 수 있게 되었습니다. 데이터 검증 절차가 강화되어 규격에 맞지 않거나 용량이 초과된 미디어는 초기 단계에서 차단됩니다.\n\n플러그인과 대화 전환의 반응성이 대폭 향상되었습니다. 마켓플레이스 카탈로그 캐싱을 최적화하고 설치된 플러그인을 병렬로 스캔하며, /resume 명령어 사용 시 대화 상세 정보를 일회성으로 로드하여 불필요한 반복 조회를 제거했습니다. /diff 기능에서는 행 레이아웃 오프셋을 캐싱하여 대용량 파일과 주석 처리에 대한 스크롤 및 커서 반응성을 개선했습니다.\n\n보안 측면에서는 CLI 로컬 서버에서 계정 로그인이나 데이터 삭제 등 민감한 동작을 수행하지 못하도록 제한하였으며, 파일 기반 OAuth 자격 증명 저장 시 비원자적 쓰기로 인한 토큰 유실 문제를 해결했습니다. 또한, Windows 환경에서의 파일 경로 인식 오류와 다중 파일 접근 시 발생하는 데이터 경쟁 문제를 수정하였습니다.\n\n협업 및 스웜 관련 개선으로 /swarm 워커가 서브 에이전트 도구 없이도 프롬프트 지시사항을 잘못 상속받는 문제를 해결하고, 미확인 메시지 조회 순서를 보정했습니다. 이외에도 /context 토큰 계산 오류, /diff의 SQL 주석 처리 누락, 터미널 내 멀티바이트 문자 및 이모지 출력 시의 줄바꿈 깨짐 현상 등 사용자 경험을 저해하는 다수의 버그가 수정되었습니다.\n\nRemote Control 브라우저 뷰에서는 대용량 인라인 도구 출력값을 64 KiB로 제한하여 메모리 사용 효율을 높이고, Enterprise 환경에서의 프로젝트 및 권한 정책 동기화 문제를 해결하여 보다 안정적인 세션 운영이 가능하도록 개선되었습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.27",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-09T00:07:26.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://devblogs.microsoft.com/dotnet/?p=61404",
+    "title": ".NET and .NET Framework December 2026 servicing updates",
+    "summary": "The December 8, 2026 servicing updates for .NET 10 and .NET 11 include security and non-security fixes. This post brings together the security advisories, release notes, and download links for this mo",
+    "aiSummary": "Microsoft는 .NET 10과 .NET 11을 대상으로 하는 2026년 12월 서비스 업데이트를 발표했습니다. 이번 업데이트에는 각종 보안 패치와 더불어 비보안 항목에 대한 수정 사항이 포함되어 있습니다.\n\n관련된 보안 권고 사항과 릴리스 노트, 그리고 다운로드 경로를 제공하며 .NET Framework 관리에 필요한 정보도 함께 게시했습니다. 한편, .NET 8과 .NET 9은 2026년 11월 10일부로 지원이 종료되었습니다.",
+    "url": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
+    "category": "프로그래밍 언어",
+    "source": ".NET Blog",
+    "author": "Jamshed Damkewala, Rahul Bhandari (MSFT), Tara Overfield",
+    "pubDate": "2026-12-08T22:35:06.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "C#",
+      ".NET"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
+    "title": "Dependabot self-hosted runners will require Docker 23+",
+    "summary": "Starting February 1, 2027, Dependabot updates on self-hosted runners using Docker will require Docker Engine 23.0.0 or higher (released February 2023). If you manually pull Dependabot images for an a…",
+    "aiSummary": "2027년 2월 1일부터 셀프 호스팅 러너에서 Docker를 사용하는 Dependabot 업데이트는 반드시 Docker Engine 23.0.0 이상의 버전을 요구합니다.\n\n만약 사용자가 직접 Dependabot 이미지를 가져와 사용하는 경우, 해당 버전 요건을 충족하지 못하면 서비스 이용에 차질이 생길 수 있습니다. 따라서 안정적인 운영을 위해 사전에 사용하는 Docker 환경을 업데이트해야 합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-08T22:21:55.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga",
+    "title": "Dependabot alerts now pause on inactive repositories",
+    "summary": "GitHub now turns off Dependabot alerts on most repositories with no activity in the past year. Their existing alerts are archived, not deleted, and you can restore them at any time. With vulnerabilit…",
+    "aiSummary": "GitHub가 최근 1년 동안 활동이 없는 대부분의 저장소에 대해 Dependabot alerts 기능을 자동으로 일시 중지합니다.\n\n이 조치는 보안 알림의 노이즈를 줄이고 활성 상태인 프로젝트에 집중할 수 있도록 돕기 위해 시행됩니다. 기존에 발생했던 알림 데이터는 삭제되지 않고 보관 처리되며, 사용자는 언제든지 필요에 따라 해당 기능을 다시 활성화하여 알림을 복구할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-08T21:56:45.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
+    "title": "Manage custom pattern dry runs via REST API",
+    "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API.\nThe post Manage custom pattern dry runs via REST API appeared first on The GitHub Blo",
+    "aiSummary": "GitHub의 secret scanning custom pattern dry runs 기능을 이제 REST API를 통해 관리할 수 있게 되었습니다. 사용자들은 해당 API를 활용하여 dry run 작업을 직접 시작하고 상태를 모니터링하며 필요시 작업 취소를 요청할 수 있습니다. 이를 통해 보안 패턴 검증 과정을 보다 효율적으로 자동화할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-08T21:56:25.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
+    "title": "Secret scanning for GitHub Actions workflow logs is generally available",
+    "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies.\nThe ",
+    "aiSummary": "GitHub Actions 워크플로우 로그에 대한 Secret scanning 기능이 정식으로 출시되었습니다. 이 기능은 GitHub Actions가 기존에 제공하던 마스킹 처리에 더해 로그 내에 노출된 지원 대상 시크릿을 추가로 탐지하고 경고를 제공합니다. 이를 통해 워크플로우 실행 과정에서 발생할 수 있는 보안 취약점을 더욱 효과적으로 방지할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-08T21:48:06.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga",
+    "title": "New Lightfield detector, fewer Google false positives",
+    "summary": "This update expands secret scanning's detection coverage:\nThe post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog.",
+    "aiSummary": "GitHub은 시크릿 스캐닝 서비스의 탐지 범위를 확장하는 업데이트를 발표했습니다. 이번 업데이트에는 새로운 Lightfield 탐지기가 도입되어 Google 관련 보안 위협에 대한 오탐지율을 줄이고 더욱 정확한 식별이 가능하도록 개선되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-08T19:32:08.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+    "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+    "summary": "Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand.\nKueue decides when those workloads can start,\nand an autoscaler such as Karpenter adds the nodes they need.\nUntil",
+    "aiSummary": "Kueue v0.21 버전이 Karpenter와 연동되는 CapacityBuffer 기능을 새롭게 도입합니다. 그동안 Kueue는 가용 자원 확인 없이 작업 승인을 수행했기 때문에 노드가 준비될 때까지 Pod가 Pending 상태로 머물거나, 분산 학습 환경에서 불필요한 자원 점유가 발생하는 문제가 있었습니다.\n\n새로운 CapacityBuffer API는 Kueue가 Karpenter에 사전에 자원을 요청하고, Karpenter가 노드 확보를 완료했다고 보고할 때까지 작업 승인을 대기하도록 지원합니다. 이 과정에서 Kueue는 먼저 쿼터를 예약한 뒤 CapacityBuffer를 생성하며, Karpenter는 이를 확인하여 필요한 노드를 추가합니다. 설정된 타임아웃 내에 자원이 확보되면 작업이 실행되고, 실패할 경우 쿼터를 반환하고 재시도를 수행합니다.\n\n사용을 위해서는 Kueue v0.21 이상과 Karpenter v1.14 이상이 필요하며, 각 알파 기능 게이트를 활성화해야 합니다. CapacityBufferConfig를 통해 관리할 자원과 대기 시간을 설정할 수 있습니다.\n\n현재 이 기능은 알파 단계로, 향후 Pod 실행 중에도 버퍼를 유지하는 기능이나 자원 프로비저닝 실패 시 즉각적인 거부 신호 전달 등 통합 수준을 높이기 위한 추가 개발이 논의되고 있습니다. 관련 상세 설계는 KEP-5133을 통해 확인할 수 있습니다.",
+    "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-08T18:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
+    "title": "Building Twist, a multimodal content understanding platform",
+    "summary": "An editor needs the romantic beat from a film's climax to cut a new trailer. A showrunner wants to recall a storyline between two characters from a few seasons ago before weaving a new one. An enginee",
+    "aiSummary": "Bertelsmann AI Hub은 영상 콘텐츠를 심층적으로 이해하고 이를 다양한 업무에 활용하기 위해 영상 분석 플랫폼인 Twist를 개발했습니다. 기존의 파편화된 모델들을 통합한 이 플랫폼은 영상 콘텐츠를 단 한 번만 분석하여 구조화된 메타데이터를 생성합니다. 이를 통해 영상 검색, 챗봇, 마케팅 자료 제작, 추천 시스템 개선 등 다양한 하류 작업에서 반복적인 영상 재분석 없이 효율적으로 데이터를 활용할 수 있습니다.\n\nTwist의 핵심은 Google Gemini와 같은 VLM을 기반으로 하되, 고전적인 컴퓨터 비전 및 오디오 처리 기술을 결합한 하이브리드 파이프라인입니다. 영상은 샷과 씬 단위로 나뉘어 분석되며, 등장인물과 위치, 줄거리 등의 정보가 데이터베이스에 상호 연결된 형태로 저장됩니다. 특히 긴 영상 분석 시 발생할 수 있는 오류를 줄이기 위해 작은 배치 단위로 분석을 수행하고, 전체 내용을 조망하는 엔티티 등록 시스템을 구축하여 정확성을 높였습니다.\n\n시스템 평가는 각 계층별로 세분화하여 진행됩니다. 정확도와 완결성을 평가하기 위해 인간이 검수한 골드 스탠다드 데이터셋을 활용하며, 요약이나 서술형 출력물에 대해서는 모델 기반의 반복적 판단을 통해 품질을 검증합니다. 이러한 구조화된 평가 방식은 시스템의 실패 유형을 파악하고 최적화하는 데 기여합니다.\n\n결과적으로 Twist는 창작자와 데이터 팀 등 사내 여러 부서가 동일한 고품질 콘텐츠 이해 데이터를 공유하게 함으로써, 부서별로 중복된 AI 파이프라인을 구축해야 하는 비효율을 제거합니다. 이는 일관된 콘텐츠 자산을 확보하여 창의적 기획부터 아카이브 관리까지 전체 워크플로우를 최적화하는 플랫폼으로 기능합니다.",
+    "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Lion Schulz, Ph.D."
+      ],
+      "title": [
+        "Head of Machine Learning, Bertelsmann AI Hub"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+    "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
+    "summary": "Authors: Bill Jia, VP Engineering; Ting Liu, VP Engineering Fellow; Daniel Jacobson, Product Manager\nFinding software bugs automatically only helps if engineering teams can land fixes just as fast. In",
+    "aiSummary": "Google은 Gemini 모델을 기반으로 한 내부 시스템인 BugFixAgent를 통해 소프트웨어 버그를 자동으로 수정하고 코드 변경 사항을 생성하는 효율적인 프로세스를 구축했습니다. 이 시스템은 단순한 코드 생성을 넘어 엔지니어의 신뢰를 얻기 위해 세 가지 핵심 메커니즘을 적용합니다.\n\n첫째, 양방향 단위 테스트를 통해 수정 사항을 검증합니다. 단순히 테스트 코드를 작성하는 것에 그치지 않고, 수정된 코드에서 새로운 테스트가 통과하는지 확인한 뒤 해당 수정을 되돌리고 다시 테스트를 실행하여 버그가 실제로 수정되었는지 확인합니다. 이를 통해 테스트가 의도한 대로 작동하지 않는 허위 통과 사례를 방지합니다.\n\n둘째, 구조화된 지식 저장소를 활용하여 과거의 실수로부터 학습합니다. BugFixAgent는 버그 유형과 결함 패턴별로 성공적인 해결 사례와 실패 사례를 저장합니다. 시스템은 매번 새로운 문제를 해결할 때마다 관련 사례를 검색하여 동일한 실수를 반복하지 않으며, 사후 검토 과정을 거쳐 사람이 승인한 내용만 지식 저장소에 반영함으로써 효율성을 높입니다.\n\n셋째, 리포지토리 바인딩을 통해 팀별 고유 규칙을 준수합니다. 각 팀은 특정 디렉토리에 규칙 파일을 작성하여 기능 플래그 정책, 도메인 제약 사항 등 팀 내부의 요구 사항을 시스템에 전달합니다. 이를 통해 에이전트는 일반적인 코드 작성 방식을 넘어 특정 프로젝트의 표준에 맞는 정확한 패치를 생성합니다.\n\nGoogle은 이러한 검증 중심의 워크플로우가 자동화된 버그 수정 시스템의 품질과 속도를 크게 향상시킨다고 강조합니다. 기업들은 Google Cloud의 CodeMender나 오픈소스 ADK 및 Gemini 모델을 활용하여 이와 유사한 자동화 환경을 직접 구현할 수 있습니다. 최종적으로 모든 변경 사항은 엔지니어의 검토와 승인을 거쳐야 하므로 안전한 코드 통합이 가능합니다.",
+    "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Google AI & Infrastructure "
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+    "title": "Developer's guide to Nano Banana 3",
+    "summary": "Nano Banana 3 is now available to developers in Gemini for business via the API. Building on the generation and editing foundations of earlier Nano Banana releases, this model introduces production-fo",
+    "aiSummary": "Nano Banana 3 모델이 Gemini for business API를 통해 개발자들에게 공개되었습니다. 이번 업데이트는 이미지 생성 및 편집 분야에서 생산성을 극대화할 수 있는 정밀한 제어 기능들을 대거 도입한 것이 특징입니다.\n\n해당 모델은 1K, 2K 등 다양한 해상도를 기본으로 지원하며 최대 8K까지 업스케일링이 가능합니다. 또한 투명 배경 이미지 생성, 레이어 분할, 편집 가능한 SVG 형식 지원 등을 통해 디자인 및 제작 워크플로우에 최적화된 결과물을 제공합니다. 특히 바이너리 마스크 기반의 영역 수정과 소프트 마스크를 활용한 자연스러운 편집 기능을 갖추어 이미지 수정의 정밀도를 크게 높였습니다.\n\n사용자는 Interactions API를 통해 이미지 생성 시 thinking_level 설정을 조정하여 추론 성능을 최적화할 수 있으며, GoogleSearch 도구를 연동하여 웹상의 최신 정보나 실제 랜드마크 데이터를 기반으로 더 정확한 이미지를 생성할 수 있습니다. 또한 비디오 프레임 참조 및 다중 이미지 참조 기능을 지원하여 일관성 있는 콘텐츠 제작이 가능합니다.\n\n대규모 출력물 처리를 위해 Cloud Storage로 직접 결과물을 저장하는 기능을 제공하며, 이미지 생성 시에는 SynthID 워터마크와 C2PA Content Credentials가 자동으로 포함되어 콘텐츠의 신뢰성을 확보합니다. 개발자들은 Google Gen AI SDK를 통해 즉시 프로젝트에 해당 모델을 통합하고 다양한 이미지 생성 및 편집 자동화 작업을 수행할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Katie Nguyen"
+      ],
+      "title": [
+        "Developer Relations Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+    "title": "Introducing Nano Banana 3: Precision and control over every image, at enterprise scale",
+    "summary": "Today, we're introducing Nano Banana 3, our best and most precise image model yet: edit individual parts of an image, split visuals into reusable layers, output layered SVGs with live editable text vi",
+    "aiSummary": "Nano Banana 3는 이미지의 개별 요소를 정밀하게 제어하고 편집할 수 있는 최신 이미지 모델입니다. 사용자는 특정 영역을 마스킹하여 수정하거나, 이미지를 배경, 그래픽, 텍스트 등 재사용 가능한 레이어로 분리할 수 있습니다. 또한 HEX 코드를 활용한 색상 변경, 폰트 스타일 제어, 투명 배경 생성 기능을 지원하며, API를 통해 편집 가능한 텍스트가 포함된 레이어드 SVG 파일을 출력할 수 있습니다.\n\n이 모델은 향상된 조명, 질감 표현, 지시 사항 준수 능력을 갖추고 있으며, 여러 번의 편집 과정에서도 캐릭터와 제품의 일관성을 유지하는 데 탁월합니다. 1K 및 2K 해상도의 네이티브 생성을 지원하며, 필요에 따라 최대 8K까지 업스케일링이 가능합니다. \n\n기업용 서비스로는 Gemini for business의 API를 통해 제공되며, 기존 Nano Banana 2.1과 동일한 비용으로 대규모 워크플로우에 최적화된 성능을 발휘합니다. 또한 생성된 이미지에는 SynthID 워터마크와 C2PA 콘텐츠 자격 증명이 포함되어 데이터의 신뢰성을 확보했습니다. 현재 Adobe, dentsu, invideo, Klarna, Monks, Omnicom, Prompt Couture, Publicis, Runway, Shopify 등 다양한 파트너사들이 협업 중이며, 개발자를 위한 가이드와 프롬프트 레시피도 함께 공개되었습니다.",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Stanley Tack"
+      ],
+      "title": [
+        "Product Manager"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+    "title": "How Airwallex ships real-time AI with Zipline and Bigtable",
+    "summary": "For many companies, the hardest part of deploying real-time AI is often feeding fresh, accurate data into their models rather than designing the models themselves. That’s because historical training d",
+    "aiSummary": "Airwallex는 실시간 부정 결제 탐지 및 리스크 모델 운영을 위해 Zipline AI와 Google Cloud의 Bigtable을 도입하여 데이터 파이프라인의 병목 현상을 해결했습니다. 많은 기업이 AI 모델 설계보다 모델에 투입할 신선하고 정확한 데이터를 유지하는 데 어려움을 겪는 가운데, Airwallex는 오픈소스 Chronon 엔진 기반의 Zipline AI를 활용해 ML 데이터 플랫폼을 고도화했습니다.\n\nZipline AI는 모델의 특징을 한 번만 정의하면 학습과 추론에 필요한 계산 및 배포를 자동으로 조정합니다. 이를 통해 데이터 과학자는 모델 논리 변경 시 학습용과 운영용 코드를 별도로 유지할 필요가 없으며, 개발 주기를 수주 이상 단축하는 성과를 거두었습니다.\n\n기술적 핵심은 Chronon 엔진의 타일링 기술과 Bigtable의 확장성에 있습니다. Chronon은 이벤트를 시간대별로 미리 집계하여 타일 형태로 저장하는데, 이는 트래픽 급증 시 전체 데이터를 다시 계산하지 않고 상태값의 일부만 업데이트하도록 하여 연산 효율을 높입니다. Bigtable은 이러한 데이터를 저장하는 기반으로서 대규모 스트리밍 쓰기와 배치 업데이트를 동시에 처리하며, 지연 시간에 민감한 실시간 서비스 환경에서 8에서 12 밀리초 수준의 안정적인 p99 읽기 성능을 제공합니다.\n\n이러한 통합 환경을 구축함으로써 Airwallex는 데이터 일관성을 자동으로 보장받게 되었습니다. 과거 시점의 데이터 재구성이 필요한 모델 학습과 최신 데이터가 필요한 실시간 추론이 동일한 정의를 공유하여 일관성을 유지하기 때문입니다. 결과적으로 Airwallex는 수만 개의 피처를 실시간으로 처리하면서도 인프라 비용을 최적화하고, 신규 AI 모델을 아이디어 단계에서 운영 단계로 빠르게 전환할 수 있는 체계를 마련하였습니다.",
+    "url": "https://cloud.google.com/blog/products/databases/how-airwallex-ships-real-time-ai-with-zipline-and-bigtable/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Yusup Aixirefu"
+      ],
+      "title": [
+        "Staff Software Engineer, Airwallex"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+    "title": "Bringing Nano Banana 3 to Google Flow",
+    "summary": "Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools, helping creators and visual designers refine the…",
+    "aiSummary": "Google Flow에 Nano Banana 3가 새롭게 도입되었습니다.\n\n이번 업데이트를 통해 사용자는 더욱 정교한 시각적 작업을 수행할 수 있게 되었습니다.\n\n함께 추가된 새로운 이미지 편집기와 전용 이미지 편집 Flow Tools는 크리에이터와 비주얼 디자이너들이 작업물을 더욱 효율적으로 개선할 수 있도록 지원합니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "News from Google Team"
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+    "aiSummary": "Nano Banana 3는 이미지 생성의 정밀도를 극대화한 최신 모델입니다. 투명 배경 지원과 캐릭터 일관성 유지 기능을 갖추고 있으며 다회차 편집 작업에서도 높은 결과물 지속성을 제공합니다. 이를 통해 사용자는 이미지 작업 시 더욱 세밀하고 창의적인 제어가 가능합니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Bea Alessio"
+      ],
+      "title": [
+        "Group Product Manager"
+      ],
+      "department": [
+        "Google DeepMind"
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-08T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=teamcity&p=766311",
+    "title": "Our Commitment to TeamCity and What’s Next",
+    "summary": "On December 1, JetBrains shared an update on our priorities and how the company is changing the way we operate. Since then, some of you have asked what this means for TeamCity. TeamCity remains a prio",
+    "aiSummary": "JetBrains는 최근 회사의 운영 방식 변화와 우선순위 조정 발표 이후 제기된 TeamCity의 향후 거취에 대해 명확한 입장을 밝혔습니다.\n\nTeamCity는 여전히 JetBrains의 핵심적인 우선순위 제품으로 유지됩니다. JetBrains는 TeamCity Cloud와 TeamCity On-Premises 두 모델을 지속적으로 발전시켜 나갈 계획입니다.\n\n또한 기존에 수립된 제품 로드맵을 차질 없이 이행할 것을 약속하며, 사용자들에게 변함없는 기술 지원과 기능 업데이트를 제공할 것임을 확인했습니다.",
+    "url": "https://blog.jetbrains.com/teamcity/2026/12/our-commitment-to-teamcity-and-whats-next/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Daniel Gallo",
+    "pubDate": "2026-12-08T16:23:43.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/product-release-announcements/backend-for-mlflow-store-prompts-experiments-runs-traces-and-more",
+    "title": "MongoDB Backend for MLflow: Store Prompts, Experiments, Runs, Traces, and More in MongoDB",
+    "summary": "As generative AI (gen AI) applications move into production, more teams are using MLflow to track experiments and prompt versions, and to trace the actions their agents take. Many of those same teams ",
+    "aiSummary": "MongoDB는 MLflow를 위한 새로운 스토리지 백엔드인 MongoDB Backend for MLflow를 공개했습니다. 이 플러그인은 오픈 소스 파이썬 패키지 형태로 제공되며 기존 MLflow의 API와 UI를 그대로 유지하면서 실험, 실행, 추적, 모델, 프롬프트 데이터를 MongoDB에 직접 저장할 수 있도록 지원합니다.\n\n이번 통합의 핵심은 운영 효율성 향상입니다. MLflow를 위해 별도의 SQL 데이터베이스를 구축하고 관리할 필요가 없어지며, 애플리케이션 데이터와 MLflow 메타데이터를 동일한 플랫폼에서 관리할 수 있습니다. 이를 통해 보안 정책, 백업, 접근 제어 등 기존의 운영 환경을 공유하여 인프라 복잡성을 획기적으로 줄일 수 있습니다.\n\n데이터 활용 측면에서도 이점이 있습니다. 실행 매개변수나 태그 등이 단일 문서 형태로 저장되어 MongoDB Compass를 통해 직접 쿼리하거나 구조를 파악하기 용이합니다. 또한 생성형 AI 워크플로우에서 발생하는 복잡한 추적 데이터가 구조화된 문서로 저장되므로, 애플리케이션 데이터와 에이전트의 동작을 동일한 시스템에서 상호 참조하여 디버깅과 모니터링을 중앙화할 수 있습니다.\n\n해당 솔루션은 MongoDB 7.0 이상의 버전과 호환되며 MongoDB Atlas를 비롯한 모든 배포 환경에서 사용할 수 있습니다. 사용자는 간단한 파이썬 패키지 설치와 환경 변수 설정을 통해 기존 MLflow 환경을 MongoDB로 전환할 수 있습니다. 이미 금융권 등 대규모 기업들이 이를 활용하여 프롬프트 레지스트리 플랫폼을 표준화하고 단일화된 기록 체계를 구축하는 사례가 보고되고 있습니다.",
+    "url": "https://www.mongodb.com/company/blog/product-release-announcements/backend-for-mlflow-store-prompts-experiments-runs-traces-and-more",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-08T15:15:16.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-infinite-now-backed-by-99-point-995-percent-uptime-sla",
+    "title": "MongoDB Atlas Infinite Is Now Backed by a 99.995% Uptime SLA",
+    "summary": "Two months ago, MongoDB launched Atlas Infinite in public preview. Demand has exceeded our expectations, and we have been impressed by what customers are already building on it.\nToday, we are making i",
+    "aiSummary": "MongoDB가 퍼블릭 프리뷰 단계인 Atlas Infinite에 대해 99.995% 가동률을 보장하는 서비스 수준 협약(SLA)을 적용한다고 발표했습니다. 이는 Atlas Core와 동일한 수준의 안정성을 보장하며, 정식 지원 정책 대상에도 포함됩니다.\n\nAtlas Infinite는 컴퓨팅과 스토리지를 분리하여 독립적인 확장을 가능하게 하는 MongoDB Atlas 역사상 가장 큰 아키텍처 혁신으로 평가받습니다. 기존 Atlas Core 대비 달러당 처리량은 최대 189% 증가했고 스토리지 용량은 10배 확장되었으며, 단일 샤드는 최대 128TB를 수용할 수 있습니다. 특히 사용한 만큼만 비용을 지불하는 구조를 채택하여 사전 용량 설정 부담을 없앴으며, 기존 MongoDB API, 드라이버, 도구를 그대로 사용할 수 있어 애플리케이션 변경 없이 즉각적인 전환이 가능합니다.\n\n현재 Okta, Icon Solutions, Confirm, PicPay 등 다양한 산업 분야의 기업들이 성능 향상과 운영 효율성 개선을 위해 Atlas Infinite를 테스트하고 있습니다. Okta는 불규칙한 트래픽 대응을 위한 유연한 데이터 계층으로, Icon Solutions는 코드 수정 없이 더 높은 처리량을 확보하기 위한 용도로 활용 중입니다. 또한 Confirm은 동적 스토리지 확장을 통해 용량 예측 문제를 해결했고, PicPay는 복잡성 완화와 빠른 백업 성능을 경험했습니다.\n\n이 플랫폼은 AI 애플리케이션 구현을 위한 Search 및 Vector Search 기능을 기본적으로 지원합니다. 현재 퍼블릭 프리뷰로 제공되고 있으며, 내년 정식 출시를 목표로 기능이 확장되고 있습니다. 사용자는 지금 즉시 신규 클러스터 배포 시 Atlas Infinite를 선택하여 도입할 수 있습니다.",
+    "url": "https://www.mongodb.com/company/blog/product-release-announcements/atlas-infinite-now-backed-by-99-point-995-percent-uptime-sla",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-08T15:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=mps&p=765978",
+    "title": "The MPS 2026.3 Early Access Program Has Started",
+    "summary": "MPS 2026.3 EAP1 improves BaseLanguage data-flow and checked-exception analysis, brings inherited copy-paste handlers and multi-root undo support to the editor, and makes model merging and diffing more",
+    "aiSummary": "JetBrains MPS 2026.3 EAP1 버전이 공개되었습니다. 이번 업데이트는 BaseLanguage의 데이터 흐름 분석 및 예외 처리 분석 기능을 강화했으며, 에디터 영역에 상속 기반의 복사 붙여넣기 핸들러와 다중 루트 실행 취소 기능을 추가하여 작업 편의성을 높였습니다.\n\n또한 IDE와 Git merge driver 환경 모두에서 모델 병합 및 비교 작업의 신뢰성을 개선하였습니다. 이 밖에도 시작 진단 프로세스를 최적화하고 MPSStartupScript 관련 업데이트를 진행했으며, macOS 사용자를 위한 배포 방식에 중요한 변화를 적용하였습니다.",
+    "url": "https://blog.jetbrains.com/mps/2026/12/the-mps-2026-3-eap-has-started/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Vaclav Pech",
+    "pubDate": "2026-12-08T09:25:41.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
+    "id": "https://supabase.com/blog/scoped-access-for-supabase-mcp",
+    "title": "Scoped access for Supabase MCP",
+    "summary": "Scope Supabase MCP to the projects you pick, keep each agent within its user's role, and get a confirmation prompt before risky changes.",
+    "aiSummary": "Supabase MCP는 사용자가 선택한 특정 프로젝트에만 접근 권한을 제한할 수 있도록 기능을 제공합니다.\n\n각 에이전트가 부여받은 사용자 역할 내에서만 활동하도록 통제하며, 데이터 수정과 같은 위험한 작업이 발생하기 전에는 반드시 사용자에게 확인 절차를 거치도록 설계되었습니다. 이를 통해 보안을 강화하고 운영상의 실수를 방지합니다.",
+    "url": "https://supabase.com/blog/scoped-access-for-supabase-mcp",
+    "category": "데이터베이스",
+    "source": "Supabase Blog",
+    "author": "Supabase Blog",
+    "pubDate": "2026-12-08T07:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Supabase",
+      "PostgreSQL",
+      "BaaS"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.5.26",
     "title": "1.5.26",
     "summary": "Added HTTP MCP server support (mcpCapabilities.http) in agy acp's default single-process mode (previously available only with --process-per-session), isolating same-named servers with different URLs o",
@@ -14,6 +482,83 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://blog.python.org/2026/12/python-3153-31411/",
+    "title": "Python 3.15.3 and 3.14.11 are out",
+    "summary": "Python 3.15.3 is now available\npython.org/downloads/release/python-3153/ (https://www.python.org/downloads/release/python-3153/)\nThis is the third maintenance release of Python 3.15\nPython 3.15.3 is t",
+    "aiSummary": "Python 3.15.3와 3.14.11 버전이 유지보수 릴리스로 각각 배포되었습니다. Python 3.15.3은 169명의 기여자가 참여하여 약 423개의 버그 수정과 빌드 개선 사항을 포함하고 있으며, 3.14.11 버전은 155명의 기여자를 통해 약 362개의 변경 사항을 반영하였습니다.\n\nPython 3.15 시리즈는 명시적 지연 임포트와 frozendict 및 sentinel과 같은 새로운 내장 타입 도입을 포함하며, 개선된 JIT 컴파일러를 통해 리눅스 및 macOS 환경에서 성능 향상을 달성했습니다. 또한 UTF-8을 기본 인코딩으로 채택하고 통계적 샘플링 프로파일러인 Tachyon을 추가하는 등 표준 라이브러리의 기능을 대폭 강화하였습니다.\n\nPython 3.14 시리즈는 자유 스레드 지원을 공식화하고 t-string 기반의 템플릿 문자열 리터럴을 도입하였습니다. 또한 Zstandard 압축 알고리즘을 위한 모듈을 추가하고, PyREPL의 구문 강조 기능 및 비동기 작업 인스펙션을 위한 CLI 도구를 제공합니다. 특히 윈도우 환경에서는 기존 설치 프로그램을 대체할 새로운 인스톨 매니저를 도입하였으며, 릴리스 아티팩트 서명을 위해 PGP 대신 Sigstore 사용을 권장하고 있습니다.\n\n두 버전 모두 상세한 호환성 변경 사항과 폐기된 기능에 대한 정보를 공식 문서를 통해 제공하고 있습니다. 이번 업데이트는 안정성 향상과 더불어 차세대 파이썬 개발 환경을 위한 기능적 진보를 포함하고 있습니다.",
+    "url": "https://blog.python.org/2026/12/python-3153-31411/",
+    "category": "프로그래밍 언어",
+    "source": "Python Insider",
+    "author": "Hugo van Kemenade",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "id": "https://inside.java/2026/12/08/quality-heads-up/",
+    "title": "JDK 28: Discontinued Primitive Pattern Preview - Quality Outreach Heads-up",
+    "summary": "The OpenJDK Quality Group (https://wiki.openjdk.org/display/quality/Quality+Outreach) promotes the testing of FOSS projects with OpenJDK early-access builds as a way to improve the overall quality of ",
+    "aiSummary": "OpenJDK Quality Group은 JDK 28에서 primitive patterns 기능에 대한 프리뷰를 중단한다고 발표했습니다. 지난 12월 4일에 배포된 early-access build 27부터 해당 기능이 포함되지 않았으며, 이에 따라 primitive patterns를 사용하는 소스 코드는 더 이상 컴파일되지 않으므로 리팩토링이 필요합니다.\n\n바이트코드 측면에서는 프리뷰 기능이 포함된 코드는 동일한 기능 버전의 JDK에서만 실행 가능하므로, JDK 28에서 primitive patterns가 포함된 바이트코드가 실행될 위험은 낮습니다. 다만 JDK 28 early-access build 26 이하에서 컴파일된 코드는 build 27에서도 동작할 수 있으나, 이는 매우 불안정한 상태이므로 프로젝트 전체를 완전히 다시 빌드하여 해당 구문을 제거해야 합니다.\n\n이번 결정은 Project Valhalla의 진행 상황과 관련이 있습니다. primitive patterns는 원시 타입 간의 손실 없는 변환 검사를 핵심 기능으로 하지만, 향후 Project Valhalla에서 도입할 커스텀 값 타입과의 통합 방식이 명확하지 않아 Project Amber 측에서 기능의 최종 확정을 보류하기로 결정했습니다.\n\n참고로 JDK 21에서 확정된 record patterns의 경우, 구성 요소의 타입과 일치하는 원시 타입을 사용하는 것은 여전히 정상적으로 지원됩니다. 향후 Project Valhalla의 진척에 따라 primitive patterns의 작업이 재개될 가능성이 있으며, 중첩 패턴에서 상수를 매칭하는 constant patterns 기능이 새롭게 프리뷰로 도입될 가능성도 열려 있습니다.",
+    "url": "https://inside.java/2026/12/08/quality-heads-up/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Nicolai Parlog",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
+    "id": "https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/",
+    "title": "Ruby 4.1.0-preview2 Released",
+    "summary": "We are pleased to announce the release of Ruby 4.1.0-preview2.\nRuby 4.0 introduces Ractor local GC, Windows support of YJIT, autoload_relative,\nand adds many improvements.\nRactor improvements\nA lot of",
+    "aiSummary": "Ruby 4.1.0-preview2가 공식적으로 발표되었습니다. 이번 업데이트의 핵심은 Ractor 시스템의 비약적인 발전입니다. Ractor별로 가비지 컬렉션(GC)을 수행하는 기능이 도입되어, 각 스레드가 다른 스레드를 멈추게 하지 않고 독립적으로 힙을 관리할 수 있게 되었습니다. 이로 인해 메모리 할당이 많은 프로그램의 확장성이 크게 향상되었으며, Ractor 구현이 실험적 단계를 벗어나는 데 한 걸음 더 다가섰습니다.\n\n언어적 측면에서는 autoload_relative 도입으로 파일 경로 관리가 더욱 유연해졌으며, Module#descendants, Range#clamp, String의 비트 연산 기능 등 다수의 생산성 향상 기능이 추가되었습니다. 또한 Regexp 인스턴스의 기본 동결 처리와 같은 보안 및 일관성 강화 작업이 이루어졌습니다.\n\n핵심 표준 라이브러리 및 도구의 변화도 주목할 만합니다. Ruby 인터프리터 내부에 Ruby::Prism 파서가 직접 통합되어 성능과 호환성을 강화했고, 여러 내장 젬들이 업데이트되었습니다. 반면, 더 이상 유지보수가 어려운 오래된 운영체제와 플랫폼에 대한 지원 코드는 대거 삭제되었습니다.\n\n마지막으로 호환성 면에서 Ractor 격리 수준이 더욱 엄격해졌습니다. 이제 클래스나 모듈은 해당 객체를 생성한 Ractor만이 수정할 수 있도록 제한되어, 멀티스레딩 환경에서의 안전성이 강화되었습니다. 상세한 업데이트 내역은 GC 설정, C API 변경 사항, 그리고 다수의 Deprecation 경고를 포함하고 있으므로 실무 도입 시 관련 문서를 반드시 확인해야 합니다.",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/08/ruby-4-1-0-preview2-released/",
+    "category": "프로그래밍 언어",
+    "source": "Ruby News",
+    "author": "Ruby News",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Ruby"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html",
+    "title": "Fullstack rendering with Spring and Compose HTML",
+    "summary": "In the last few months, I have been exploring a new way to render web pages in Spring applications with Compose HTML (https://github.com/JetBrains/compose-multiplatform/tree/master/html/eap) in collab",
+    "aiSummary": "최근 공개된 spring-compose-html은 Spring 기반 애플리케이션에서 Compose HTML을 사용하여 웹 페이지를 렌더링하는 실험적인 통합 라이브러리입니다. 이 기술은 Kotlin으로 작성된 컴포넌트를 사용하여 서버 측에서 HTML을 렌더링하며, 필요에 따라 Kotlin/Wasm 또는 Kotlin/JS를 활용한 클라이언트 측 하이드레이션을 지원합니다.\n\nCompose HTML을 도입할 경우 얻을 수 있는 주요 이점은 다음과 같습니다.\n\n첫째, 서버부터 브라우저까지 하나의 언어인 Kotlin으로 전체 개발이 가능합니다. 별도의 프론트엔드 프로젝트를 분리할 필요 없이 로직을 공유할 수 있으며, 이는 Astro의 아일랜드 아키텍처나 Next.js의 서버 측 렌더링 방식과 유사하게 필요한 부분만 대화형으로 전환하는 효율적인 구조를 제공합니다.\n\n둘째, 빌드 시점에 컴파일되는 정적 타입 기반의 함수형 방식을 채택하여 보안성이 뛰어납니다. 템플릿 파싱이나 런타임 표현식 평가 과정이 없으므로 서버 측 템플릿 주입 취약점으로부터 근본적으로 안전합니다. 또한, 잘못된 속성 호출 등은 컴파일 단계에서 포착되며 기본적으로 HTML 이스케이프가 적용됩니다.\n\n셋째, 성능 측면에서 우수한 효율을 보입니다. 템플릿 해석 과정이 생략되어 있어 기존의 Thymeleaf나 JMustache와 비교했을 때 초당 페이지 렌더링 처리량이 약 5배에서 10배 정도 더 빠릅니다.\n\n사용 방식은 매우 유연합니다. Spring MVC 또는 Spring WebFlux 컨트롤러에서 일반적인 서버 렌더링 방식으로 HTML을 출력할 수 있으며, 기존 Java 프로젝트 내에서도 Kotlin 소스를 함께 배치하여 뷰 렌더링 기술로 활용할 수 있습니다. \n\n부분적인 인터랙션이 필요한 경우 HydrationRoot를 사용하여 특정 컴포넌트를 아일랜드로 지정합니다. 서버는 초기 상태를 포함한 전체 HTML을 렌더링하고, 브라우저는 해당 컴포넌트만 하이드레이션하여 대화형으로 전환합니다. 이 과정에서 서버와 클라이언트가 동일한 데이터 모델과 컴포넌트를 공유하므로 별도의 API 스키마 동기화나 복잡한 타입 정의 없이도 안정적인 실시간 데이터 업데이트와 상태 관리가 가능합니다.",
+    "url": "https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "sdeleuze",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/8/on-rails-anna-kanunnikova-reinvented-hospitality",
+    "title": "On Rails — Anna Kanunnikova: One Codebase, 26 Countries, and a Human in the Loop",
+    "summary": "Anna Kanunnikova is a senior Ruby on Rails developer at Reinvented Hospitality, where a small team builds an all-in-one platform for hotels, restaurants, and conference venues in Sweden. Before that, ",
+    "aiSummary": "On Rails의 최신 에피소드에서는 Reinvented Hospitality의 시니어 Ruby on Rails 개발자인 Anna Kanunnikova가 출연하여 대규모 서비스 운영 경험과 AI 활용 사례를 공유합니다.\n\nAnna Kanunnikova는 과거 Rentola에서 26개국에 걸친 35개의 도메인을 단일 Ruby on Rails 코드베이스로 운영했던 경험을 소개합니다. 이 과정에서 기존의 레거시 애플리케이션을 처음부터 재구축하고, 불필요한 로그를 제거하여 인프라 비용을 대폭 절감한 성과를 설명합니다.\n\n또한, 실무에서 AI 에이전트를 적극적으로 활용하는 방식에 대해서도 다룹니다. 특히 모든 자동화 테스트를 통과했음에도 불구하고 실제 환경에서 문제가 발생했던 AI 대규모 코드 정리 사례를 언급하며, 기술적 자동화 과정에서 왜 여전히 인간의 개입이 필수적인지에 대한 견해를 밝힙니다.",
+    "url": "https://rubyonrails.org/2026/12/8/on-rails-anna-kanunnikova-reinvented-hospitality",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Rails Foundation",
+    "pubDate": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Rails",
+      "Ruby"
     ]
   },
   {
@@ -661,6 +1206,38 @@
     ]
   },
   {
+    "id": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2",
+    "title": "Why Is Consul Moving to Post-Quantum TLS? Part 1: The NSA PQC Advisory and Consul 2.1",
+    "summary": "In December 2026, the National Security Agency (NSA) published a cybersecurity advisory titled Immediate Actions to Push Toward Post-Quantum. It lists six actions, ordered \"to emphasize quick wins wit",
+    "aiSummary": "Consul 2.1을 통해 포스트 양자 암호화 기술인 PQC를 서비스 메시 및 에이전트 TLS 통신에 도입합니다. 이는 2026년 12월 발표된 NSA의 사이버 보안 권고안에 따라 양자 컴퓨터를 이용한 데이터 복호화 공격인 하베스트 나우 디크립트 레이터를 방어하기 위한 조치입니다.\n\n핵심 기술로는 IETF RFC 10024 표준을 따르는 하이브리드 키 교환 방식인 X25519MLKEM768이 추가되었습니다. 기존의 고전적인 암호화 알고리즘인 X25519와 NIST가 표준화한 ML-KEM-768을 결합하여, 향후 양자 컴퓨터가 상용화되더라도 저장된 트래픽을 해독할 수 없도록 설계되었습니다. 서비스 메시의 사이드카 간 mTLS 연결과 에이전트의 RPC, HTTPS, gRPC 통신에서 이 설정을 사용할 수 있습니다.\n\nConsul 2.1은 업그레이드 시 TLS 1.3 기반에서 자동으로 하이브리드 키 교환을 제안하며, 기존 인프라와의 호환성을 위해 고전적인 키 교환 방식으로의 폴백 기능을 포함합니다. 이를 통해 네트워크 환경에 따라 점진적으로 PQC 환경으로 전환할 수 있습니다.\n\n다만 이번 업데이트는 키 교환 영역에 집중된 것으로, 인증서 서명이나 PKI 루트 인증서 등은 여전히 고전적인 암호화 방식을 사용합니다. 개발사는 향후 포스트 양자 서명 등을 포함한 추가적인 보안 강화를 추진할 예정입니다. 사용자는 Envoy의 통계 지표 등을 통해 실제 연결에서 하이브리드 그룹이 정상적으로 협상되는지 모니터링해야 합니다.",
+    "url": "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2",
+    "category": "클라우드 & 인프라",
+    "source": "Terraform Blog",
+    "author": "Nitin Sachdev",
+    "pubDate": "2026-12-04T08:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Terraform",
+      "IaC"
+    ]
+  },
+  {
+    "id": "https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide",
+    "title": "How Do You Turn On Post-Quantum TLS in Consul 2.1? Part 2: A Step-by-Step Guide",
+    "summary": "n December 2026, NSA's Immediate Actions to Push Toward Post-Quantum advisory urged operators to \"apply the update in a test environment where possible, prior to production.\" Then, it said, configure ",
+    "aiSummary": "Consul 2.1에서 포스트 퀀텀 암호화인 X25519MLKEM768을 적용하기 위한 단계별 가이드를 설명합니다. 이 기술은 향후 양자 컴퓨터에 의한 데이터 복호화 위협에 대응하기 위해 기존의 고전적 키 교환 방식과 하이브리드 형태로 결합하여 보안을 강화하는 것이 목적입니다.\n\n성공적인 도입을 위해서는 모든 서버와 클라이언트 에이전트가 Consul 2.1 버전 이상이어야 하며, Envoy 프록시가 해당 하이브리드 그룹을 인식할 수 있어야 합니다. 또한, 모든 피어 통신에서 TLS 1.3을 필수적으로 사용해야 하므로 사전에 시스템의 TLS 인벤토리를 파악하고 현재 설정을 백업하는 과정이 선행되어야 합니다.\n\n구체적인 설정 순서는 다음과 같습니다. 첫째, 프록시를 먼저 업그레이드하고 이후 Consul 서버와 에이전트, Kubernetes CRD를 순차적으로 업그레이드합니다. 둘째, 메시 정책 설정 시 안전한 전환을 위해 아웃고잉(Outgoing) 최대 버전을 먼저 TLS 1.3으로 상향 조정한 후, 인커밍(Incoming)과 아웃고잉 정책에 ECDHCurves 항목을 추가합니다. 셋째, Consul 에이전트의 TLS 설정인 tls.defaults 내 tls_ecdh_curves 값을 설정하여 개별 에이전트에 적용합니다.\n\n적용 후에는 단순히 연결이 성공하는 것만으로 안심해서는 안 되며, 실제 연결이 하이브리드 그룹으로 협상되었는지 검증해야 합니다. Envoy의 통계 데이터를 통해 ssl.curves.X25519MLKEM768 지표가 증가하는지 확인하고, 만약 ssl.curves.X25519가 증가한다면 고전적 방식으로 폴백(Fallback)이 발생한 것이므로 환경 설정을 재점검해야 합니다. 롤백이 필요한 경우에는 필드를 비우지 말고 명시적으로 고전적 암호화 알고리즘 목록을 다시 지정하는 방식을 권장합니다.",
+    "url": "https://www.hashicorp.com/blog/how-do-you-turn-on-post-quantum-tls-in-consul-21-part-2-a-step-by-step-guide",
+    "category": "클라우드 & 인프라",
+    "source": "Terraform Blog",
+    "author": "Nitin Sachdev",
+    "pubDate": "2026-12-04T08:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Terraform",
+      "IaC"
+    ]
+  },
+  {
     "id": "https://supabase.com/blog/post-quantum-cryptography-and-your-supabase-project",
     "title": "Post-quantum cryptography and your Supabase project: what to do, and what not to do",
     "summary": "The December 2 joint statement on cryptography does not require immediate changes to your Supabase project. What is already protected, what we are doing, and what you can do now.",
@@ -899,6 +1476,22 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages",
+    "title": "From cryptographic risk to crypto-agility in five stages",
+    "summary": "Cryptography is not confined to a specialized corner of the security organization. It underpins trust across applications, workloads, machine identities, data, and business transactions. At the same t",
+    "aiSummary": "현대 기업 환경에서 암호화 기술은 애플리케이션, 데이터, 비즈니스 트랜잭션 전반을 지탱하는 핵심 요소로 자리 잡았으나, 관리 체계의 파편화로 인해 급변하는 보안 위협과 양자 컴퓨팅 시대의 도래에 대응하기 어려운 실정입니다. 이를 해결하기 위해 단순한 일회성 프로젝트가 아닌 지속적인 암호화 관리 체계인 크립토 어질리티 개념이 요구됩니다.\n\n크립토 어질리티는 비즈니스 중단 없이 암호화 제어를 지속적으로 탐색, 평가, 업데이트, 마이그레이션 및 관리할 수 있는 능력을 의미하며, 이를 위해 전략, 탐색, 평가, 개선, 거버넌스라는 5단계 프레임워크를 제안합니다.\n\n1단계 전략에서는 비즈니스 위험과 우선순위를 연계하여 자산별 중요도를 정의합니다. 2단계 탐색은 IT 환경 전반에서 암호화 자산의 가시성을 확보하는 과정으로, IBM Quantum Safe와 HashiCorp Vault를 결합하여 인벤토리를 통합 관리합니다. 3단계 평가는 위협 요소가 비즈니스에 미치는 영향을 분석하고, NIST 표준 및 양자 내성 알고리즘을 적용할 대상과 시점을 결정하는 단계입니다. 4단계 개선은 자동화된 워크플로우를 통해 실제 암호화 알고리즘 교체 및 인증서 갱신을 실행하며, 특히 HashiCorp Vault의 Transit 엔진 등을 활용하여 애플리케이션 수정 부담을 최소화합니다. 마지막 5단계 거버넌스는 암호화 정책 준수 여부를 지속적으로 모니터링하고 그 결과를 다음 전략 수립에 반영하는 선순환 구조를 구축합니다.\n\n최근 NIST의 표준화 로드맵과 NSA의 권고 사항은 양자 내성 암호로의 전환을 가속화하고 있습니다. 또한 연구 분야에서의 새로운 알고리즘 위협 가능성 제기는 암호화 관리가 일회성 교체가 아닌 지속적인 적응 과정이어야 함을 시사합니다. 따라서 조직은 파편화된 암호화 관리를 탈피하고 IBM Quantum Safe와 HashiCorp Vault와 같은 통합 플랫폼을 도입하여, 변화하는 표준과 위협에 유연하게 대응할 수 있는 운영 모델을 확립해야 합니다.",
+    "url": "https://www.hashicorp.com/blog/from-cryptographic-risk-to-crypto-agility-in-five-stages",
+    "category": "클라우드 & 인프라",
+    "source": "Terraform Blog",
+    "author": "Isabela Palanca Aureus",
+    "pubDate": "2026-12-03T17:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Terraform",
+      "IaC"
     ]
   },
   {
@@ -2407,6 +3000,22 @@
     "tags": [
       "Laravel",
       "PHP"
+    ]
+  },
+  {
+    "id": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
+    "title": "Boundary 1.2 secures and enforces guardrails for AI agent access ",
+    "summary": "The industry is rapidly shifting towards a reality where more tasks and responsibilities are offloaded onto AI agents. Rather than just simple tasks, agents are now taking meaningful actions that requ",
+    "aiSummary": "HashiCorp에서 발표한 Boundary 1.2 버전은 AI agent를 비롯한 비인간 식별자에 대한 보안 접근 제어를 강화하는 데 중점을 둡니다. 그동안 AI agent는 사람의 자격 증명을 빌려 사용해야 했기에 보안 위험이 크고 감사 로그 추적이 어렵다는 단점이 있었습니다. 이번 업데이트는 이러한 문제를 해결하기 위해 JWT 기반의 새로운 인증 방식을 도입합니다.\n\n새로운 인증 방식은 AI agent나 기계가 고유한 식별자를 통해 Boundary에 인증할 수 있도록 지원합니다. 이를 통해 관리자는 각 agent가 접근 가능한 인프라 자원을 정밀하게 제어할 수 있으며, 자격 증명 유출이나 불필요한 과도한 권한 부여 위험을 방지합니다. 작동 원리는 OIDC 기반의 신뢰 관계를 바탕으로 하며, agent가 발급받은 JWT를 Boundary가 검증하는 방식입니다. 인증된 agent에는 RBAC 권한이 적용되며, Vault를 통한 동적 단기 자격 증명 생성이나 SSH/RDP 세션 기록 등 기존의 보안 가드레일을 동일하게 적용할 수 있습니다.\n\n다만, 이번 1.2 버전의 JWT 인증 기능은 공개 프리뷰 상태로 몇 가지 제약 사항이 존재합니다. 현재는 Boundary CLI나 API를 통해서만 설정이 가능하며, 관리자 UI나 Terraform provider는 지원하지 않습니다. 또한 JWT 클레임이나 이를 통한 자동화된 사용자 그룹 관리 기능도 향후 업데이트를 통해 추가될 예정입니다.",
+    "url": "https://www.hashicorp.com/blog/boundary-12-secures-and-enforces-guardrails-for-ai-agent-access",
+    "category": "클라우드 & 인프라",
+    "source": "Terraform Blog",
+    "author": "Van Phan",
+    "pubDate": "2026-11-30T08:00:00.000Z",
+    "fetchedAt": "2026-12-09T01:20:21.187Z",
+    "tags": [
+      "Terraform",
+      "IaC"
     ]
   },
   {
