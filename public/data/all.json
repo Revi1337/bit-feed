@@ -1,5 +1,233 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+    "title": "GPT-6.3 Astra in GitHub Copilot",
+    "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol…",
+    "aiSummary": "OpenAI의 최신 모델인 GPT-6.3 Astra가 GitHub Copilot에 공식적으로 도입되었습니다.\n\n이 모델은 에이전트 기반의 코딩 작업과 장시간 지속되는 복잡한 과제, 그리고 터미널 환경에서의 업무 효율을 극대화하도록 설계되었습니다. 초기 테스트 단계에서 뛰어난 성능을 입증한 GPT-6.3 Astra는 개발자가 더욱 고도화된 자동화 환경에서 작업할 수 있도록 지원합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-12T00:36:06.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+    "title": "Improvements to GitHub Copilot usage reporting",
+    "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co…",
+    "aiSummary": "GitHub Copilot 사용량 보고 기능에 대한 데이터 집계 방식이 개선되었습니다. 기존에 Copilot 코드 리뷰 활동이 Copilot 클라우드 에이전트 활동으로 잘못 집계되던 버그가 수정되었습니다. 또한 코드 리뷰 세션의 산정 기준이 변경되어 앞으로는 각 리뷰가 1회로만 집계됩니다. 이러한 변화로 인해 사용자는 기존보다 클라우드 에이전트 수치가 낮게 측정되는 것을 확인할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-12T00:11:13.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/160919119/0.168.0",
+    "title": "0.168.0",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI가 0.168.0 버전으로 업데이트되었습니다. 이번 업데이트에는 코딩 에이전트가 새로운 기능과 권장 패턴을 효과적으로 활용하도록 돕는 공식 스킬이 추가되었으며, 이는 uvx library-skills 명령어를 통해 프로젝트에 설치할 수 있습니다.\n\n주요 기능으로 @contextmanager 및 @asynccontextmanager 의존성에 대한 지원이 새롭게 포함되었습니다. 해당 내용은 tiangolo가 제안한 PR #16904를 통해 구현되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.0",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-11T22:44:55.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "aiSummary": "OpenAI가 가장 고난도의 업무를 처리하기 위한 새로운 플래그십 모델인 GPT-6.3 Astra를 공개했습니다. 기존 모델보다 향상된 성능을 바탕으로 복잡하고 까다로운 작업을 수행하는 데 최적화되었습니다.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-11T19:00:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+    "title": "Practical steps to harden your cloud against machine-speed account takeover",
+    "summary": "Autonomous systems are changing threat economics and reshaping cloud defense. Nowhere is that shift clearer today than in the account takeover (ATO) events happening to enterprises across their cloud ",
+    "aiSummary": "최근 클라우드와 SaaS 환경에서 계정 탈취 공격이 급증하며 기업의 보안 위협이 가중되고 있습니다. 특히 LLMJacking과 같이 클라우드 자격 증명과 API 키를 탈취해 대규모 컴퓨팅 자원을 무단 사용하는 사례가 늘고 있으며, ARTEX나 Hexstrike와 같은 자동화된 공격 프레임워크로 인해 공격 속도가 매우 빨라졌습니다. Google Cloud는 이러한 위협에 대응하기 위해 인프라 수준의 보안 강화와 함께 조직이 실천해야 할 구체적인 방어 지침을 제시합니다.\n\n첫 번째는 제3자 서비스와 연동된 자격 증명을 관리하는 것입니다. 고정된 장기 사용 키 대신 WIF를 사용하여 페더레이션 방식으로 전환하고, 키 사용 기간을 90일 이내로 제한하며, IAM 정책을 통해 도메인 외부 계정의 접근을 차단해야 합니다. 네트워크 및 API 대상 제한과 같은 세부적인 보안 설정을 적용하여 외부 서비스에 대한 의존도를 최소화해야 합니다.\n\n두 번째는 과도한 권한이 부여된 키의 위험을 관리하는 것입니다. 사용하지 않는 레거시 키와 dormant 계정을 삭제하고, API 키에 IP나 참조자 제한을 설정해야 합니다. 특히 Gemini API와 같은 고비용 모델 자원에 대해서는 접근 제한 정책을 적용하고, 결제 계정에 대한 다중 인증과 예산 한도를 설정하여 피해 규모를 즉각적으로 제어할 수 있는 안전장치를 마련해야 합니다.\n\n세 번째는 개발 환경에서의 자격 증명 유출을 방지하는 것입니다. 소스 코드 내에 자격 증명을 포함하지 말고 Secret Manager를 활용해야 하며, FIDO2 기반의 피싱 방지 MFA를 도입해야 합니다. 브라우저와 CLI 세션에 대해 DBSC 등을 활용해 디바이스 기반의 세션 보호를 강화하고, 개발 과정에서 활용되는 AI 에이전트와 MCP 서버에 대해 최소 권한 원칙을 적용하여 독립된 ID와 승인 절차를 도입할 것을 권장합니다. \n\n이러한 방어 조치들은 조직의 보안 성숙도에 따라 단계별로 적용할 수 있으며, 정책 설정과 더불어 정기적인 감사와 자산 정리를 병행해야 합니다. 인프라의 기본 보호 기능이 강화되더라도 개발자 워크플로우나 레거시 설정에서 발생하는 취약점은 기업이 직접 관리해야 하므로, 지속적인 모니터링과 선제적인 보안 강화를 통해 클라우드 환경을 보호해야 합니다.",
+    "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Chris Betz"
+      ],
+      "title": [
+        "CISO, Google Cloud"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-11T18:20:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
+    "title": "Security intelligence: How Thales builds attack stories with BigQuery Graph and Gemini",
+    "summary": "Security teams across organizations today don't lack data—they're overwhelmed by it. They are usually buried in alerts. Every detection tool generates isolated warnings, and AI-driven traffic is accel",
+    "aiSummary": "Thales는 보안 관제 업무에서 발생하는 방대한 경고와 파편화된 데이터를 효과적으로 처리하기 위해 BigQuery Graph와 Gemini를 결합한 데이터 보안 전략을 도입했습니다. 보안 팀은 수많은 탐지 도구가 생성하는 개별 경고에 파묻혀 공격의 전체 맥락을 파악하는 데 어려움을 겪어왔으며, 특히 관계형 데이터베이스인 SQL을 활용한 다중 홉 경로 추적에는 한계가 있었습니다.\n\nThales의 CipherTrust DSPM 솔루션은 BigQuery Graph를 통해 별도의 데이터 이동이나 ETL 과정 없이 기존 데이터를 그래프 모델로 변환하여 활용합니다. 이를 통해 엔티티 간의 관계를 명확히 정의하고, 복잡한 공격 경로를 초 단위로 추적할 수 있게 되었습니다. 또한 GQL을 사용하여 복잡한 패턴을 매칭하고, 그래프 알고리즘으로 이상 징후를 군집화하여 공격의 흐름을 시각화합니다.\n\n최종적으로 Gemini 모델은 이렇게 연결된 데이터를 분석하여 공격 유형을 분류하고, 보안 분석가가 이해하기 쉬운 서술형 요약 보고서를 생성합니다. 이 과정을 통해 14일 동안 분산되어 나타났던 개별적인 공격 신호들이 하나의 일관된 공격 시나리오로 통합되어 보안 위협을 신속하고 정확하게 파악할 수 있게 되었습니다.\n\n이러한 보안 지식 그래프 구축 방식은 금융 사기 탐지, 공급망 관리, 보험 청구 분석, 그리고 AI 에이전트 관측 등 다양한 산업 분야로 확장되어 복잡한 패턴과 위협을 탐지하는 데 효과적인 청사진을 제시합니다.",
+    "url": "https://cloud.google.com/blog/topics/partners/how-thales-builds-attack-stories-with-bigquery-graph-and-gemini/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Amit Leibovitz"
+      ],
+      "title": [
+        "Data Science Team Lead, Thales Group"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-11T17:00:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+    "title": "Build production-grade voice and video agents with Gemini with this reference architecture",
+    "summary": "Live audio and video agents are quickly becoming the front door to enterprise AI. Industry leaders are already prototyping live agents for customer service, financial advice, ecommerce, and troublesho",
+    "aiSummary": "실시간 음성 및 영상 에이전트는 기업용 AI의 핵심 관문으로 자리 잡고 있으며 고객 서비스와 금융 등 다양한 분야에서 활용되고 있습니다. 기존의 텍스트 기반 에이전트와 달리 실시간 멀티모달 에이전트는 사람의 대화처럼 즉각적인 반응과 중단 처리, 감정 인식 등을 수행해야 하므로 새로운 설계 방식이 요구됩니다.\n\nGoogle은 Gemini를 활용하여 프로덕션 수준의 실시간 에이전트를 구축하기 위한 참조 아키텍처를 제시합니다. 이 아키텍처는 실시간 미디어 전송을 담당하는 실시간 미디어 게이트웨이, 상태 관리를 수행하는 세션 오케스트레이터, 그리고 비동기식 관측성을 제공하는 원격 측정 시스템으로 구성됩니다. 특히 WebRTC나 WebSockets를 통해 미디어를 처리하면서 도구 호출이나 데이터베이스 조회 같은 무거운 작업은 분리하여 처리하는 방식이 핵심입니다.\n\n성공적인 프로덕션 도입을 위해서는 몇 가지 운영 모범 사례를 준수해야 합니다. 먼저 도구 호출 시 오디오가 멈추지 않도록 비차단 실행 방식을 사용하고, 지속적인 스트림 데이터를 관리하기 위해 슬라이딩 윈도우 기반의 컨텍스트 압축이 필요합니다. 또한 세션 보안을 위한 가드레일 적용, 영상 전송 여부 조절 및 유휴 세션 휴면 처리를 통한 비용 최적화가 중요합니다. 텍스트 로그만으로는 파악하기 어려운 음성 뉘앙스나 끊김 현상을 해결하기 위해 타임라인에 맞춘 멀티모달 로깅과 자동화된 시뮬레이션 평가를 병행해야 합니다. \n\n보다 상세한 구현 방법은 Gemini Live API 문서를 통해 확인할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/topics/consulting/a-reference-architecture-for-live-multimodal-agents/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Kartik Chaudhary"
+      ],
+      "title": [
+        "Lead AI, Forward Deployed Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-11T17:00:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "title": "Easing power grid congestion",
+    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "aiSummary": "CANOS-PST와 CANOS-Switch는 전력망 운영자가 전력망 내 병목 현상을 밀리초 단위로 신속하게 해소할 수 있도록 돕는 솔루션입니다. 해당 기술은 전력망의 혼잡 문제를 효율적으로 제어하여 시스템의 안정성과 운영 효율성을 극대화합니다.",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-11T14:59:34.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/packagist-github-security-advisories",
+    "title": "Packagist Imports GitHub Security Advisories",
+    "summary": "Packagist now imports GitHub security advisories directly from package repositories. Incorrect version ranges briefly blocked some Laravel updates.\nThe post Packagist Imports GitHub Security Advisorie",
+    "aiSummary": "Packagist가 이제 GitHub의 보안 권고 사항을 패키지 저장소로부터 직접 가져오는 기능을 도입하였습니다.\n\n해당 기능 도입 과정에서 잘못된 버전 범위 설정 문제로 인해 일부 Laravel 업데이트가 일시적으로 차단되는 현상이 발생하였습니다.",
+    "url": "https://laravel-news.com/packagist-github-security-advisories?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Yannick Lyn Fatt",
+    "pubDate": "2026-12-11T14:00:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://supabase.com/blog/official-supabase-sdks",
+    "title": "Official Supabase SDKs for Flutter, Swift, Python, Kotlin, Go, and Terraform",
+    "summary": "We redesigned Flutter, Swift, and Python, took ownership of the Kotlin SDK and the Terraform provider, and built an official Go SDK.",
+    "aiSummary": "Supabase가 개발자 경험 향상을 위해 자사 SDK 생태계를 대대적으로 개편하고 확장했습니다.\n\n기존에 지원하던 Flutter, Swift, Python SDK를 새롭게 재설계하여 사용성을 높였습니다.\n\n또한 커뮤니티 관리 체제였던 Kotlin SDK와 Terraform provider를 공식 운영 체제로 전환하여 안정성을 강화했습니다.\n\n여기에 새롭게 Go SDK를 공식 출시함으로써 다양한 프로그래밍 언어 환경에서 Supabase를 더욱 원활하게 연동할 수 있도록 지원합니다.",
+    "url": "https://supabase.com/blog/official-supabase-sdks",
+    "category": "데이터베이스",
+    "source": "Supabase Blog",
+    "author": "Supabase Blog",
+    "pubDate": "2026-12-11T07:00:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "Supabase",
+      "PostgreSQL",
+      "BaaS"
+    ]
+  },
+  {
+    "id": "https://supabase.com/blog/realtime-replay-generally-available",
+    "title": "Realtime Replay is now generally available",
+    "summary": "Store Broadcast messages and replay them to clients that join later or reconnect.",
+    "aiSummary": "Realtime Replay 기능이 이제 정식으로 제공됩니다.\n\n이 기능은 Broadcast 메시지를 저장한 뒤, 추후 서버에 연결하거나 재접속하는 클라이언트에게 해당 메시지를 다시 전송할 수 있도록 지원합니다. 이를 통해 클라이언트는 접속 시점에 관계없이 이전의 실시간 데이터를 누락 없이 받아볼 수 있습니다.",
+    "url": "https://supabase.com/blog/realtime-replay-generally-available",
+    "category": "데이터베이스",
+    "source": "Supabase Blog",
+    "author": "Supabase Blog",
+    "pubDate": "2026-12-11T07:00:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "Supabase",
+      "PostgreSQL",
+      "BaaS"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.5.29",
     "title": "1.5.29",
     "summary": "Added f: and -f: file-path filters (supporting case-insensitive substring and */? wildcard matching) to /diff search, usable alone to highlight and step through matching files with n/N and Enter or co",
@@ -14,6 +242,22 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/11/this-week-in-rails",
+    "title": "PostgreSQL distinct_on, assert_true/false and more",
+    "summary": "Hi, Wojtek here. Let’s go through another huge list of merged code to the Rails codebase.\nGemini 4 Neon benchmark\nAgents on Rails with 69.6% accuracy.\nSupport PostgreSQL DISTINCT ON\nDISTINCT ON throug",
+    "aiSummary": "Rails 코드베이스에 반영된 최신 업데이트의 주요 내용을 정리합니다.\n\n데이터베이스 및 모델 관련 기능\nPostgreSQL의 DISTINCT ON 지원이 추가되었으며, 정수 기본 키에 SERIAL 대신 GENERATED BY DEFAULT AS IDENTITY를 사용하도록 개선되었습니다. 또한 MySQL의 add_check_constraint에서 enforced 옵션을 지원하고, remove_reference 및 remove_columns 사용 시 MySQL의 algorithm과 lock 옵션을 활용할 수 있게 되었습니다. has_and_belongs_to_many 관계에서 autosave 옵션이 정상적으로 작동하며, 암호화된 속성의 enum 술어 오류 수정 및 다중 열 배치 처리 성능이 비약적으로 향상되었습니다.\n\n보안 및 폼 헬퍼 개선\nContent-Security-Policy와 Content-Security-Policy-Report-Only 헤더를 모두 지원하도록 CSP DSL이 확장되었습니다. 폼 헬퍼에는 label_text 메서드가 추가되어 aria-label 설정이 간편해졌으며, redirect_to에서 DEL 제어 문자를 차단하는 등 보안 처리가 강화되었습니다. CSRF 토큰 관련 처리 및 상대 경로 지정 시의 문제점들도 함께 해결되었습니다.\n\n테스트 및 개발 환경 최적화\nbin/ci 도구에서 그룹 및 단계별 실행이 가능해졌으며, 병렬 테스트 실행 시 워커 종료 처리와 연결 풀 관리 로직이 개선되어 테스트 안정성이 높아졌습니다. ActiveSupport::Duration에 분기 단위 계산 기능이 추가되었고, Autoloading 및 Reloading 가이드와 Action Cable 개요 가이드가 전면 개편되었습니다.\n\n기타 주요 변경 사항\nActive Storage는 커스텀 미디어 타입을 위한 트랜스포머를 지원하며, blob 저장 방식이 더욱 안정적으로 변경되었습니다. 또한 연쇄 연결 시의 트랜잭션 및 SAVEPOINT 처리 로직을 최적화하고, 쿼리 재시도 시의 데드라인 적용 등 데이터베이스 연결 관리의 신뢰성을 높였습니다. 이번 업데이트에는 총 58명의 기여자가 참여하였습니다.",
+    "url": "https://rubyonrails.org/2026/12/11/this-week-in-rails",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Wojtek",
+    "pubDate": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-12T07:45:12.440Z",
+    "tags": [
+      "Rails",
+      "Ruby"
     ]
   },
   {
