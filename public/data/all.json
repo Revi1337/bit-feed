@@ -1,5 +1,489 @@
 [
   {
+    "id": "https://code.visualstudio.com/updates/v1_152",
+    "title": "Visual Studio Code 1.152 (Insiders)",
+    "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders)\nRead the full article",
+    "aiSummary": "Visual Studio Code 1.152 Insiders 버전의 새로운 기능과 변경 사항이 발표되었습니다. 이번 업데이트를 통해 에디터의 성능 개선과 함께 사용자 편의성을 높이는 다양한 기술적 수정이 포함되었습니다. 상세한 업데이트 내역과 기능적 개선 사항은 공식 기술 블로그의 전체 기사를 통해 확인하실 수 있습니다.",
+    "url": "https://code.visualstudio.com/updates/v1_152",
+    "category": "IDE & 개발 도구",
+    "source": "VS Code",
+    "author": "Visual Studio Code Team",
+    "pubDate": "2026-12-15T12:05:34.320Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "VS Code",
+      "Editor"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/80945428/v11.2.13",
+    "title": "v11.2.13",
+    "summary": "What's changed\n@nestjs/common\n\nfix(common): reject arrays and objects as string items of parsed arrays — ParseArrayPipe with items: String now answers a nested array or object with a 400\n@nestjs/core\n",
+    "aiSummary": "NestJS v11.2.13 버전에서는 다양한 패키지에 걸쳐 안정성 개선과 버그 수정이 이루어졌습니다.\n\n@nestjs/common 패키지에서는 ParseArrayPipe 사용 시 문자열 항목으로 배열이나 객체가 전달될 경우 400 에러를 반환하도록 수정하였습니다.\n\n@nestjs/core 패키지에서는 요청 범위 라우트 로드 실패 시 응답을 정상적으로 반환하고, 슬래시로 끝나는 라우트 하위의 제외 경로들을 올바르게 처리하도록 개선하였습니다.\n\n@nestjs/microservices 패키지에서는 클라이언트 응답을 비동기 컨텍스트로 전달하고 Kafka 요청 처리와 관련된 메모리 누수를 방지하였으며, TCP 메시지 처리 시 maxConcurrentMessages 제한에 도달할 경우 다음 이벤트 루프에서 메시지를 재개하도록 최적화하였습니다.\n\n@nestjs/platform-express 및 @nestjs/platform-fastify 패키지에서는 청크 바디가 없는 경우 트레일러 헤더 전송을 방지하고, 커스텀 스토리지 엔진 오류 처리와 파일 업로드 보안성 등을 강화하였습니다. 또한 Fastify 환경에서의 미들웨어 실행 경로 매칭과 HTTP/2 스트리밍 헤더 유지 기능이 보완되었습니다.\n\n@nestjs/platform-ws 패키지에서는 필터 응답이 쌓일 때 클라이언트로부터 데이터를 읽는 동작을 제어하여 시스템 안정성을 높였습니다.",
+    "url": "https://github.com/nestjs/nest/releases/tag/v11.2.13",
+    "category": "백엔드",
+    "source": "NestJS Releases",
+    "author": "kamilmysliwiec",
+    "pubDate": "2026-12-15T10:04:55.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "NestJS",
+      "Node.js",
+      "TS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/80945428/v12.7.0",
+    "title": "v12.7.0",
+    "summary": "v12.7.0 (2026-12-15)\nNotable changes\nNew options\nMQTT and Redis: maxMessageSize (16 MiB by default; in characters for Redis) for incoming messages and replies. The server logs and skips a larger messa",
+    "aiSummary": "NestJS 프레임워크의 v12.7.0 버전 업데이트에는 성능 개선, 보안 강화, 그리고 안정적인 서비스 운영을 위한 다수의 기능 변경 사항과 버그 수정이 포함되어 있습니다.\n\n주요 변경 사항으로는 MQTT 및 Redis 환경에서 메시지 크기 제한을 설정할 수 있는 maxMessageSize 옵션이 추가되었으며, 업로드 필드 중첩 깊이에 대한 기본 제한이 적용되었습니다. 또한, Express 및 Node 기반의 업로드 인터셉터에서 유효하지 않은 파일명에 대한 보안 처리가 강화되었고, Pipe 및 인터셉터의 동작 방식이 더욱 엄격하고 예측 가능하도록 개선되었습니다.\n\n코어 시스템 영역에서는 각 요청이 별도의 AsyncLocalStorage 컨텍스트에서 실행되도록 격리하여 안정성을 높였으며, 요청 범위 및 영속적 트리에서의 Provider 인스턴스 관리 방식이 최적화되었습니다. 애플리케이션 종료 시 마이크로서비스와 HTTP 서버가 조화롭게 연결을 종료하도록 조정되었으며, 특정 설정값이 없는 경우 기본값을 유지하도록 변경되었습니다.\n\n마이크로서비스 관련해서는 TCP 패킷 크기 제한 강화, RabbitMQ 및 NATS의 에러 처리 로직 개선, gRPC 단일 호출 처리 방식 변경 등이 이루어졌습니다. 특히 잘못된 미들웨어 정의나 호스트 설정 등에 대해 시작 단계에서 애플리케이션을 중단시켜 잠재적인 런타임 오류를 사전에 방지하도록 변경되었습니다.\n\n이 외에도 다수의 공통 모듈 버그 수정과 플랫폼별(Express, Fastify, Node) 라우팅 및 유효성 검사 로직의 정교화가 진행되었습니다. NestJS 팀은 핵심 코어와 플랫폼 패키지를 항상 함께 업데이트할 것을 권장합니다.",
+    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.0",
+    "category": "백엔드",
+    "source": "NestJS Releases",
+    "author": "kamilmysliwiec",
+    "pubDate": "2026-12-15T09:03:07.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "NestJS",
+      "Node.js",
+      "TS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.5.31",
+    "title": "1.5.31",
+    "summary": "Added /usage command support to agy acp (advertised in available_commands_update), returning live session context usage, cumulative token counts (including resumed and forked history), and refreshed a",
+    "aiSummary": "이번 업데이트에서는 다양한 기능 개선과 버그 수정이 이루어졌습니다.\n\n먼저 /usage 명령어 지원이 추가되어 모델 호출 없이도 세션 문맥 사용량과 토큰 수, 계정 할당량을 확인할 수 있게 되었습니다. /model 명령어는 이제 모델 패밀리별로 설정된 기본 추론 강도를 준수하며, /projects는 활성 세션 프로젝트를 상단에 배치하여 접근성을 높였습니다. /swarm 환경에서는 모델 업데이트 시 관리되는 모든 워커를 일괄 전환할 수 있도록 개선되었습니다.\n\n멀티모달 처리 기능이 강화되어 소비자와 Gemini Enterprise, Google Cloud 세션 전반에서 미디어 형식 및 크기 제한이 엄격히 적용됩니다. 지원되지 않는 미디어는 오류 발생 대신 텍스트 플레이스홀더로 대체되며, Vertex AI에서 거부되는 메타데이터는 제거됩니다. 메모리 관리 측면에서는 하위 에이전트의 권한 부여 내용을 효율적으로 캐싱하고, SQLite 데이터베이스 저장 방식을 최적화하여 디스크 쓰기 부하를 줄였습니다.\n\n보안과 관련하여 와일드카드 명령 및 파일 권한 설정을 제한하고, 터미널 출력 시 ANSI 이스케이프 시퀀스 등을 제거하여 악용 가능성을 차단했습니다. 인증 및 SSO 세션 처리도 강화되어, /logout이나 계정 전환 시 MCP 서버 상태가 올바르게 재설정되도록 수정되었습니다.\n\n이 외에도 오랜 시간 실행되는 쉘 명령어의 로그 기록 효율화, 아카이브된 세션에서의 백그라운드 작업 중단 처리, 원격 제어 환경에서의 브라우저 뷰 표시 오류 해결 등 다수의 버그가 수정되었습니다. 특히 Windows 환경에서의 프로젝트 경로 인식 문제와 원격 세션의 연결 안정성 등 사용자 경험을 저해하던 기술적 문제들이 대거 개선되었습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.31",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-15T01:51:11.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/research/introducing-aptmql-bench-text-to-mql-benchmark",
+    "title": "Introducing AptMQL-Bench: A Text-to-MQL Benchmark",
+    "summary": "Large language models increasingly sit between people and their data, whether answering questions in a chat interface or acting as agents that query databases directly. Either way, the model must reli",
+    "aiSummary": "AptMQL-Bench는 기존 Text-to-SQL 데이터셋을 MongoDB 환경의 MQL로 변환하여 구축한 새로운 벤치마크 데이터셋입니다. 이 프로젝트는 상거래, 과학, 스포츠, 금융 등 다양한 도메인을 아우르는 21개의 MongoDB 데이터베이스와 3,186개의 자연어 요청으로 구성되어 있습니다.\n\n기존의 기계적인 SQL 대 MQL 변환 방식은 데이터 손실, 문서 크기 제한 초과, 확장성 부족 등 여러 한계를 가지고 있었습니다. 이를 해결하기 위해 이번 연구에서는 코딩 에이전트와 인간의 검토를 결합한 3단계 변환 파이프라인을 도입했습니다. 먼저 액세스 패턴 기반으로 스키마를 설계하여 데이터 효율성을 높였고, 이후 데이터 마이그레이션과 검증 단계를 거쳐 최종적으로 SQL 쿼리를 MQL로 변환 및 최적화하는 과정을 수행했습니다. 이러한 작업 방식은 기존 기계적 변환보다 훨씬 높은 쿼리 성능을 보장하며, 데이터베이스 규모가 커질수록 약 11배에서 77배에 달하는 실행 속도 향상을 입증했습니다.\n\n또한 본 연구는 정확도 평가를 위해 기존의 엄격한 Strict-EX 방식 대신, 결과값의 포함 여부를 유연하게 판단하는 Soft-EX 평가 지표를 도입했습니다. 이를 통해 모델이 비록 추가적인 필드를 포함하더라도 핵심 정보를 올바르게 추출했다면 정답으로 간주하여 더 합리적인 평가가 가능해졌습니다. 실제 평가 결과, Claude Opus 4.5를 비롯한 최신 모델들이 여전히 복잡한 쿼리 처리에 어려움을 겪고 있으며, 특히 외부 지식의 유무가 성능 향상에 중요한 변수로 작용함을 확인했습니다. 연구팀은 이번 벤치마크 데이터셋과 함께 변환 파이프라인 프롬프트, 평가 스크립트, 기술 보고서를 공개하여 관련 연구의 발전을 도모합니다.",
+    "url": "https://www.mongodb.com/company/research/introducing-aptmql-bench-text-to-mql-benchmark",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-14T20:50:59.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/research/beyond-text-editing-source-code-algebra-for-coding-agents",
+    "title": "Beyond Text Editing: Source Code Algebra for Coding Agents",
+    "summary": "At MongoDB, we've always understood the importance of supporting developers as they evolve their code and data. Now our researchers are rethinking one of the most basic assumptions in software develop",
+    "aiSummary": "MongoDB는 기존의 텍스트 기반 소스 코드 편집 방식이 가진 한계를 극복하기 위해 소스 코드 대수학이라는 새로운 접근 방식을 제시합니다. 이는 수학 방정식을 단계별 논리 연산으로 풀이하는 방식처럼 코드를 다루는 개념으로, 소스 코드 전체를 하나의 방정식으로 보고 체계적인 연산을 통해 변경을 수행합니다.\n\n기존의 텍스트 편집 방식은 개발자가 코드 곳곳을 수동으로 수정해야 하므로 오류 발생 가능성이 높고, LLM 에이전트의 경우 코드 규모가 커질수록 컨텍스트 관리와 비용 부담이 증가하는 단점이 있습니다. 반면 소스 코드 대수학은 AddParam이나 MakeCond와 같은 논리적 연산을 조합하여 코드를 수정하므로, 개발자는 추상적인 수준에서 의도를 표현하고 시스템이 구체적인 변경 사항을 일관성 있게 적용하도록 합니다.\n\n이 방식은 연산의 구성 가능성을 통해 높은 수준의 추상화된 작업을 수행할 수 있으며, 연산의 멱등성과 교환 법칙을 활용해 코드 변경의 영향도를 명확히 파악하거나 병합 충돌을 방지할 수 있습니다. \n\nMongoDB는 이를 검증하기 위해 오픈 소스 프로토타입인 SCAS를 개발하여 실험했습니다. 실험 결과, 기존의 텍스트 편집 기반 방식보다 훨씬 적은 토큰을 사용하면서도 더 정확하게 작업을 완료할 수 있음을 확인했습니다. 이는 모델이 모든 수정 위치를 직접 찾는 대신 필요한 연산만 선택하면 되기 때문입니다. 향후 MongoDB는 연산 라이브러리를 확장하고 더 정교한 시스템을 구축하여 인간 개발자와 LLM 에이전트 모두에게 더 효율적인 개발 환경을 제공할 계획입니다.",
+    "url": "https://www.mongodb.com/company/research/beyond-text-editing-source-code-algebra-for-coding-agents",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-14T20:49:44.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+    "title": "Package firewall now supports Python packages",
+    "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages.\nThe post Package firewall now ",
+    "aiSummary": "GitHub의 package firewall 기능이 이제 npm 패키지뿐만 아니라 PyPI에서 가져오는 Python 패키지에 대해서도 기업의 정책 준수 여부를 검사하도록 확대되었습니다. 이번 업데이트를 통해 기업은 보안 정책에 따라 외부 라이브러리 사용을 더욱 엄격하게 제어하고 관리할 수 있게 됩니다. 이는 GitHub 환경에서 소프트웨어 공급망 보안을 강화하려는 기업들에 중요한 보안 계층을 제공합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-14T18:23:16.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/160919119/0.168.1",
+    "title": "0.168.1",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI 버전 0.168.1이 릴리스되었습니다.\n\n이번 업데이트에서는 코딩 에이전트가 설치된 FastAPI 버전에 맞춰 새로운 기능과 권장 패턴을 효과적으로 활용할 수 있도록 돕는 공식 skill이 포함되었습니다. 해당 기능은 프로젝트 내에서 uvx library-skills 명령어를 통해 설치할 수 있으며 상세 내용은 Develop with AI 문서를 통해 확인할 수 있습니다.\n\n또한 tiangolo가 기여한 PR 16915를 통해 FastAPI skill을 위한 업그레이드 가이드가 문서에 추가되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.1",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-14T18:08:29.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://webkit.org/?p=18661",
+    "title": "WebKit Features for Safari 27.3",
+    "summary": "Safari 27.3 arrives today with support for Temporal in JavaScript; @function, if(), attr(), random-item(), and corner-shape in CSS; and popover=\"hint\", closedby, and interactive-widget in HTML — and m",
+    "aiSummary": "Safari 27.3이 오늘 새롭게 출시되었습니다. 이번 업데이트는 JavaScript의 Temporal 지원을 포함하여 CSS와 HTML 분야에서 총 87가지의 새로운 기능을 제공합니다.\n\nCSS 부문에서는 @function, if(), attr(), random-item(), corner-shape 등이 새롭게 도입되었으며, HTML 부문에서는 popover=\"hint\", closedby, interactive-widget 등의 기능이 추가되었습니다.\n\n전체적으로 87개의 신규 기능과 435개의 버그 수정이 포함되어 웹 개발 환경과 사용자 경험이 더욱 개선되었습니다.",
+    "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+    "category": "웹 생태계 & 브라우저",
+    "source": "WebKit Blog",
+    "author": "WebKit Blog",
+    "pubDate": "2026-12-14T18:00:29.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "WebKit",
+      "Safari"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/meet-skydive",
+    "title": "Meet Skydive",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "aiSummary": "Skydive는 ChatGPT가 사용자의 Mac 화면을 실시간으로 확인하고 직접 조작할 수 있도록 지원하는 도구입니다. 사용자가 텍스트나 음성으로 명령을 내리면 ChatGPT가 이를 바탕으로 작업을 수행하며, 사용자는 작업 과정을 지켜보며 필요한 경우 실시간으로 가이드를 제공할 수 있습니다. 이를 통해 복잡한 업무를 AI에게 일임하고 원활하게 협업하는 환경을 구축할 수 있습니다.",
+    "url": "https://openai.com/index/meet-skydive",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-14T18:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+    "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+    "summary": "Over the past year, we rebuilt two core pieces of the Dataflow streaming shuffle: how Streaming Engine backend workers deliver messages to each other over remote procedure calls (RPCs), and how they c",
+    "aiSummary": "Google Cloud는 Dataflow Streaming Engine의 성능 향상을 위해 메시지 전달 방식과 상태 커밋 프로세스를 전면 개선하였습니다. 이번 업데이트는 별도의 코드 수정이나 설정 변경 없이 Streaming Engine 파이프라인에 기본적으로 적용됩니다.\n\n첫 번째 개선 사항은 장기 실행 스트리밍 셔플 RPC 도입입니다. 기존에는 번들 단위로 개별 RPC를 생성하여 오버헤드와 메모리 압박이 컸으나, 이를 서버 간 연결을 유지하는 양방향 스트림 방식으로 변경하였습니다. 이를 통해 RPC 생성 비용을 줄이고 흐름 제어를 통한 백프레셔를 적용하여, 네트워크 부하를 낮추고 CPU 효율성을 높여 백엔드 메모리 사용량과 지연 시간을 감소시켰습니다.\n\n두 번째 개선 사항은 하위 샤드 단위의 상태 커밋입니다. 기존에는 키 범위별로 단일 커밋 큐를 사용하여 특정 키가 느려지면 동일 범위 내의 모든 키가 지연되는 병목 현상이 발생했습니다. 이제는 키 범위를 여러 개의 하위 샤드로 분할하여 독립적으로 커밋을 처리함으로써, 특정 핫 키로 인한 지연이 전체 범위에 영향을 주지 않도록 격리하였습니다. 이 조치로 90분위 이상의 꼬리 지연 시간이 크게 개선되었습니다.\n\n이번 업데이트를 통해 대규모 데이터 처리 작업에서 발생하는 메모리 스파이크가 억제되고 파이프라인의 안정성이 강화되었습니다. 사용자는 리소스 기반 과금 체계를 활용하여 향상된 효율성에 따른 비용 절감 효과를 기대할 수 있으며, 핫 키 로깅 등을 통해 지속적으로 워크로드를 최적화하는 것이 권장됩니다.",
+    "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Tom Stepp"
+      ],
+      "title": [
+        "Software Engineer, Dataflow"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-14T17:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+    "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+    "summary": "When applications running in Google Kubernetes Engine (GKE) connect to external partner APIs, payment processors, or regulated on-premises databases, the receiving firewall almost always requires a pr",
+    "aiSummary": "Google은 GKE 환경에서 네임스페이스별로 예측 가능한 송신 IP를 할당할 수 있는 GKE granular NAT 기능을 프리뷰로 공개합니다. 기존 GKE 환경에서는 파드가 여러 노드에 동적으로 배치되는 특성상 네임스페이스별로 독립적인 송신 IP를 부여하기 어려웠으며, 이를 해결하기 위해 별도의 프록시 구성을 운영해야 하는 부담이 있었습니다.\n\n새롭게 도입된 GKE granular NAT는 Cloud NAT의 소스 기반 규칙을 GKE 네임스페이스 수준으로 확장한 기술입니다. 관리자는 별도의 프록시나 복잡한 CNI 설정 없이도 Kubernetes 커스텀 리소스를 통해 특정 네임스페이스에 고정된 외부 공인 IP나 사설 NAT 서브넷을 할당할 수 있습니다.\n\n이 기능은 크게 두 가지 커스텀 리소스를 통해 작동합니다. CloudNATGateway 리소스는 게이트웨이 수준의 IP 관리를 담당하며, TrafficSelector 리소스는 특정 네임스페이스의 파드를 선택하고 이를 예약된 IP 주소나 사설 서브넷에 연결하는 역할을 수행합니다.\n\n주요 활용 사례로는 외부 파트너사 API 화이트리스트 관리를 위한 네임스페이스별 공인 IP 할당, 온프레미스 네트워크와의 연결을 위한 전용 사설 NAT 서브넷 구성, 목적지 정보에 기반한 인터넷 및 사설망 트래픽의 동시 라우팅, 그리고 여러 GKE 클러스터 간의 일관된 송신 IP 유지가 포함됩니다. 해당 기능은 GKE Dataplane V2가 활성화된 GKE 1.37 이상의 클러스터에서 즉시 사용할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Udit Bhatia"
+      ],
+      "title": [
+        "Product Manager"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-14T17:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "d4661d793c1d115fbbeb9499b153ebad869686cc",
+    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+    "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+    "aiSummary": "AWS가 AWS Organizations 전반의 비용을 분석하고 관리할 수 있는 AWS Ops Agent for FinOps 프리뷰 버전을 공개했습니다.\n\n이번 서비스는 Billing and Cost Management Data Hub와 연동되어 리소스 단위의 상세한 비용 데이터를 자연어로 질문하고 답변을 얻을 수 있는 기능을 제공합니다.\n\n이를 통해 엔지니어들은 별도의 복잡한 절차 없이 AWS Ops Agent 내에서 직접 비용 상태를 확인하고 최적화할 수 있게 됩니다.",
+    "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+    "category": "클라우드 & 인프라",
+    "source": "AWS News Blog",
+    "author": "Daniel Abib",
+    "pubDate": "2026-12-14T16:30:02.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "AWS",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=767094",
+    "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
+    "summary": "Kotlin Toolchain 0.15 is a small but important update, allowing you to consume dependencies in the KAR format. Install Kotlin Toolchain Or try this prompt in your favorite agent: Create a new Kotlin M",
+    "aiSummary": "Kotlin Toolchain 0.15 버전이 새롭게 공개되었습니다. 이번 업데이트의 핵심은 Kotlin 2.5 버전에 대한 지원과 새롭게 도입된 KAR 형식의 의존성을 사용할 수 있게 된 점입니다. 사용자는 Kotlin Toolchain CLI를 통해 Android, iOS, desktop, web을 아우르는 Kotlin Multiplatform 애플리케이션을 보다 효율적으로 생성하고 관리할 수 있습니다. 최신 기능을 활용하려면 Kotlin Toolchain을 최신 버전으로 설치하여 이용할 수 있습니다.",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+    "category": "프로그래밍 언어",
+    "source": "Kotlin Blog",
+    "author": "Kirill Likhodedov",
+    "pubDate": "2026-12-14T16:18:54.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "Kotlin",
+      "Android"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=767094",
+    "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
+    "summary": "Kotlin Toolchain 0.15 is a small but important update, allowing you to consume dependencies in the KAR format. Install Kotlin Toolchain Or try this prompt in your favorite agent: Create a new Kotlin M",
+    "aiSummary": "Kotlin Toolchain 0.15 버전이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 Kotlin 2.5 버전을 공식 지원하며, 새로운 배포 형식인 KAR 포맷의 의존성을 사용할 수 있게 된 점입니다. 사용자는 Kotlin Toolchain CLI를 통해 Android, iOS, desktop, web을 아우르는 Kotlin Multiplatform 애플리케이션을 더욱 효율적으로 개발할 수 있습니다. 최신 기능에 대한 자세한 정보는 공식 웹사이트를 통해 확인할 수 있습니다.",
+    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Kirill Likhodedov",
+    "pubDate": "2026-12-14T16:18:54.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/innovation/auditing-ai-assisted-ev-lease-decisions",
+    "title": "Auditing AI-Assisted EV Lease Decisions with MongoDB",
+    "summary": "In the past few years, leasing has become the main way dealers sell electric vehicles. Cox Automotive data show the EV lease share rising from about 15% in 2022 to 67% by March 2025, well above the ro",
+    "aiSummary": "최근 전기차 리스 시장의 급격한 성장과 함께 리스 만기 도래에 따른 잔존 가치 하락 및 AI 기반 신용 평가의 불확실성이 금융권의 주요 리스크로 부상하고 있습니다. 이러한 상황에서 금융 기관은 대출 실행 당시의 판단 근거와 가정 내용을 명확히 입증해야 하는 책임이 커지고 있습니다.\n\n이 기사는 MongoDB를 활용하여 AI 기반의 의사결정 과정을 투명하게 관리하고 리스 자산의 잔존 가치를 실시간으로 추적하는 솔루션을 제시합니다. 제안된 솔루션은 각 대출 신청 건마다 입력 데이터, LLM 에이전트의 판단 단계, 사용된 정책 버전, 그리고 최종 결정 내용을 포함하는 결정 문서를 저장하여 사후 감사와 규제 대응을 지원합니다.\n\n특히 AI 모델의 판단력을 사후 검증하기 위해 저장된 데이터를 기반으로 기존 모델과 새로운 모델을 비교하는 재실행 기능을 제공합니다. 이를 통해 금융 기관은 모델 변경에 따른 승인율 변화를 파악하고 차별적 요소를 검토할 수 있습니다. 또한, 전기차의 실제 주행 거리, 배터리 상태 등 실시간 데이터를 바탕으로 잔존 가치를 재평가하여 예상 손실을 선제적으로 관리할 수 있습니다.\n\nMongoDB의 유연한 문서형 모델은 다양한 형태의 리스 계약 정보를 효율적으로 통합하고, 애그리게이션 프레임워크를 통해 별도의 분석 시스템으로 데이터를 이동시키지 않고도 즉각적인 데이터 처리 및 비교가 가능하게 합니다. 이러한 데이터 기반의 접근 방식은 복잡한 AI 의사결정을 객관적으로 기록하고, 급변하는 전기차 시장 환경 속에서 리스크 관리 및 규제 준수 역량을 강화하는 데 도움을 줍니다.",
+    "url": "https://www.mongodb.com/company/blog/innovation/auditing-ai-assisted-ev-lease-decisions",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-14T15:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/laravel-mcp-1-4-0",
+    "title": "Laravel MCP 1.4.0 Adds Database-Backed Agent Skills",
+    "summary": "Laravel MCP 1.4.0 serves agent skills from database records or object storage and lets tools and prompts return documents as embedded resources.\nThe post Laravel MCP 1.4.0 Adds Database-Backed Agent S",
+    "aiSummary": "Laravel MCP 1.4.0 버전이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 에이전트 스킬을 데이터베이스 레코드나 객체 스토리지에서 직접 가져와 제공할 수 있게 된 점입니다. 또한 도구와 프롬프트가 임베디드 리소스 형태로 문서를 반환할 수 있도록 기능이 확장되었습니다. 이를 통해 Laravel 기반의 MCP 환경에서 더욱 유연하고 체계적인 에이전트 관리가 가능해집니다.",
+    "url": "https://laravel-news.com/laravel-mcp-1-4-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Yannick Lyn Fatt",
+    "pubDate": "2026-12-14T14:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+    "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+    "summary": "At a glance\nPyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early.\nThe director of engineering saved about 8 hours a week on",
+    "aiSummary": "Pyl.Tech는 Gemini agent를 도입하여 프로젝트 관리 및 거버넌스 과정을 자동화함으로써 운영 효율성을 크게 향상했습니다. 이 회사는 HubSpot, Jira, BigQuery, Google Workspace를 비롯한 20개 이상의 데이터 소스를 Gemini agent와 연결하였으며, 기존에 운영하던 MCP 서버를 활용해 추가적인 백엔드 코드 개발 없이 시스템을 통합했습니다.\n\nGemini agent는 프로젝트 착수 단계부터 마일스톤 관리, 청구서 작성 및 프로젝트 종료에 이르는 전 과정을 지원합니다. 매주 프로젝트 진행 상황을 점검하여 예산 이탈이나 마진 축소 위험이 감지될 경우 관리자에게 즉시 알림을 제공하며, 이를 통해 Pyl.Tech는 도입 3주 만에 프로젝트 마진의 약 6퍼센트를 보호하는 성과를 거두었습니다. 또한 엔지니어링 이사가 수동으로 수행하던 반복 업무를 자동화하여 주당 약 8시간의 업무 시간을 절감했습니다.\n\n데이터 신뢰성과 보안을 위해 Pyl.Tech는 세 가지 핵심 원칙을 수립했습니다. 첫째, Gemini agent는 직접적인 재무 계산을 수행하지 않으며, BigQuery의 공식과 별도의 Python 스크립트를 사용하여 정확성을 보장합니다. 둘째, 권한 관리를 통해 실무 팀과 관리자가 확인하는 정보의 범위를 분리하였습니다. 셋째, 모든 주요 청구 및 결제 과정에는 반드시 담당자의 최종 승인 단계를 거치도록 설계하여 인적 책임을 유지했습니다.\n\n이러한 성공 사례는 기업이 기존 시스템을 그대로 활용하면서도 MCP와 재사용 가능한 기술 패키지를 통해 복잡한 관리 업무를 자동화할 수 있음을 보여줍니다. Pyl.Tech는 향후 프로젝트 범위 변경이나 거래 마감 등 더 넓은 영역으로 Gemini agent의 활용 범위를 확장해 나갈 계획입니다.",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Samer El Housseini"
+      ],
+      "title": [
+        "Senior Software engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-14T14:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+    "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+    "summary": "When a human analyst opens a dashboard that’s running with a 30-second cache and spots a stale number, it can be a minor annoyance. But experience or intuition usually clocks the mismatch, and they ju",
+    "aiSummary": "자율형 AI 에이전트가 실시간 운영 데이터를 처리할 때 발생하는 가장 큰 문제는 데이터 지연으로 인해 잘못된 판단을 내리는 것입니다. 사람이 대시보드를 볼 때는 오류를 인지하고 새로고침을 할 수 있지만, 자동화된 에이전트는 지연된 데이터를 기반으로 잘못된 결론을 도출하고 이를 다음 단계의 의사결정에 그대로 반영하여 큰 실수를 범하게 됩니다. 특히 모터스포츠의 실시간 코칭이나 금융, 의료와 같은 정밀한 분야에서는 이러한 데이터 신선도와 처리 속도의 불균형이 치명적인 결과를 초래합니다.\n\n구글은 이러한 문제를 해결하기 위해 Knowledge Catalog, BigQuery, AlloyDB for PostgreSQL, Gemini를 결합한 에이전트 데이터 클라우드 아키텍처를 제시합니다. 기존의 방식은 고정된 캐시를 사용하거나 매번 새로운 SQL을 생성해야 하는 비효율성을 안고 있었으나, 이 통합 시스템은 데이터의 성격에 맞춰 지능적으로 대응합니다. 즉, 거의 변하지 않는 과거 데이터는 신속하게 조회하고, 실시간으로 변하는 최신 데이터는 즉각 반영함으로써 속도와 정확성을 동시에 확보합니다.\n\n이 과정에서 Knowledge Catalog는 데이터의 의미와 맥락을 제공하여 에이전트가 모호한 데이터 해석을 하지 않도록 돕습니다. 또한 AlloyDB for PostgreSQL은 밀리초 단위의 빠른 운영 및 벡터 검색을 지원하며, BigQuery는 방대한 과거 기록을 처리하고 제로 ETL 방식을 통해 실시간 데이터와 즉시 연동됩니다. 이처럼 데이터 거버넌스, 운영 속도, 분석 규모라는 세 가지 요소를 통합 시스템 내에서 관리하는 것이 자율형 에이전트의 신뢰성을 보장하는 핵심입니다.\n\n기업은 단순히 기술적인 속도만을 추구할 것이 아니라, 데이터를 파티셔닝하여 효율적인 조회를 돕고 비즈니스 용어의 일관성을 확보하는 등 체계적인 기반을 먼저 다져야 합니다. 결과적으로 자율형 AI가 실전에서 제대로 작동하려면 신뢰할 수 있는 데이터 위에서만 추론이 이루어지도록 설계해야 하며, 이는 AI가 챗봇 단계를 넘어 실질적인 업무를 수행하는 디지털 동료로 진화하는 데 필수적인 선결 과제입니다.",
+    "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "John Abel"
+      ],
+      "title": [
+        "Managing Director, Specialized Software, Office of the CTO"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-14T13:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "tag:blog.golang.org,2013:blog.golang.org/llm-era",
+    "title": "Go Contributions in the LLM Era",
+    "summary": "The Go Blog\nGo Contributions in the LLM Era\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these sys",
+    "aiSummary": "LLM의 발전으로 인해 오픈소스 프로젝트인 Go에 기여하려는 시도가 급증하고 있으며, 이로 인해 메인테이너들의 업무 부담이 크게 가중되고 있습니다. 특히 LLM을 활용한 기여는 프로젝트에 대한 이해도 없이 생성되는 경우가 많아 기여 성공률이 급감하고 있으며, 프로젝트의 아키텍처와 장기적인 유지보수성을 저해하는 요소로 작용하고 있습니다.\n\nGo 프로젝트 팀은 보안, 금융, 인프라 등 높은 품질과 신뢰성이 요구되는 분야에 활용되는 언어의 특성을 고려하여 인간에 의한 엄격한 코드 리뷰가 필수적이라고 강조합니다. 코드 생성 자체보다 해당 변경 사항이 왜 필요한지에 대한 판단과 설계 철학을 이해하는 과정이 중요하며, 이는 소프트웨어의 장기적인 안정성을 유지하는 핵심 요소입니다.\n\n이러한 상황에 대응하기 위해 Go 프로젝트는 새로운 기여 정책을 수립하였습니다. 모든 기여자는 코드를 제출하기 전 직접 검토를 마쳐야 하며, 자신의 코드와 변경 사항에 대해 완벽하게 설명할 수 있어야 합니다. AI를 공동 저자로 표기하는 것은 금지되며, 오직 사람만이 기여에 대한 책임을 집니다. \n\n또한 버그 리포트와 CL 설명에는 실질적인 영향력과 중요성에 대한 명확한 근거가 포함되어야 합니다. 만약 이러한 기대치에 미치지 못하는 기여는 메인테이너에 의해 검토 없이 거절될 수 있으며, 반복적인 정책 위반 시 기여가 금지될 수 있습니다. Go 프로젝트 팀은 AI 도구를 활용하는 것은 장려하지만, 기여자가 스스로 책임감을 가지고 코드를 검토하고 이해하는 인간 중심의 엔지니어링 문화를 지속하고자 합니다.",
+    "url": "https://go.dev/blog/llm-era",
+    "category": "프로그래밍 언어",
+    "source": "The Go Blog",
+    "author": "The Go team",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "Go"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgbreaker-010-released-3488/",
+    "title": "pgbreaker 0.1.0 released\n",
+    "summary": "pgbreaker 0.1.0, a lock-free C99 SQL circuit breaker and concurrency/QPS limiter for PostgreSQL 14-18, is now available under the PostgreSQL License.\npgbreaker is a pure C99 + PGXS extension with zero",
+    "aiSummary": "PostgreSQL 14에서 18 버전을 지원하는 lock-free 방식의 C99 SQL 서킷 브레이커이자 동시성 및 QPS 제한 도구인 pgbreaker 0.1.0이 공개되었습니다. 이 확장은 외부 의존성 없이 순수 C99와 PGXS로 구현되었으며, query_id와 db_oid, role_oid를 기준으로 쿼리 실패를 빠르게 처리하고 동시성 제한 및 GCRA 방식의 트래픽 조절 기능을 제공합니다.\n\n주요 특징으로는 pgbreaker.trip을 이용한 실시간 서킷 브레이킹과 pgbreaker.set_rule을 통한 멱등성 규칙 설정이 가능합니다. 성능 면에서는 고정된 공유 메모리를 활용한 lock-free 방식의 핫 패스 구조를 채택했으며, 64비트 CAS 동시성 제한기를 사용하여 오버헤드를 최소화했습니다.\n\n또한, 별도의 백그라운드 워커나 카탈로그 기록 없이 노드 로컬 방식의 파일 저장을 지원하여 읽기 전용 핫 스탠바이 환경에서도 제어가 가능합니다. 슈퍼유저, 병렬 워커, EXPLAIN 실행, 중첩 쿼리 등에 대한 예외 처리를 포함하며, 과도한 로그 기록을 방지하는 기능도 갖추고 있습니다. 해당 도구는 PostgreSQL License로 배포되며 GitHub, PGXN, 그리고 전용 패키지를 통해 이용할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgbreaker-010-released-3488/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/check_pgbackrest-25-has-been-released-3489/",
+    "title": "check_pgbackrest 2.5 has been released\n",
+    "summary": "Mons, Belgium, December 14, 2026\ncheck_pgbackrest is a monitoring plugin for\npgBackRest backups. It follows the conventions of\nthe Nagios plugins, so that it can be used with Nagios and the systems ab",
+    "aiSummary": "pgBackRest 백업 모니터링 플러그인인 check_pgbackrest 2.5 버전이 출시되었습니다. 이 도구는 Nagios와 호환되는 방식으로 백업 보존 상태와 WAL 세그먼트의 일관성을 모니터링하며 결과를 JSON 또는 사람이 읽을 수 있는 형태로 제공합니다.\n\n이번 업데이트의 주요 기능은 다음과 같습니다. --orphans 옵션이 추가되어 pgBackRest 저장소에서 제거되어야 할 불필요한 백업 디렉토리나 오래된 WAL 아카이브를 식별하고 경고합니다. 백업 진행 중에는 상태 값을 변경하지 않고 진행률을 백분율로 표시하며, 최신 백업의 시간과 용량, 저장소 사용량에 대한 새로운 성능 데이터를 제공합니다. 또한 여러 인스턴스가 동일한 저장소에 아카이브할 때 발생하는 타임라인 분기 현상을 사전에 감지합니다.\n\n업그레이드시 주의할 점도 있습니다. 이번 버전은 pgBackRest 2.55.0 이상 버전만을 지원합니다. pgBackRest 명령이 실패할 경우 서비스는 UNKNOWN 상태와 함께 해당 오류 메시지를 출력하도록 변경되었습니다. 보존 서비스의 경고 메시지에 원인이 된 옵션이 명시되도록 수정되었으므로 기존 모니터링 규칙을 사용하는 경우 설정 조정이 필요합니다. 이 밖에도 다양한 버그 수정이 포함되었으며 전체 변경 사항은 프로젝트 깃허브 저장소에서 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/check_pgbackrest-25-has-been-released-3489/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_rowbranch-012-git-style-branches-for-table-rows-in-postgresql-18-3487/",
+    "title": "pg_rowbranch 0.1.2: git-style branches for table rows in PostgreSQL 18\n",
+    "summary": "pg_rowbranch 0.1.2, a PostgreSQL 18 extension that keeps git-style branches of table rows inside the database, is now available on PGXN.\nAn enabled table keeps its name and its existing rows, and the ",
+    "aiSummary": "PostgreSQL 18을 위한 확장 프로그램인 pg_rowbranch 0.1.2가 PGXN을 통해 공개되었습니다. 이 도구는 데이터베이스 내의 테이블 행에 대해 git 방식의 브랜치 기능을 제공하여 개발자가 실데이터를 직접 수정하면서도 안전하게 변경 사항을 관리할 수 있도록 돕습니다.\n\n사용자는 특정 테이블을 활성화한 뒤 브랜치를 생성하고 전환할 수 있으며, 이후 수행되는 SELECT, INSERT, UPDATE, DELETE 작업은 현재 설정된 브랜치 환경에 따라 독립적으로 처리됩니다. 데이터 복제 없이 브랜치를 생성하므로 저장 공간 효율이 높고 시스템 부하가 적습니다.\n\n변경 사항 확인을 위한 diff 기능과 상위 브랜치로 변경 내용을 통합하는 merge 기능을 지원합니다. 특히 병합 과정에서 데이터 충돌이 발생할 경우 이를 거부하고 rowbranch.conflicts를 통해 충돌 목록을 확인할 수 있는 안전장치도 마련되어 있습니다. 해당 확장은 shared_preload_libraries를 통해 로드하며 PostgreSQL 라이선스로 배포됩니다.",
+    "url": "https://www.postgresql.org/about/news/pg_rowbranch-012-git-style-branches-for-table-rows-in-postgresql-18-3487/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgday-boston-2027-call-for-papers-is-open-3484/",
+    "title": "PGDay Boston 2027 Call for Papers is open\n",
+    "summary": "We're looking for talks on any PostgreSQL topic: real-world deployments, performance and tuning, operations, development, extensions, tooling, and what's new in PostgreSQL 19. First-time speakers are ",
+    "aiSummary": "PostgreSQL 관련 기술 컨퍼런스인 PGDay Boston 2027이 발표자를 모집합니다. 이번 행사에서는 PostgreSQL 실무 적용 사례, 성능 최적화, 운영, 개발, 확장 기능, 도구 등 다양한 주제를 다루며 PostgreSQL 19의 새로운 기능에 대한 발표도 환영합니다. 초보 발표자도 적극적으로 참여할 수 있습니다.\n\n발표 제안서 제출 기한은 2027년 1월 15일까지이며, 공식 웹사이트를 통해 신청할 수 있습니다. 선정된 모든 발표는 영상으로 녹화됩니다.\n\n행사는 2027년 4월 10일 토요일, 미국 매사추세츠주 메드포드에 위치한 Tufts University 내 Joyce Cummings Center에서 개최됩니다. 본 행사는 United States PostgreSQL Association인 PgUS가 주최하며 PostgreSQL Community Event Guidelines에 따라 운영됩니다.",
+    "url": "https://www.postgresql.org/about/news/pgday-boston-2027-call-for-papers-is-open-3484/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/observability-for-SIEM",
+    "title": "A quiet SIEM isn't a healthy SIEM: See what’s missing with Elastic",
+    "summary": "Monitor the SIEM itself: give the SOC visibility into its own pipeline with SLOs, error budgets, and burn-rate alerts to catch blind spots within minutes — using the Elastic Agents you've already depl",
+    "aiSummary": "Elastic은 자사 SIEM 솔루션을 통해 SOC가 보안 파이프라인의 상태를 직접 모니터링할 수 있는 가시성을 제공합니다.\n\n기존에 배포된 Elastic Agent를 활용하여 SLO, 에러 예산, 버른 레이트 알림을 설정함으로써 보안 관제 시스템의 사각지대를 수분 이내에 즉각적으로 탐지할 수 있습니다.\n\n특히 인터넷 연결이 차단된 폐쇄망이나 불안정한 네트워크 환경에서도 동일한 모니터링 기능을 안정적으로 수행할 수 있는 것이 핵심입니다.",
+    "url": "https://www.elastic.co/blog/observability-for-SIEM",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Sean Placchetti",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "deepseek-2026-12-14",
+    "title": "DeepSeek Update: DeepSeek-V4.1-Flash-1214 Update",
+    "summary": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App &amp; API. The AP",
+    "aiSummary": "DeepSeek-V4.1-Flash 모델이 12월 14일 자 업데이트를 통해 DeepSeek-V4.1-Flash-1214 버전으로 새롭게 공개되었습니다.\n\n이번 모델은 NVIDIA 및 Ascend 950DT GPU를 공동 활용하여 학습되었으며 현재 웹과 앱 그리고 API를 통해 즉시 이용할 수 있습니다.\n\nAPI 호출 방식과 이용 가격은 이전과 동일하게 유지되므로 기존의 deepseek-flash 식별자를 그대로 사용하여 최신 모델에 접근할 수 있습니다.",
+    "url": "https://api-docs.deepseek.com/updates#date-2026-12-14",
+    "category": "인공지능",
+    "source": "DeepSeek",
+    "author": "DeepSeek AI",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T12:05:34.320Z",
+    "tags": [
+      "DeepSeek",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
     "id": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates/",
     "title": "Training Java: Ahead of Time Updates from Project Leyden",
     "summary": "(Recorded at JavaOne 2026 (https://dev.java/community/javaone-2026/) - for more, check our JavaOne 2026 playlist (https://www.youtube.com/playlist?list=PLX8CzqL3ArzUMVSzm-z_-if8BIB55EGl4).)\n\t\t\tProject",
