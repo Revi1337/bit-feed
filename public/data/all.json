@@ -1,5 +1,399 @@
 [
   {
+    "id": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace",
+    "title": "The Supabase plugin is in the Antigravity Marketplace",
+    "summary": "Install the Supabase plugin from the Antigravity Marketplace and your agent can build, query, and ship on your Supabase backend.",
+    "aiSummary": "Antigravity Marketplace에서 Supabase 플러그인을 설치할 수 있게 되었습니다. 이 플러그인을 통해 사용자의 AI 에이전트는 Supabase 백엔드 환경에서 직접 데이터를 구축하고 쿼리하며 서비스를 배포하는 작업이 가능해집니다.",
+    "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace",
+    "category": "데이터베이스",
+    "source": "Supabase Blog",
+    "author": "Supabase Blog",
+    "pubDate": "2026-12-16T07:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Supabase",
+      "PostgreSQL",
+      "BaaS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.5.32",
+    "title": "1.5.32",
+    "summary": "Added support for enforcing agent, browser, MCP, and feature governance (agentControls, browserControls, mcpControls, and featureControls) from an MDM-deployed admin_settings.json file for organizatio",
+    "aiSummary": "이번 업데이트인 1.5.32 버전에서는 조직 내 제어 기능 강화, 세션 안정성 개선, 그리고 다방면의 버그 수정이 이루어졌습니다.\n\n조직 관리 측면에서는 Gemini Enterprise 클라우드 관리 권한이 없는 조직도 MDM을 통해 배포된 admin_settings.json 파일로 에이전트, 브라우저, MCP, 기능 제어를 설정할 수 있게 되었습니다.\n\n원격 제어 및 세션 관련하여 WebRTC 세션 연결 끊김 시 2분간의 유예 기간을 제공하여 일시적인 네트워크 환경 변화에 대응하도록 개선했습니다. 또한 Esc 키 처리 방식을 변경하여 셸 모드 종료나 항목 선택 해제를 우선시하고, 대화 요약 정보를 SQLite에서 불러오도록 하여 데이터 지속성을 높였습니다.\n\n미디어 및 파일 처리 면에서는 대용량 파일의 인라인 복사 방식을 아티팩트 저장 방식으로 변경하고, 경로 접근 제어를 강화하여 보안성을 높였습니다. 또한 subagent의 상태 표시와 승인 절차를 명확히 하여 오작동을 방지했습니다.\n\n기타 주요 수정 사항으로 원격 제어 브라우저 뷰의 이미지 압축 제한을 상향하고, Markdown 테이블 렌더링 시 발생하는 가로 떨림 현상을 해결했습니다. 또한 Windows 환경에서의 플러그인 설치 오류를 수정하고, tmux 내에서의 알림 표시 문제, 그리고 PDF 토큰 계산 정확도를 개선하여 대규모 문서 처리 시의 안정성을 확보했습니다.\n\n마지막으로 권한 설정, 인증 처리, 워크스페이스 규칙 파일의 경로 이탈 방지 등 전반적인 시스템의 보안과 권한 관리를 더욱 엄격하게 보강했습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-16T06:48:49.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+    "title": "Secret scanning adds detectors for Datadog and Siemens",
+    "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.\nThe post Secret scanning adds detectors for Datadog and Siemens appeared first o",
+    "aiSummary": "GitHub의 Secret scanning 기능이 보안 강화를 위해 Datadog v2 애플리케이션 키와 Siemens 코드 토큰을 탐지할 수 있는 새로운 감지기를 추가했습니다. 이제 사용자는 리포지토리 내에서 해당 토큰들이 발견될 경우 자동으로 경고를 받을 수 있게 됩니다. 이는 개발 환경의 보안 취약점을 사전에 방지하고 자격 증명 관리를 효율화하기 위한 업데이트입니다.",
+    "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-16T02:20:04.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+    "title": "On-demand secret scanning expands to VS Code Chat",
+    "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…",
+    "aiSummary": "GitHub는 온디맨드 Secret scanning 기능을 VS Code Chat의 Copilot 세션까지 확장했습니다.\n\n기존에 지원하던 Copilot CLI와 Copilot 앱, 그리고 Copilot SDK 통합 기능에 이어 사용자는 이제 VS Code Chat 환경에서도 보안 검색을 활용할 수 있습니다.\n\n해당 기능은 사용자가 직접 선택하여 활성화하는 옵트인 방식으로 제공됩니다.",
+    "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-16T02:12:13.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/holla-builds-an-ai-ready-data-infrastructure-with-mongodb",
+    "title": "HOLLA Builds An AI-Ready Data Infrastructure with MongoDB",
+    "summary": "As global social networking meets the rapid rise of AI, organizations need a data foundation that can handle hundreds of millions of users, support rapid product iteration, and accommodate new AI capa",
+    "aiSummary": "글로벌 소셜 비디오 플랫폼인 HOLLA는 3억 명 이상의 등록 사용자를 보유한 서비스의 급격한 성장을 뒷받침하기 위해 MongoDB를 데이터 인프라의 핵심 기반으로 활용하고 있습니다. 소셜 네트워크 데이터는 비정형적이고 변화가 잦으며 실시간성 요구가 높기 때문에, HOLLA는 유연한 문서 모델과 수평적 확장성을 갖춘 MongoDB를 통해 효율적인 서비스 운영과 개발 생산성을 확보했습니다.\n\n특히 HOLLA는 인공지능 시대를 맞아 파편화된 기술 스택을 추가하는 대신 MongoDB를 활용한 통합 전략을 택했습니다. 기존의 복잡한 운영 부담을 줄이기 위해 별도의 벡터 데이터베이스를 구축하는 대신 MongoDB Vector Search와 Voyage AI를 결합하여 다중 모달 이미지 인식 및 부정 사용 탐지 시스템을 구현했습니다. 이를 통해 데이터 처리와 AI 모델의 임베딩 저장 및 검색을 하나의 워크플로우로 통합하였습니다.\n\n또한 HOLLA는 LLM 기반의 인공지능 에이전트를 구현하면서 MongoDB를 메모리 저장소로 적극 활용하고 있습니다. 에이전트의 대화 맥락을 정적, 반정적, 메모리 컨텍스트의 세 계층으로 구분하고, MongoDB를 통해 사용자 프로필과 대화 이력을 효율적으로 관리 및 압축함으로써 실시간성 있는 컨텍스트 인식 AI 서비스를 구현했습니다.\n\n결과적으로 HOLLA는 초기 위치 기반 서비스부터 현재의 생성형 AI 도입에 이르기까지 MongoDB를 통해 데이터 아키텍처의 일관성을 유지하고 있습니다. 기술 변화에 맞춰 데이터를 유연하게 확장하고 AI 혁신을 가속화할 수 있는 통합 데이터 플랫폼으로서 MongoDB의 효용성을 입증하고 있습니다.",
+    "url": "https://www.mongodb.com/company/blog/holla-builds-an-ai-ready-data-infrastructure-with-mongodb",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-15T23:00:04.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+    "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+    "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.\nThe post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on Th",
+    "aiSummary": "Moonshot AI가 개발한 오픈 웨이트 모델인 Kimi K3.1 Pro가 GitHub Copilot에 공식적으로 도입되었습니다. 해당 모델은 다단계 코딩 작업을 수행하는 데 특화되어 있으며 이제 개발자들은 GitHub Copilot 환경 내에서 이를 활용할 수 있습니다. 이번 업데이트를 통해 GitHub Copilot 사용자는 더욱 정교하고 복잡한 프로그래밍 지원을 받을 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-15T21:31:11.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+    "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+    "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\n",
+    "aiSummary": "GitHub Enterprise Cloud가 인도와 브라질에서 데이터 레지던시 기능을 정식으로 지원하기 시작했습니다.\n\n이를 통해 해당 지역의 GitHub Enterprise Cloud 고객은 코드와 리포지토리 데이터를 저장할 위치를 더욱 유연하게 선택할 수 있게 되었습니다. \n\n이번 업데이트는 데이터 주권과 관련한 규제 준수 요구사항을 충족하고자 하는 기업들에게 향상된 선택지와 운영 환경을 제공합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-15T21:10:27.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+    "aiSummary": "Gemini Decision 2는 기존 모델 대비 속도가 향상된 최신 의사결정 API 업그레이드 버전입니다.\n\n해당 모델은 방대한 양의 정보를 처리하는 Long-context 이해 능력과 다양한 데이터 형식을 분석하는 Multimodal 기능에서 큰 성능 향상을 보입니다.\n\n또한 복잡한 요청을 적절한 경로로 분배하는 Routing 작업에 특화되어 있어 더욱 효율적이고 정밀한 의사결정 과정을 지원합니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Felix Yu"
+      ],
+      "title": [
+        "Principal Scientist"
+      ],
+      "department": [
+        "Google DeepMind"
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-15T21:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+    "title": "GitHub Enterprise Server 3.23 is now generally available",
+    "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nThe post GitHub Enterprise Server 3.23 is now ",
+    "aiSummary": "GitHub Enterprise Server 3.23 버전이 공식적으로 출시되었습니다. 이번 업데이트는 플랫폼 전반에 걸쳐 새로운 기능과 향상된 성능을 제공하는 것을 목표로 합니다. GitHub Enterprise Server 사용자는 이번 릴리스를 통해 더욱 확장된 개발 환경 및 관리 기능을 경험할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-15T20:55:08.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "summary": "Dec 15, 2026\n                \n                \n                  |\n                \n              \n\n\n            \n            \n              \n                Deep musical understanding, exceptional ed",
+    "aiSummary": "Google은 음악 제작 과정을 협업 형태로 진화시킨 차세대 음악 생성 모델 Lyria 4를 공개했습니다. 기존의 AI 모델이 프롬프트를 통해 단번에 결과물을 생성하던 방식과 달리, Lyria 4는 타임스탬프 기반의 구조적 설계를 통해 사용자가 원하는 특정 섹션이나 악기만을 정교하게 수정할 수 있는 기능을 제공합니다.\n\n사용자는 본인의 녹음 파일이나 허밍, 악기 루프 등을 입력값으로 활용하여 이를 기반으로 곡을 구성할 수 있습니다. 또한 곡의 전체적인 구조를 유지하면서 가사를 수정하거나 악기를 교체하고, 특정 장르로 분위기를 완전히 바꾸는 등의 유연한 편집이 가능합니다. 이 모델은 최대 5분 분량의 곡 생성을 지원하며, 다국어 가사 번역 기능을 제공하여 보컬의 음색과 리듬감을 유지한 채 언어 변환을 수행할 수 있습니다.\n\nLyria 4는 Google Flow Music, Gemini API, Google AI Studio, Gemini 앱 등을 통해 순차적으로 제공됩니다. 특히 책임 있는 AI 개발을 위해 모든 생성물에는 식별 가능한 SynthID 워터마크가 삽입되며, 권리 관계가 명확한 자료를 학습에 활용했습니다. 향후 Google은 음악가 및 업계 파트너들과 협력하여 기술적 한계를 보완하고 창작자 중심의 도구 생태계를 확장해 나갈 계획입니다.",
+    "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-15T18:01:30.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "/blog/december-2026-security-release",
+    "title": "December 2026 Security Release",
+    "summary": "The December 2026 security release for Next.js is now available",
+    "aiSummary": "Next.js의 2026년 12월 보안 업데이트가 발표되었습니다. 이번 릴리스는 프레임워크의 보안 취약점을 해결하고 안정성을 높이기 위한 조치들을 포함하고 있습니다. 해당 버전을 사용하는 개발자들은 보안 강화를 위해 업데이트를 적용하는 것이 권장됩니다.",
+    "url": "https://nextjs.org/blog/december-2026-security-release",
+    "category": "프론트엔드",
+    "source": "Next.js Blog",
+    "author": {
+      "name": [
+        "Andrew Imm"
+      ]
+    },
+    "pubDate": "2026-12-15T18:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Next.js",
+      "React"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/dynamic-weird-machine-programming",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+    "aiSummary": "OpenAI는 최신 AI 모델인 GPT-6 Cyber와 다이내믹 위어드 머신 프로그래밍 기술을 활용하여 NGINX HTTP/2 환경의 취약점을 정밀하게 분석하였습니다.\n\n이번 분석 결과, 기존에 알려진 방식보다 일부 취약점이 훨씬 더 높은 확률로 악용될 수 있다는 점이 확인되었습니다. 이는 소프트웨어 보안 취약점의 실제 위험성과 그 잠재적 위협 수준이 이전에 평가된 것보다 더 심각할 수 있음을 시사합니다.",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-15T18:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "summary": "Dec 15, 2026\n                \n                \n                  |\n                \n              \n\n\n            \n            \n              \n                From a formally verified quantum proof and",
+    "aiSummary": "Google DeepMind는 인공지능 에이전트 플랫폼인 Antigravity와 Gemini 4 모델을 결합하여 과학 연구의 속도를 획기적으로 높이고 있습니다. 이 기술은 물리학, 생물학, 재료과학 등 다양한 분야에서 복잡한 문제를 해결하고 새로운 발견을 가속화하는 도구로 활용됩니다.\n\n양자 물리학 분야에서는 Stanford 대학교 연구진과 협력하여 Gemini 4를 통해 3D 로컬 양자 모델의 수학적 증명을 수행하고 이를 Lean 4로 검증함으로써, 이론적으로만 가능했던 수동 양자 메모리의 실현 가능성을 입증했습니다.\n\n단백질 구조 예측 분야인 CASP17 대회에서는 Gemini 에이전트 군집이 AlphaFold 3와 협력하여 복잡한 단백질 구조 예측의 정확도를 크게 향상했습니다. 기존 AlphaFold 3가 해결하기 어려웠던 대상들에 대해 평균 3D 정확도를 높이고, 여러 단백질이 결합한 구조체 조립 성능을 개선하는 성과를 거두었습니다.\n\n효소 설계 및 최적화 연구에서는 Gemini를 활용하여 Esterase 효소의 설계와 변형을 수행했습니다. 이 과정에서 기존 효소의 성능을 개선하거나 자연계에 존재하지 않는 새로운 효소를 생성해냈으며, 특히 식물 생장의 핵심인 Rubisco 효소의 성능 개선을 위한 초기 연구에서도 긍정적인 결과를 확인했습니다.\n\n또한, 과학 시뮬레이션의 효율성 개선을 위해 CP2K, LAMMPS, GROMACS 등 널리 사용되는 오픈소스 시뮬레이션 소프트웨어의 코드를 최적화했습니다. 현재까지 63개의 패치가 병합되었으며, 이를 통해 시뮬레이션 수행 시간을 평균 54% 단축하는 등 전 세계 연구자들이 사용할 수 있는 연산 자원 효율을 크게 증대시켰습니다.\n\n현재 Google은 100개국 이상의 연구자 10,000여 명에게 Antigravity 기반의 Gemini 모델을 무료로 제공하는 파일럿 프로그램을 운영 중입니다. 향후 과학적 증거의 신뢰성을 확보하고 연구자와의 긴밀한 협력을 통해 인공지능이 과학적 발견을 주도하는 새로운 시대를 열어갈 계획입니다.",
+    "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-15T17:53:30.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+    "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+    "summary": "Inside a Virtual Private Cloud (VPC), enterprise architectures have grown increasingly modular, isolating microservices, multi-tenant platforms, and GPU/TPU workloads behind strict governance boundari",
+    "aiSummary": "Google Cloud는 단일 관리형 게이트웨이에서 출발지 IP 주소를 기반으로 아웃바운드 트래픽을 결정적으로 제어할 수 있는 소스 기반 Cloud NAT 규칙을 정식 출시했습니다. 기존의 Cloud NAT는 공유 IP 풀을 사용하여 외부 통신을 수행했기 때문에 특정 테넌트나 워크로드별로 고정된 IP를 할당하기 위해서는 별도의 프록시 VM이나 다수의 게이트웨이를 구축해야 하는 운영상의 어려움이 있었습니다.\n\n이번에 도입된 소스 기반 규칙은 Google Cloud의 Andromeda 소프트웨어 정의 네트워크 데이터 플레인에서 직접 트래픽을 평가합니다. 이를 통해 기업은 프록시 인프라 없이도 내부 소스 IP 범위를 전용 외부 공인 IP나 전용 비공개 NAT 서브넷에 직접 매핑할 수 있습니다.\n\n이 기술은 크게 두 가지 운영 환경에서 유용하게 활용될 수 있습니다. 첫째, 멀티 테넌트 SaaS 환경에서 특정 테넌트에게 전용 고정 IP를 할당하여 보안 방화벽 정책을 쉽게 준수할 수 있게 합니다. 둘째, 기업 인수 합병 등으로 인해 사설 네트워크 대역이 중첩되는 경우, 특정 서브넷만 선별적으로 NAT를 적용하고 나머지는 직접 경로를 유지함으로써 복잡한 네트워크 재설계 없이도 효율적인 하이브리드 연결을 지원합니다.\n\n결과적으로 이번 기능 업데이트는 관리형 게이트웨이의 단순성을 유지하면서도 워크로드별로 세밀한 아웃바운드 정책을 구현할 수 있게 함으로써, 인프라 팀의 운영 복잡성을 크게 줄이고 네트워크 거버넌스를 강화하는 데 기여합니다. 공용 NAT의 경우 규칙에 일치하지 않는 트래픽은 기존 기본 NAT 풀을 그대로 사용하므로 단계적인 정책 도입이 가능합니다.",
+    "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Udit Bhatia"
+      ],
+      "title": [
+        "Product Manager"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-15T17:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+    "title": "Optimizing token usage with semantic caching",
+    "summary": "As AI applications move from development to production, companies need a more reliable infrastructure to support them. Users expect faster performance, and leadership needs to control costs. Semantic ",
+    "aiSummary": "AI 애플리케이션의 상용화 과정에서 발생하는 지연 시간 문제와 높은 토큰 비용을 해결하기 위해 의미 기반 캐싱인 Semantic Caching 기술이 주목받고 있습니다. 기존의 캐싱 방식은 정확히 일치하는 텍스트만 인식할 수 있어 언어의 다양성을 처리하기 어려웠으나, Semantic Caching은 텍스트를 벡터로 변환하고 코사인 유사도를 계산하여 사용자의 의도가 같은 질문을 식별함으로써 이를 극복합니다.\n\n이 기술은 Gemini embedding 모델을 활용해 질문의 의미를 벡터로 변환하고, Memorystore for Valkey를 사용하여 메모리 내에서 빠르게 유사도를 검색하는 구조를 취합니다. LangChain 라이브러리를 통해 효율적인 워크플로우를 구성할 수 있으며, 새로운 질문이 들어오면 기존 데이터와 비교하여 유사도가 높은 경우 LLM을 다시 호출하지 않고 캐시된 응답을 반환합니다.\n\n실제 1,000개의 쿼리를 대상으로 한 벤치마크 결과, 이 방식을 적용했을 때 기존 LLM 호출 대비 최대 34배의 속도 향상과 86%의 높은 캐시 적중률을 달성했습니다. 또한 450,000개 이상의 토큰을 절약하여 비용 효율성을 크게 높였으며, Memorystore for Valkey의 내장 기능을 활용해 별도의 분석 파이프라인 없이도 캐시 성능을 실시간으로 모니터링할 수 있습니다.\n\n성공적인 구현을 위해서는 사용하는 서비스의 특성에 맞춰 Gemini embedding 모델을 선택하고, 유사도 임계값인 SEMANTIC_CACHE_DISTANCE_THRESHOLD와 캐시 유지 시간인 TTL 설정을 최적화하는 과정이 반드시 필요합니다.",
+    "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Chris Mague"
+      ],
+      "title": [
+        "Customer Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-15T17:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+    "title": "Running LangGraph, Claude Agent SDK, and custom hooks with Agents CLI",
+    "summary": "Most engineering teams do not standardize every AI agent on one framework or language. One team builds with Agent Development Kit (ADK), where Agents CLI now offers built-in templates across Python, G",
+    "aiSummary": "Agents CLI v1.15.0 버전 이후 도입된 확장 기능 카탈로그를 통해 다양한 AI 에이전트 프레임워크를 하나의 CLI 도구로 통합 관리할 수 있게 되었습니다. 기존에는 서로 다른 프레임워크마다 복잡한 배포 파이프라인이나 커스텀 스크립트가 필요했으나, 이제는 LangGraph나 Claude Agent SDK 등 다양한 환경을 표준화된 확장 기능을 통해 동일한 생태계 안에서 운영할 수 있습니다.\n\n이번 업데이트에서는 google/agents-cli-extensions를 통해 파이썬 기반의 프레임워크 템플릿과 생명주기 훅을 제공합니다. 개발자는 agents-cli-extension.yaml 매니페스트 파일을 프로젝트 루트에 작성함으로써, 프레임워크별로 빌드, 평가, 배포 과정을 최적화할 수 있습니다. 특히 CLI를 포크하거나 수정하지 않고도 PyPI에서 확장 기능을 가져와 버전별로 관리하거나 SHA-256 해시를 이용해 안전하게 배포 환경을 고정할 수 있습니다.\n\n또한 플랫폼 팀은 조직 내 보안 정책이나 거버넌스를 강제하기 위해 별도의 커스텀 훅을 추가할 수 있습니다. 특정 명령어를 오버라이드하여 배포 전 종속성 검사나 SBOM 생성 같은 사전 작업을 실행하고, 필요시 AGENTS_CLI_DISABLE_OVERRIDES 설정을 통해 기본 CLI 기능을 호출하는 방식으로 유연한 운영이 가능합니다. 이러한 구조는 로컬 개발부터 Cloud Run 및 Agent Runtime을 활용한 클라우드 배포까지 전 과정을 일관된 워크플로우로 연결해 줍니다.",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Pier Paolo Ippolito"
+      ],
+      "title": [
+        "Product Manager"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-15T17:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+    "title": "Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills",
+    "summary": "BigQuery allows LLMs to query massive spatial datasets with ease. And with Google Maps Platform Geospatial Analytics datasets, you can unlock the full value of geospatial insights that involve workflo",
+    "aiSummary": "Google Cloud는 BigQuery와 Google Maps Platform Geospatial Analytics를 결합하여 복잡한 공간 데이터를 AI 에이전트로 분석하는 기술 프레임워크를 공개했습니다. 이 시스템은 단순한 SQL 쿼리 실행을 넘어, LLM과 멀티모달 모델을 활용하여 공간 데이터를 다루는 고급 워크플로우를 구현합니다.\n\n핵심 아키텍처는 오픈소스인 ADK를 기반으로 하며, 각 데이터셋별로 전문화된 에이전트를 배치합니다. 각 에이전트는 SKILL.md 파일 형태로 정의된 독립적인 기술 세트를 사용하여 도메인 특화 로직을 수행합니다. 예를 들어 Places Insights, Roads Management Insights, Street View Insights와 같은 데이터셋에 맞춰 적절한 맵 레이어 시각화와 공간 조인 전략을 선택합니다.\n\n도메인별로 격리된 RAG 파이프라인을 구축하여 에이전트가 데이터셋과 관련된 정확한 기술 문서와 SQL 템플릿만을 참조하도록 설계했습니다. 이를 통해 교통 엔지니어링 지표를 자연어로 질문해도 해당 지표에 맞게 데이터를 추출하고 분석할 수 있습니다.\n\n특히 Street View Insights의 경우, BigQuery에서 이미지 메타데이터를 쿼리하고 Cloud Storage의 원본 이미지를 Gemini Vision 모델로 분석하는 멀티스테이지 프로세스를 따릅니다. 분석 결과는 지도상에 핀 형태로 표시되며, 이미지 내 객체 인식 및 상태 분류 정보를 결합하여 시각화됩니다.\n\n개발자는 GitHub에 공개된 Google Maps Platform Insights 샘플의 SKILL.md 번들과 노트북을 활용하여 자신만의 지리 공간 분석 애플리케이션을 구축할 수 있습니다. 해당 프레임워크는 Gemini 플랫폼 환경에서 ADK 패턴을 통해 배포 및 관리가 가능하며, 대규모 공간 데이터 분석의 효율성과 정확도를 크게 높여줍니다.",
+    "url": "https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Sarthak Ganguly"
+      ],
+      "title": [
+        "DevX Engineer, Google Maps Platform"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-15T17:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/research/distributed-systems-research-group/lets-not-waste-time-on-excessive-benchmarking",
+    "title": "Let's Not Waste Time on Excessive Benchmarking",
+    "summary": "There's an arms race in database research. Every year, papers have more and more benchmarks. Researchers are spending more effort, writing more words, and making more charts about benchmarking. This h",
+    "aiSummary": "데이터베이스 연구 분야에서 논문의 질보다 벤치마크 경쟁이 과열되고 있는 현상을 지적합니다. 연구자들은 더 많은 벤치마크 결과와 비교 대상, 그리고 그래프를 요구하는 평가 기준에 맞추기 위해 본질적인 연구보다 수치 증명에 더 많은 시간을 할애하고 있습니다.\n\n저자는 VLDB, SIGMOD, OSDI, SOSP, NSDI 등 주요 학회 논문 828편을 분석한 결과, 지난 25년 동안 평가 섹션의 분량이 40퍼센트 이상 증가했고, 논문당 평균 벤치마크 수와 비교 시스템 수가 두 배 이상 늘어났음을 확인했습니다. 이러한 경향은 연구의 발전을 저해하고 있으며, 더 나은 결과를 내기 위한 근본적인 고민 대신 벤치마크 수치를 올리는 방식의 점진적인 개선에만 매몰되게 만듭니다.\n\n기존 벤치마크 방식에 대한 과학적 비판도 제기됩니다. YCSB나 TPC와 같은 표준 벤치마크는 실제 워크로드와 괴리가 있는 폐쇄 루프 방식에 의존하고 있어 시스템의 실제 성능을 제대로 측정하지 못하는 경우가 많습니다. 또한 실험 환경이나 구현 방식에 따라 결과가 달라질 수 있음에도 불구하고, 학회 리뷰어들은 관성적으로 벤치마크 개수를 늘릴 것을 요구하고 있습니다.\n\n저자는 이를 해결하기 위해 새로운 표준 벤치마크를 도입하는 것보다 학계의 문화적 변화가 시급하다고 강조합니다. 양적인 팽창을 멈추고 현실적인 워크로드와 고품질의 실험에 집중해야 하며, 리뷰어들은 무분별한 벤치마크 요구를 지양하고 저자들은 이에 적극적으로 대응해야 합니다. 벤치마크 결과에 집착하기보다 새로운 발견과 혁신적인 아이디어를 추구하는 학계 본연의 역할로 돌아가야 합니다.",
+    "url": "https://www.mongodb.com/company/research/distributed-systems-research-group/lets-not-waste-time-on-excessive-benchmarking",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-15T16:06:14.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/state-of-php-2026",
+    "title": "State of PHP 2026: How Laravel Developers Use AI",
+    "summary": "The State of PHP 2026 report is out. See how Laravel developers use AI agents, whether they still write tests, and which PHP features they want next.\nThe post State of PHP 2026: How Laravel Developers",
+    "aiSummary": "State of PHP 2026 보고서가 공개되었습니다. 이번 보고서는 Laravel 개발자들이 인공지능 에이전트를 어떠한 방식으로 활용하고 있는지, 여전히 테스트 코드를 작성하고 있는지에 대한 현황을 다룹니다. 또한 개발자들이 향후 PHP 언어에서 도입되기를 희망하는 새로운 기능들에 대한 의견도 포함되어 있습니다. 자세한 내용은 Laravel News 웹사이트에서 확인 가능합니다.",
+    "url": "https://laravel-news.com/state-of-php-2026?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Eric L. Barnes",
+    "pubDate": "2026-12-15T15:30:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
     "id": "https://code.visualstudio.com/updates/v1_152",
     "title": "Visual Studio Code 1.152 (Insiders)",
     "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders)\nRead the full article",
@@ -30,6 +424,23 @@
       "NestJS",
       "Node.js",
       "TS"
+    ]
+  },
+  {
+    "id": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary": "Dec 15, 2026\n                \n                \n                  |\n                \n              \n\n\n            \n            \n              \n                Gemini Decision 2 is frontier on the Artif",
+    "aiSummary": "Google DeepMind가 기존 Gemini Decision 1보다 향상된 성능과 빠른 처리 속도를 갖춘 차세대 의사결정 모델 Gemini Decision 2를 출시했습니다. 해당 모델은 Artificial Analysis Decision Index에서 79점을 기록하며 업계 최고 수준의 성능을 입증했습니다.\n\n이 모델은 텍스트를 순차적으로 생성하는 일반적인 생성형 모델과 달리 텍스트, 이미지, 오디오, 비디오, PDF 등 다양한 형태의 입력을 받아 정해진 질문에 대한 확률 점수를 한 번에 반환하는 방식으로 작동합니다. 특히 최대 256K 토큰의 긴 문맥을 처리할 수 있으며 다단계 추론, 다국어 이해, 멀티모달 태스크 등에서 대폭적인 성능 향상을 보였습니다. 120~170ms 수준의 짧은 API 지연 시간 덕분에 대규모 데이터 처리나 실시간 에이전트 라우팅 작업에 최적화되어 있습니다.\n\n가격은 기존과 동일하게 100만 입력 토큰당 0.10달러이며 출력 토큰 비용은 없습니다. 현재 Google AI Studio와 Gemini for business를 통해 사용할 수 있으며 LangChain, Vercel, LiteLLM 등 주요 프레임워크와도 원활하게 연동됩니다. YouTube 추천 시스템이나 Google Shopping의 상품 품질 평가 등 다양한 실무 영역에서 이미 활용되고 있습니다.",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-15T09:55:26.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
     ]
   },
   {
@@ -64,6 +475,184 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+    "title": "Python 3.16.0 alpha 3 is now available",
+    "summary": "Try Python 3.16.0 alpha 3, featuring the new ?? operator for supplying a fallback when a value is None.",
+    "aiSummary": "Python 3.16.0 alpha 3 버전이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 None 값일 때 대체 값을 제공할 수 있는 ?? 연산자가 도입된 점입니다. 개발자들은 해당 기능을 통해 보다 간결하고 효율적인 코드 작성이 가능해질 것으로 보입니다.",
+    "url": "https://blog.python.org/2026/12/python-3160-alpha-3-is-now-available/",
+    "category": "프로그래밍 언어",
+    "source": "Python Insider",
+    "author": "Savannah Ostrowski",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Python"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
+    "title": "This Week in Spring - December 15th, 2026 ",
+    "summary": "Hi, Spring fans! Welcome to another installment of This Week in Spring! As I write this, I am in an Uber bound for the airport, where I'll take off for sweet Salt Lake City, Utah, to talk to some loca",
+    "aiSummary": "2026년 12월 15일자 Spring 생태계 소식에서는 특히 Spring AI 프로젝트의 대규모 업데이트와 에이전트 구축 방식의 변화가 집중적으로 다루어졌습니다.\n\n핵심은 ModelGraphAgent의 도입입니다. 이는 기존의 단순한 루프 기반 모델에서 벗어나 노드와 엣지로 구성된 강력한 타입의 그래프 형태로 에이전트를 구축하는 방식입니다. 이를 통해 개발자는 컴파일 타임의 타입 안정성을 확보하고, 각 단계마다 체크포인트를 설정하여 장애 발생 시 즉시 복구하거나 인간의 개입을 지원하는 등 시스템의 제어력과 관찰 가능성을 획기적으로 높일 수 있습니다. 해당 기능은 Spring AI 3.0 출시를 앞두고 실험적으로 공개되어 피드백을 수집 중입니다.\n\n또한 AI 에이전트 워크플로우에 있어 모든 단계를 AI가 처리할 필요는 없다는 점이 강조되었습니다. 결정론적 노드와 공유 실행 상태를 활용하면 더 유연하고 신뢰성 있는 워크플로우 구성이 가능합니다. 이와 관련하여 Groovy를 활용한 DSL 지원, Apache Camel과의 상호운용성, 그리고 AgentSpaces를 통해 Spring AI Agent를 비롯한 다양한 프레임워크가 동일한 세션에서 협업하는 다중 언어 지원 데모 등이 상세히 소개되었습니다.\n\n보안 및 운영 측면에서는 Broadcom이 AI를 활용한 취약점 탐지 사례를 공유하며, AI의 발견 능력은 뛰어나지만 실제 수정과 검증 과정에는 여전히 인간 전문가의 개입이 필수적임을 강조했습니다. 이와 더불어 전통적인 CVE 스캔만으로는 부족한 Java 공급망 보안을 위해 격리된 인프라 구축과 신뢰할 수 있는 공급업체 활용 등의 전략이 논의되었습니다.\n\n그 외 기술 소식으로는 IntelliJ IDEA에서 Spring Boot 배너를 클릭하여 코드 위치로 즉시 이동하는 기능, Spring Stream Source를 활용한 스트리밍 처리 데모, 그리고 Java와 Spring Boot 기반의 로컬 체스 훈련 플랫폼인 Chess Intelligence Platform 등이 주목받았습니다. 내년 3월 예정된 Devnexus 2027에서 Rob Winch가 발표할 Bootiful Security 세션에 대한 기대감도 함께 전해졌습니다.",
+    "url": "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "joshlong",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/cygnet-130-released-a-postgresql-first-orm-for-python-3485/",
+    "title": "Cygnet 1.3.0 released: a PostgreSQL-first ORM for Python\n",
+    "summary": "Cygnet 1.3.0 (\"First moult\") is out.\nCygnet is a small async ORM for Python 3.12+ that is built for PostgreSQL and keeps the SQL in view. SQL keywords become uppercase method names (SELECT(db).FROM(T)",
+    "aiSummary": "Python 3.12 이상에서 구동되는 PostgreSQL 전용 비동기 ORM인 Cygnet 1.3.0 버전이 출시되었습니다. 이 라이브러리는 SQL 구문을 직관적인 메서드 형태로 작성할 수 있게 하며, 일반적인 데이터 클래스를 모델로 활용하고 psycopg 3나 asyncpg 등 사용자가 원하는 드라이버를 선택할 수 있도록 설계되었습니다.\n\n이번 업데이트를 통해 로우 값 생성자와 복합 IN 연산자를 지원하여 다중 컬럼 키셋 페이지네이션 구현이 가능해졌으며, 조건부 업서트를 위한 ON CONFLICT DO UPDATE WHERE 구문과 ORDER BY 절의 NULLS FIRST 및 NULLS LAST 정렬 옵션이 추가되었습니다. 또한 예약어 식별자 인용 처리, 중첩 표현식의 괄호 적용, 연쇄 집합 연산의 순서 평가 등 SQL 렌더링 기능이 크게 개선되었습니다.\n\n더불어 트랜잭션 중단 감지 기능이 강화되었고 스트리밍 결과 처리에 세이브포인트가 도입되어 트랜잭션 안정성이 높아졌습니다. Python 3.14 지원과 PostgreSQL 18 환경에서의 테스트가 완료되었으며, 쿼리 빌드 시점에 유효성을 검사하는 로직이 강화되었습니다. 다만 렌더링 방식과 유효성 검사 규칙이 변경되어 기존 코드에 영향을 줄 수 있으므로 업그레이드 전 변경 사항을 반드시 확인해야 합니다.",
+    "url": "https://www.postgresql.org/about/news/cygnet-130-released-a-postgresql-first-orm-for-python-3485/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/patroni-416-and-4012-released-3492/",
+    "title": "Patroni 4.1.6 and 4.0.12 released\n",
+    "summary": "Two new Patroni releases are available: 4.1.6 and 4.0.12. Both deliver maintenance updates for PostgreSQL high-availability clusters.\nPatroni 4.1.6 adds support for PostgreSQL 19, including management",
+    "aiSummary": "PostgreSQL 고가용성 클러스터를 위한 Patroni 4.1.6 및 4.0.12 버전이 새롭게 출시되었습니다. 이번 업데이트는 유지보수 개선에 중점을 두고 있습니다.\n\nPatroni 4.1.6 버전은 PostgreSQL 19를 공식 지원하며 pg_hosts.conf 관리 기능과 설정 유효성 검사 절차를 개선했습니다. 또한 설정 파일 작성 방식과 종료 및 승격 과정에서의 워치독 처리 로직을 보완하였고 동기식 복제 쿼럼 변경 문제를 해결하였습니다.\n\n이 외에도 공통적으로 Kubernetes 리더 락 처리 방식과 REST API 연결 타임아웃 문제를 개선했으며 PostgreSQL 구동 및 재시작 과정에서 발생할 수 있는 예외 상황들을 안정화했습니다. 상세한 변경 사항은 각 버전의 릴리스 노트를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/patroni-416-and-4012-released-3492/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_log_streamer-100-released-3490/",
+    "title": "pg_log_streamer 1.0.0 released\n",
+    "summary": "PGX Inc. is pleased to announce the first public release of\npg_log_streamer, \na PostgreSQL extension that streams structured server\nlog records over QUIC to a remote receiver.\npg_log_streamer hooks in",
+    "aiSummary": "PGX Inc.에서 PostgreSQL 서버 로그를 원격으로 실시간 전송하는 확장 기능인 pg_log_streamer 1.0.0 버전을 공개했습니다. 이 도구는 emit_log_hook을 활용해 서버 로그 데이터를 소스 단계에서 캡처하며, 상세한 ErrorData를 MessagePack 형식으로 직렬화하여 QUIC 프로토콜을 통해 전송합니다.\n\n데이터 전송 과정에서 데이터베이스 백엔드 성능에 영향을 주지 않도록 잠금 없는 공유 메모리 링 버퍼를 사용하며, 버퍼가 가득 찰 경우 데이터베이스 성능 저하를 방지하기 위해 메시지를 드롭하고 누락된 로그 수를 카운트합니다. 보안 측면에서는 QUIC의 TLS 1.3 기본 적용과 상호 TLS 인증을 지원하여 통신을 암호화합니다. 또한 네트워크 연결 실패 시 자동 재시도와 백오프 기능을 통해 로그 손실을 최소화합니다.\n\npg_log_streamer는 PostgreSQL 14부터 18 버전까지 지원하며, Rust 언어와 pgrx 프레임워크로 작성되었습니다. 사용자는 함께 제공되는 pg_log_receiver를 통해 로그를 JSON이나 텍스트 형태로 출력하거나 파일로 저장할 수 있습니다. 자세한 소스 코드와 문서는 공식 GitHub 저장소를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_log_streamer-100-released-3490/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgbouncer-1262-released-security-release-3491/",
+    "title": "PgBouncer 1.26.2 released - Security release\n",
+    "summary": "PgBouncer 1.26.2 has been released. This release fixes a number of security issues. All users of PgBouncer are advised to upgrade.\nSee https://www.pgbouncer.org/2026/12/pgbouncer-1-26-2 for more infor",
+    "aiSummary": "PostgreSQL을 위한 경량 커넥션 풀러인 PgBouncer가 버전 1.26.2로 업데이트되었습니다.\n\n이번 릴리스는 다수의 보안 취약점을 해결하기 위한 보안 패치를 포함하고 있습니다. 따라서 기존의 모든 PgBouncer 사용자는 보안을 위해 최신 버전으로 업그레이드할 것을 권장합니다.\n\n상세한 변경 사항과 다운로드 링크는 공식 웹사이트를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgbouncer-1262-released-security-release-3491/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgmetrics-120-released-3493/",
+    "title": "pgmetrics 1.20 released\n",
+    "summary": "Hello All,\nWe're happy to announce the release of v1.20 of pgmetrics. Changes since the v1.19 release include:\nSupport for PostgreSQL 19.\nCollect from pg_stat_recovery and pg_stat_locks views.\nSupport",
+    "aiSummary": "PostgreSQL 메트릭 수집 도구인 pgmetrics가 버전 1.20으로 업데이트되었습니다. 이번 릴리스에서는 최신 버전인 PostgreSQL 19에 대한 지원이 추가되었으며 pg_stat_recovery 및 pg_stat_locks 뷰를 통한 데이터 수집이 가능해졌습니다.\n\n또한 리팩 작업 진행 상황과 시퀀스의 논리적 복제 기능을 새롭게 지원하며 전반적인 종속성 업데이트와 함께 버그 수정 및 성능 최적화가 이루어졌습니다. 해당 버전은 GitHub를 통해 확인할 수 있습니다.\n\npgmetrics는 350개 이상의 메트릭을 수집하여 텍스트나 JSON, CSV 형식으로 제공하는 오픈소스 도구입니다. 이 도구는 AWS, Azure, GCP 등 주요 클라우드 환경의 관리형 PostgreSQL 서비스와 Citus, PgBouncer, Pgpool 등과도 연동하여 운영 모니터링을 지원합니다.",
+    "url": "https://www.postgresql.org/about/news/pgmetrics-120-released-3493/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/elastic-stack-9-5-8-released",
+    "title": "Elastic Stack 9.5.8 released",
+    "summary": "Version 9.5.8 of the Elastic Stack was released today. We recommend you upgrade to this latest version. We recommend 9.5.8 over the previous versions 9.5.7\nFor details of the issues that have been fix",
+    "aiSummary": "Elastic Stack 9.5.8 버전이 새롭게 출시되었습니다. 이번 업데이트는 이전 버전인 9.5.7에서 발견된 문제들을 해결한 최신 버전으로 사용자들에게 업그레이드를 권장합니다.\n\n해당 버전에는 보안 관련 수정 사항이 포함되어 있습니다. 제품별 변경 사항에 대한 상세한 내용과 구체적인 보안 이슈는 Elastic의 공식 릴리즈 노트 및 Security Advisories 페이지를 통해 확인할 수 있습니다.",
+    "url": "https://www.elastic.co/blog/elastic-stack-9-5-8-released",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Vincent Deuschle",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps",
+    "title": "Ship AI features in your apps securely",
+    "summary": "December 15, 2026\nProtecting the AI endpoints in your app is as important as protecting user data. Nobody likes the surprise of an unexpected bill, and without server-side controls, unauthorized traff",
+    "aiSummary": "애플리케이션 내부에 Gemini API 키나 서비스 계정 키를 직접 포함하는 것은 보안상 매우 위험하며, Firebase AI Logic을 활용하면 서버 측에서 모든 API 호출을 관리하여 이러한 보안 문제를 효과적으로 방지할 수 있습니다. Firebase AI Logic은 iOS, Android, Web, Flutter, Unity 환경에서 별도의 프록시나 백엔드 코드 구축 없이도 다층적인 보안 체계를 제공합니다.\n\n보안 강화를 위한 6단계 방어 전략은 다음과 같습니다. 첫째, 자격 증명 격리를 통해 클라이언트 앱 코드에 API 키를 포함하지 않고 구글이 관리하는 서비스 계정을 사용합니다. 둘째, Firebase App Check를 도입하여 비인가 스크립트나 봇의 접근을 차단합니다. 셋째, Firebase Authentication을 활용해 사용자를 식별함으로써 익명 호출을 방지합니다. 넷째, 사용자별 할당량 설정과 예산 제한을 통해 과도한 API 호출 및 예상치 못한 비용 발생을 방지하고 AI 모니터링으로 이상 징후를 감시합니다. 다섯째, 프롬프트 템플릿을 서버 측에 고정하고 입력 스키마를 검증하여 프롬프트 탈취를 방지합니다. 마지막으로, Cloud Triggers를 통해 요청 전후의 비즈니스 규칙을 서버에서 강제합니다.\n\n안정적인 운영을 위해서는 몇 가지 주의사항을 고려해야 합니다. 재실행 방지 보호 기능은 Firebase Remote Config를 통해 배포 후 활성화하는 것이 안전하며, 요금제 업그레이드 시에는 ID 토큰을 즉시 강제 갱신해야 합니다. 또한, 사용량 제한은 프로젝트 전체의 공유 한도에 영향을 줄 수 있으므로 설정 시 주의가 필요하며, 템플릿 전용 모드 사용 시 현재 지원되지 않는 기능들을 사전에 확인해야 합니다. 이러한 보안 레이어를 구축하려면 Firebase 프로젝트 설정을 우선 완료한 뒤, 클라이언트 앱에 App Check 및 인증 기능을 연동하고 마지막으로 시스템 프롬프트와 비즈니스 로직을 서버 측 템플릿으로 완전히 이전하는 단계를 거쳐야 합니다.",
+    "url": "https://firebase.blog/posts/2026/12/secure-gemini-api-client-apps",
+    "category": "데이터베이스",
+    "source": "Firebase Blog",
+    "author": "Firebase Blog",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Firebase",
+      "NoSQL",
+      "BaaS"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+    "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+    "summary": "What Happened\nOn December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for th",
+    "aiSummary": "sorona.xyz라는 웹사이트가 Kubernetes와 etcd에 대한 취약점 제보 및 버그 바운티 채널을 무단으로 운영해 온 사실이 확인되었습니다. 해당 사이트는 프로젝트 운영진과 어떠한 사전 협의 없이 운영되었으며 특히 제보자의 권리를 제한하고 제보 내용을 제삼자에게 판매할 수 있다는 비윤리적인 약관을 포함하고 있어 심각한 보안 위협을 야기합니다.\n\nKubernetes와 etcd 프로젝트의 공식적인 취약점 제보 경로는 각각 Security Response Committee 이메일, HackerOne, 그리고 etcd GitHub의 Security Vulnerability Reporting 양식으로 제한되어 있습니다. Security Response Committee만이 유일한 CVE Numbering Authority 권한을 가지고 있으므로 사용자는 반드시 공식 경로를 이용해야 합니다.\n\nsorona.xyz는 현재 프로그램 운영을 일시 중단한 상태이나 향후 계획은 불분명합니다. 만약 sorona.xyz를 통해 취약점을 제보한 이력이 있는 사용자는 해당 보안 문제가 적절히 해결될 수 있도록 반드시 공식 채널을 통해 해당 내용을 다시 보고해야 합니다. 프로젝트 운영진은 이번 사례를 통해 책임 있는 보안 공개 절차의 중요성을 강조하며 비공식 경로를 통한 보안 보고의 위험성을 경고합니다.",
+    "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
+    "id": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "title": "Disrupting a deceptive recruitment operation",
+    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry Claude{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Disrupting the use of Claude in a deceptive recruitment operation f",
+    "aiSummary": "Anthropic은 자사의 AI 모델인 Claude가 러시아의 우크라이나 전쟁을 위한 외국인 용병 모집 작전에 악용된 사례를 적발하고 차단했습니다. 이번 작전은 약 52명의 인원이 참여한 소프트웨어 기업에 의해 주도되었으며, Claude를 포함해 OpenAI와 Meta의 서비스가 작전 수행 과정에서 오용된 것으로 밝혀졌습니다.\n\n해당 조직은 OneClickVisa라는 애플리케이션을 활용하여 외국인을 러시아군으로 유인하는 사기성 모집 활동을 벌였습니다. Anthropic의 위협 인텔리전스 팀은 자사 자동화 시스템이 정책 위반 계정을 적발한 것을 계기로, 총 12개 이상의 계정이 이 거대한 모집 네트워크의 일부로 운영되고 있음을 확인했습니다.\n\nAnthropic과 OpenAI, Meta는 이처럼 조직적으로 이루어지는 악용 사례를 공동으로 대응하고 있습니다. 각 기업은 이번 사례를 상세히 공개함으로써 다른 플랫폼이 유사한 위협을 조기에 탐지하도록 돕고, 정부 및 시민 사회와 협력하여 국제적인 안보 위협에 대응하겠다는 입장을 밝혔습니다.",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "category": "인공지능",
+    "source": "Anthropic News",
+    "author": "Anthropic",
+    "pubDate": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T07:24:19.174Z",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI",
+      "LLM"
     ]
   },
   {
