@@ -1,5 +1,52 @@
 [
   {
+    "id": "https://www.php.net/archive/2026.php#2026-12-17-1",
+    "title": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1. Released!",
+    "summary": "The PHP development team announces the immediate availability of PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1.\nThese are security releases.\nAll PHP 8.2, PHP 8.3, PHP 8.4, PHP 8.5, and",
+    "aiSummary": "PHP 개발팀은 보안 취약점을 해결한 PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, 그리고 PHP 8.6.1 버전을 새롭게 출시했습니다.\n\n이번 업데이트는 모든 지원 버전의 보안을 강화하기 위한 조치입니다. 따라서 현재 PHP 8.2에서 8.6 버전을 사용 중인 모든 사용자는 즉시 최신 버전으로 업데이트할 것을 권장합니다.\n\n소스 코드 및 Windows용 바이너리 파일은 PHP 공식 다운로드 페이지에서 확인할 수 있습니다. 각 버전에 대한 상세한 변경 사항은 해당 버전별 공식 changelog를 통해 상세히 확인할 수 있습니다.",
+    "url": "https://www.php.net/index.php#2026-12-17-1",
+    "category": "프로그래밍 언어",
+    "source": "PHP News",
+    "author": "PHP News",
+    "pubDate": "2026-12-17T14:00:00.000Z",
+    "fetchedAt": "2026-12-17T14:29:21.992Z",
+    "tags": [
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=idea&p=767737",
+    "title": "Java and Kotlin by IntelliJ IDEA Comes to Neovim: An Early Holiday Gift",
+    "summary": "2026 was the year we began bringing IntelliJ IDEA’s Java and Kotlin intelligence beyond the IDE. 2027 will be the year we take it further: not just to more editors, but especially to agents. Learn mor",
+    "aiSummary": "JetBrains는 2026년부터 IntelliJ IDEA의 강력한 Java 및 Kotlin 분석 기능을 IDE 외부로 확장해 왔으며, 2027년에는 이를 다양한 에디터와 AI 에이전트로 더욱 적극적으로 확대할 계획입니다.\n\n이번 발표의 핵심은 IntelliJ IDEA의 핵심 엔진을 Neovim 환경에서 사용할 수 있도록 지원하는 기능이 공개되었다는 점입니다. 이를 통해 Neovim 사용자들도 기존 IDE 수준의 정교한 언어 지원 기능을 경험할 수 있게 되었습니다.\n\nJetBrains는 향후 단순히 에디터의 범위를 넓히는 것을 넘어, AI 에이전트와의 통합을 통해 개발자 경험을 혁신하는 전략을 지속할 예정입니다. 이번 공개는 기존 IDE의 강력한 기능들을 경량화된 환경에서도 활용하고자 하는 사용자들의 요구를 반영한 결과입니다.",
+    "url": "https://blog.jetbrains.com/idea/2026/12/java-and-kotlin-by-intellij-idea-comes-to-neovim-an-early-holiday-gift/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Marco Behler",
+    "pubDate": "2026-12-17T12:16:39.000Z",
+    "fetchedAt": "2026-12-17T14:29:21.992Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
+    "id": "https://www.percona.com/?p=57756",
+    "title": "Introducing Vector Search in Percona Server for MySQL",
+    "summary": "TL;DR Percona Server for MySQL 9.7.4-4 now supports vector search with distance functions and HNSW indexes. Please give the tech preview a try and share your feedback! Closing the vector search gap My",
+    "aiSummary": "Percona Server for MySQL 9.7.4-4 버전에서 벡터 검색 기능을 새롭게 지원합니다.\n\n이번 업데이트를 통해 HNSW 인덱스와 다양한 거리 측정 함수를 활용할 수 있게 되어 AI 워크로드 처리가 더욱 효율적으로 개선되었습니다.\n\n기존 MySQL 9.0에서 도입된 VECTOR 데이터 타입만으로는 부족했던 인덱싱과 연산 기능을 보완함으로써 데이터베이스 내에서 직접 고성능 벡터 검색을 수행할 수 있는 환경이 마련되었습니다.\n\n현재 해당 기능은 기술 미리보기 단계로 제공되고 있으며 사용자의 적극적인 피드백을 기다리고 있습니다.",
+    "url": "https://www.percona.com/blog/introducing-vector-search-in-percona-server-for-mysql/",
+    "category": "데이터베이스",
+    "source": "MySQL Blog (Percona)",
+    "author": "Dmitry Lenev",
+    "pubDate": "2026-12-17T09:20:13.000Z",
+    "fetchedAt": "2026-12-17T14:29:21.992Z",
+    "tags": [
+      "MySQL",
+      "Database"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
     "title": "GitHub Copilot is now generally available in Xcode",
     "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…",
@@ -13,6 +60,37 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+    "title": "Announcing rustup 1.29.4",
+    "summary": "The rustup team has published a new point release of rustup, 1.29.4.\nRustup is the recommended tool to install Rust, a\nprogramming language that empowers everyone to build reliable and efficient\nsoftw",
+    "aiSummary": "Rustup 팀은 Rust 프로그래밍 언어의 설치 도구인 Rustup의 새로운 포인트 릴리스인 1.29.4 버전을 발표했습니다. 이번 업데이트는 주로 보안 및 설치 환경 개선에 초점을 맞추고 있습니다.\n\n기술적인 변경 사항으로, rustls와 OpenSSL이 업데이트되어 가능한 모든 경우에 양자 내성 암호화 키 교환 알고리즘을 사용하도록 개선되었습니다. 또한 Windows 환경에서 rustup-init의 MSVC 자동 설치 기능이 기본적으로 Visual Studio 2026을 사용하도록 변경되었으며, ARM64 호스트에 대한 지원도 추가되었습니다.\n\n업데이트 방법은 기존 사용자의 경우 rustup self update 또는 rustup update 명령어를 통해 진행할 수 있습니다. 만약 자동 업데이트 과정에서 문제가 발생할 경우, 공식 웹사이트에서 rustup-init 바이너리를 직접 다운로드하여 기존 실행 파일을 교체하는 수동 업데이트 방식을 권장합니다.\n\n주의 사항으로, 새로운 릴리스 직후에는 일부 안티 멀웨어 소프트웨어가 rustup 관련 파일을 차단하는 경우가 발생할 수 있습니다. 이러한 문제는 백신 프로그램의 업데이트가 이루어지면 통상 몇 주 내에 자연스럽게 해결됩니다.",
+    "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+    "category": "프로그래밍 언어",
+    "source": "Rust Blog",
+    "author": "The Rustup Team",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T14:29:21.992Z",
+    "tags": [
+      "Rust"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
+    "title": "Spring Tools for coding agents: Ten things to ask your agent",
+    "summary": "The recently released Spring Tools 5.5 (https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released) includes a significantly improved plugin for coding agents like Claude Code, Codex, GitHub Copilo",
+    "aiSummary": "Spring Tools 5.5가 공개되면서 Claude Code, GitHub Copilot CLI, Codex, OpenCode 2와 같은 코딩 에이전트를 위한 지원 기능이 크게 향상되었습니다. 이번 업데이트의 핵심은 IDE 내부의 MCP 서버를 활용하여 Spring 애플리케이션의 구조적 메타데이터를 에이전트에게 명확히 전달하는 것입니다.\n\n이제 코딩 에이전트는 단순한 파일 읽기를 넘어 Spring Boot 애플리케이션의 빈 정의, 요청 매핑, 설정 메타데이터 등을 직접 이해할 수 있게 되었습니다. 이는 IDE를 실행하지 않은 터미널 환경에서도 에이전트가 Spring Boot 언어 서버를 구동하여 Maven이나 Gradle의 클래스패스를 분석하고, Jandex를 통해 메타데이터를 색인함으로써 가능해졌습니다.\n\nSpring Tools 5.5가 제공하는 주요 기능을 통해 개발자는 다음과 같은 작업을 에이전트에게 효과적으로 질의할 수 있습니다.\n\n첫째, 프로젝트 설정의 유효성을 검증할 수 있습니다. application.properties의 속성 타입 불일치나 설정 키 오류를 실시간으로 탐지하고, Spring Tools가 제공하는 수정 플레이북을 통해 에이전트가 직접 문제를 해결하도록 유도할 수 있습니다.\n\n둘째, 마이그레이션 및 코드 분석을 수행합니다. Spring Boot 4.2와 같은 최신 버전으로 전환할 때 발생하는 호환성 문제나 오타, 잘못된 Cron 표현식 등을 에이전트가 Spring Tools의 진단 결과를 바탕으로 정확히 식별하도록 돕습니다.\n\n셋째, 애플리케이션 구조를 파악하고 변경 사항을 추적합니다. 특정 엔드포인트가 어떤 컨트롤러 메서드에 매핑되는지 확인하거나, 리팩토링 전후의 Spring 논리 구조 변화를 비교하여 아키텍처 관점에서의 변경 사항을 명확히 파악할 수 있습니다.\n\n이처럼 향상된 Spring Tools 에이전트 플러그인은 코딩 에이전트가 Spring의 맥락을 깊이 있게 이해하도록 지원함으로써, 개발 생산성을 높이고 오류 발생 가능성을 줄이는 강력한 도구로 활용됩니다.",
+    "url": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "martinlippert",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T14:29:21.992Z",
+    "tags": [
+      "Spring",
+      "Java"
     ]
   },
   {
@@ -190,6 +268,22 @@
     "tags": [
       "GCP",
       "Cloud"
+    ]
+  },
+  {
+    "id": "/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+    "title": "Deprecating webpack support as Next.js moves to Turbopack",
+    "summary": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.",
+    "aiSummary": "Next.js는 2027년 초에 출시될 Next.js 17부터 webpack 지원을 완전히 중단합니다. 이에 따라 Turbopack이 Next.js의 유일한 번들러로 자리 잡게 됩니다. 또한 Next.js 16 LTS 버전의 지원 기간은 2028년 하반기까지 연장될 예정입니다.",
+    "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
+    "category": "프론트엔드",
+    "source": "Next.js Blog",
+    "author": "Next.js Blog",
+    "pubDate": "2026-12-16T18:00:00.000Z",
+    "fetchedAt": "2026-12-17T14:29:21.992Z",
+    "tags": [
+      "Next.js",
+      "React"
     ]
   },
   {
