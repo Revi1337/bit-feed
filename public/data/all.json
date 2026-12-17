@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+    "title": "GitHub Copilot is now generally available in Xcode",
+    "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…",
+    "aiSummary": "Xcode 16.2 버전부터 GitHub Copilot을 별도의 베타 버전 설치 없이 Xcode 내장 코딩 어시스턴트에서 정식으로 사용할 수 있게 되었습니다. 이번 정식 출시를 통해 개발자들은 Xcode 환경 안에서 GitHub Copilot이 제공하는 에이전트 기반의 코딩 지원 기능을 원활하게 활용할 수 있게 되었습니다. 이는 애플 플랫폼 개발 과정에서 코드 자동 완성 및 생산성 향상을 위한 강력한 도구가 될 것으로 전망됩니다.",
+    "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-17T01:09:56.000Z",
+    "fetchedAt": "2026-12-17T03:20:40.185Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
     "id": "https://www.mongodb.com/company/research/distributed-systems-research-group/leaseguard-raft-leases-done-right",
     "title": "LeaseGuard: Raft Leases Done Right!",
     "summary": "Many distributed systems have a leader-based consensus protocol at their heart. The protocol elects one server as the “leader” who receives all writes. The other servers are “followers,” hot standbys ",
@@ -127,6 +143,21 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.php.net/archive/2026.php#2026-12-16-1",
+    "title": "Upcoming Critical PHP Security Release",
+    "summary": "The PHP security team announces upcoming security releases\n        \n      scheduled for Thursday, 17 December 2026, between 14:00 and\n        14:30 UTC.\n\n        These releases are part of PHP’s regul",
+    "aiSummary": "PHP 보안 팀은 현지 시각 기준으로 2026년 12월 17일 14시부터 14시 30분 사이에 정기 보안 업데이트를 실시할 예정입니다. 이번 업데이트는 현재 지원 중인 모든 PHP 버전에 적용되며, 이 중에는 가장 높은 심각도인 CRITICAL 등급의 취약점이 포함되어 있습니다.\n\n해당 CRITICAL 등급의 문제는 비표준 설정이나 흔하지 않은 구성 환경에서 주로 발생합니다. 상세한 기술 정보와 수정된 버전 번호는 업데이트 배포와 동시에 공개될 예정입니다. 보안 유지를 위해 사용자들은 업데이트가 공개되는 즉시 신속하게 업그레이드를 준비할 것을 권장합니다.",
+    "url": "https://www.php.net/index.php#2026-12-16-1",
+    "category": "프로그래밍 언어",
+    "source": "PHP News",
+    "author": "PHP News",
+    "pubDate": "2026-12-16T18:30:14.000Z",
+    "fetchedAt": "2026-12-17T03:20:40.185Z",
+    "tags": [
+      "PHP"
     ]
   },
   {
