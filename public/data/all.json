@@ -1,5 +1,424 @@
 [
   {
+    "id": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+    "summary": "Antler, a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a ",
+    "aiSummary": "Google for Startups가 초기 단계 벤처 캐피털인 Antler와 다년간의 파트너십을 체결했습니다. 이번 협력은 Antler의 포트폴리오에 속한 수천 개의 스타트업이 Google Cloud의 AI 스택과 인프라를 보다 효율적으로 활용할 수 있도록 지원하는 것을 목적으로 합니다.\n\n스타트업들은 이번 파트너십을 통해 Google DeepMind의 최신 프런티어 모델과 Gemini 플랫폼 내의 다양한 모델들, 그리고 AI 하이퍼컴퓨터와 같은 고성능 인프라에 접근할 수 있게 됩니다. 또한, 코드 없는 AI 에이전트 구축 기능과 기업 수준의 보안 솔루션을 지원받아 기술적 진입 장벽을 낮추고 제품 개발에만 집중할 수 있는 환경을 제공받습니다.\n\n지원 프로그램에는 맞춤형 멘토링, Google Cloud 크레딧, 기술 오피스 아워, 그리고 Google DeepMind 전문가와의 직접적인 소통 기회가 포함됩니다. 또한 Google Cloud Marketplace 입점 및 공동 판매 프로그램을 통해 스타트업의 시장 진입과 성장을 가속화할 계획입니다.\n\n특히 스타트업이 실제 환경에서 Gemini 모델을 사용하며 얻은 피드백과 평가 데이터는 Google DeepMind로 전달됩니다. 이러한 지속적인 피드백 루프는 Google의 프런티어 모델 성능을 개선하고, 결과적으로 더 나은 기술 생태계를 구축하는 데 기여할 것으로 기대됩니다. 이번 협력은 혁신적인 AI 스타트업을 육성하려는 Google의 전략적 행보 중 하나로, 전 세계 주요 혁신 거점에서 더 많은 창업자를 지원하는 데 중점을 두고 있습니다.",
+    "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Darren Mowry"
+      ],
+      "title": [
+        "VP, Global Startups & Investor Ecosystem"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-17T19:49:03.649Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/news/2027-predications-agentic-era-will-run-on-context-trust",
+    "title": "MongoDB’s 2027 Predictions: The Agentic Era Will Run on Context and Trust",
+    "summary": "How the industry views and uses databases changed dramatically in 2026. Agents now read and write data directly, and handling unpredictable query patterns is a must for any data platform. Permissions,",
+    "aiSummary": "MongoDB는 2026년을 에이전트가 직접 데이터를 읽고 쓰는 에이전트 시대의 원년으로 규정하고, 이에 발맞춰 MongoDB 9.0, Atlas Infinite, Atlas Agent Engine, Voyage AI 등 다양한 기술과 플랫폼을 선보였습니다. 특히 MongoDB 9.0은 실시간 데이터 기반의 에이전트 운영에 최적화된 성능을 제공하며, Atlas Agent Engine은 개발자가 별도의 복잡한 통합 과정 없이 에이전트를 구축하고 관리할 수 있도록 지원합니다.\n\n2027년의 핵심 전망은 모든 소프트웨어 스택이 에이전트 중심으로 재편되는 것입니다. 기업들은 단순한 AI 도입을 넘어 실시간 상황 인식을 바탕으로 실제 업무를 처리하는 에이전트 기반의 애플리케이션 개발에 집중하게 될 것입니다. 또한, 에이전트의 확산에 따라 표준화된 반복 가능한 에이전트 플랫폼의 중요성이 커지고 있으며, 기업의 경쟁력은 얼마나 정교하게 에이전트 워크플로우를 구현하는지에 따라 결정될 것입니다.\n\n데이터베이스 관리 영역에서는 AI가 복잡한 운영 업무를 대신 수행하는 방향으로 변화하고 있습니다. 개발자가 데이터베이스 전문가가 아니더라도 프로토타입에서 운영 단계까지 원활하게 전환할 수 있도록 플랫폼이 더욱 자율적이고 지능적으로 발전할 것으로 보입니다.\n\n또한, 2027년은 신뢰가 가장 중요한 화두가 될 것입니다. 인간 중심의 기존 보안과 식별 인프라는 에이전트 환경에 맞춰 재설계되어야 하며, 코드 생성보다 더 중요한 것은 생성된 코드의 정확성과 보안을 검증하는 것입니다. 에이전트가 소프트웨어의 주요 사용자로 부상함에 따라, 신뢰할 수 있는 메모리 레이어와 보안 가드레일을 갖춘 에이전트가 시장의 주도권을 잡을 것으로 예상합니다.",
+    "url": "https://www.mongodb.com/company/blog/news/2027-predications-agentic-era-will-run-on-context-trust",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-17T19:13:29.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+    "title": "Customize GitHub Copilot in the cloud with dotfiles",
+    "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…",
+    "aiSummary": "GitHub Copilot이 사용자의 개인 맞춤형 설정과 환경을 클라우드 환경에서도 동일하게 사용할 수 있도록 기능을 업데이트했습니다.\n\n사용자는 개인화된 스킬, 커스텀 에이전트, 커스텀 인스트럭션 정보를 자신의 dotfiles 저장소에 푸시하는 방식으로 클라우드 환경의 Copilot에 적용할 수 있습니다. \n\n이러한 설정 방식은 사용자가 어떤 클라우드 세션에 접속하더라도 일관된 개발 환경과 개인화된 기능을 그대로 유지할 수 있도록 지원합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-17T17:45:23.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "/blog/release/v27.0.0-alpha.0.4.0?1797528577550",
+    "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
+    "summary": "Skip to content (https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0#main) (https://nodejs.org/en)Learn (https://nodejs.org/learn)About (https://nodejs.org/en/about)Download (https://nodejs.org/en/",
+    "aiSummary": "Node.js 27.0.0-alpha.0.4.0 버전이 릴리스되었습니다. 이번 업데이트는 다양한 모듈의 개선 사항과 버그 수정, 그리고 보안 강화를 중심으로 이루어졌습니다.\n\n주요 변경 사항은 다음과 같습니다.\n\ncrypto 모듈에서는 루트 인증서가 NSS 3.134로 업데이트되었으며, Web Crypto 작업 정의 공유 및 SHA-3 HMAC 키 길이 기본값 복구 등이 진행되었습니다. 또한 다양한 메모리 할당 실패 처리가 개선되었습니다.\n\nfs 및 net 모듈과 관련해서는 권한 관리 기능이 강화되었으며, 파일 시스템 작업 시 경로 확인 로직이 개선되었습니다. net 모듈에서는 DTLS 1.3을 위해 OpenSSL 4.1.1 버전을 요구하도록 변경되었고 데이터그램 처리 로직이 수정되었습니다.\n\nhttp 및 http2 모듈에서는 정보 응답 처리, 스트림 종료 시 발생하던 오류, IPv6 리터럴 처리 등 다수의 안정성 관련 패치가 적용되었습니다.\n\n그 외에도 의존성 업데이트를 통해 acorn 8.19.2, merve 1.2.3, sqlite 3.55.0 버전이 반영되었습니다. 또한 V8 엔진에 대한 개선 사항이 추가되었으며, 문서화 및 보안 관련 협력자 관리 프로세스 정비가 이루어졌습니다.",
+    "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Node.js Blog",
+    "pubDate": "2026-12-17T17:29:37.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+    "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
+    "summary": "You can eliminate knowledge latency during critical incident response by using event-driven Markdown ingestion, transactional PostgreSQL vector indexing, and the Agent Development Kit (ADK) for Python",
+    "aiSummary": "기존 엔터프라이즈 RAG 아키텍처는 데이터 처리와 검색 색인 생성에 긴 시간이 소요되어 정보 최신화가 지연되는 문제를 겪고 있습니다. 이를 해결하기 위해 이벤트 기반의 아키텍처를 도입하면 지식 업데이트 지연 시간을 24시간에서 6초 이내로 단축할 수 있습니다.\n\n이 시스템은 클라우드 환경에서 5단계의 모듈화된 파이프라인을 통해 운영됩니다. 첫째, Cloud Run을 통해 Markdown 파일을 즉시 수집하고 거버넌스 규칙을 검증합니다. 둘째, AST 파서를 활용해 헤더 계층 구조를 보존하며 데이터를 청킹합니다. 셋째, Cloud SQL for PostgreSQL과 pgvector를 사용하여 데이터베이스 내부에서 직접 벡터 임베딩을 생성하고 HNSW 인덱스를 업데이트함으로써 외부 API 호출 오버헤드를 제거합니다. 넷째, ADK for Python 기반의 에이전트 런타임이 결정론적인 도구 실행과 세션 기반의 맥락 관리를 수행합니다. 마지막으로 Pub/Sub을 활용한 비동기식 텔레메트리 데이터 분석으로 정보 공백을 자동으로 탐지하고 새로운 문서 생성을 지원합니다.\n\n기업 환경의 보안과 거버넌스를 위해 ABCD 프레임워크를 적용합니다. 데이터베이스 수준에서 ABAC를 수행하여 권한별 데이터 접근을 제어하고, Agent Identity 및 ToolContext를 통해 사용자 권한을 명확히 분리합니다. 또한 Model Armor를 통해 프롬프트 인젝션과 같은 보안 위협을 방지합니다. \n\n인프라 구성 시에는 Private Service Connect와 Cloud Run Direct VPC Egress를 사용하여 모든 트래픽을 비공개 VPC 경로 내에서 처리함으로써 제로 트러스트 보안 환경을 구축합니다. 이러한 기술적 통합을 통해 기업은 실시간에 가까운 정확한 정보를 지원 에이전트에게 제공하여 운영 효율성을 극대화할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Bobby Power"
+      ],
+      "title": [
+        "Senior Technical Writer, Google Cloud"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-17T17:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
+    "title": "Put chaos on a schedule: Automating fault experiments with Cloud Workflows",
+    "summary": "When was the last time you ran a chaos experiment, and how much has your production environment changed since then?\nIn a previous post, we explored why hope is not a strategy for disaster recovery (DR",
+    "aiSummary": "현대적인 운영 환경에서는 잦은 코드 배포와 구성 변경으로 인해 시스템의 복원력이 시간이 지남에 따라 저하되는 레질리언스 드리프트 현상이 발생합니다. 이를 방지하기 위해 일회성 장애 테스트를 넘어 정기적인 자동화된 카오스 엔지니어링이 필요합니다.\n\nGoogle Cloud는 Cloud Scheduler, Cloud Fault Injection Testing, Cloud Monitoring, Cloud Workflows를 연동하여 안전하고 지속적인 장애 실험 환경을 제공합니다. 이 과정의 핵심은 장애 주입 전후의 정상 상태를 확인하고 실험 도중 서비스 수준 목표를 지속적으로 모니터링하여 이상 징후 발생 시 즉시 실험을 중단하는 자동화된 서킷 브레이커 기능을 구현하는 것입니다.\n\nCloud Workflows를 통해 구축하는 5단계 실험 생명주기는 다음과 같습니다. 첫째, 실험 시작 전 정상 상태를 검증하는 사전 확인 단계를 거칩니다. 둘째, 준비된 실험 템플릿을 사용하여 장애를 주입합니다. 셋째, 실험 진행 중 PromQL을 활용하여 실시간으로 메트릭을 모니터링합니다. 넷째, 목표치가 임계값을 초과하면 자동으로 실험을 롤백하거나 종료합니다. 마지막으로 실험 종료 후 시스템이 정상 복구되었는지 최종 검증합니다.\n\n성공적인 자동화 실험을 위해서는 시스템이 이미 불안정한 상태일 때 실험을 방지하는 사전 안전장치를 마련하고 실험 중단 임계값을 오류 예산과 연동해야 합니다. 또한 최소 권한 원칙을 적용한 서비스 계정을 사용하고 운영 피크 시간대에는 실험을 배제하는 Exclusion Windows를 활용하는 것이 권장됩니다. 이러한 자동화된 연속 검증 방식을 통해 기업은 기술적 변화 속에서도 시스템의 신뢰성을 지속적으로 확보할 수 있습니다.",
+    "url": "https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Deepanshu Kalra"
+      ],
+      "title": [
+        "Outcome Customer Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-17T17:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
+    "title": "What’s new in PostgreSQL 19, now available in Cloud SQL",
+    "summary": "Following the open-source community's general availability release of PostgreSQL 19, we are excited to announce the preview of PostgreSQL 19 in Cloud SQL. This preview allows you to immediately test a",
+    "aiSummary": "Cloud SQL에서 PostgreSQL 19 프리뷰 버전을 제공하며, 성능과 관측 가능성, 개발자 경험, 보안 측면에서 주요 기능들이 개선되었습니다.\n\n성능 측면에서는 비동기 I/O(AIO) 처리를 위해 고정된 작업자 풀 대신 워크로드에 따라 자동으로 확장되는 동적 워커 스케일링이 도입되어 효율적인 자원 관리가 가능해졌습니다. 대규모 테이블 관리 기능도 강화되어 autovacuum 작업 시 병렬 처리를 지원하고, 우선순위 시스템을 통해 긴급도가 높은 테이블을 먼저 정리합니다. 또한 테이블 정리와 재구성을 온라인 상태에서 지원하는 REPACK 명령어가 추가되었으며, Eager Aggregation 기능을 통해 조인 이전에 집계 연산을 수행하여 분석 쿼리 성능을 대폭 향상했습니다.\n\n관측 가능성 측면에서는 pg_stat_lock과 pg_stat_recovery와 같은 새로운 시스템 뷰를 통해 잠금 경합 상태와 복제 상태를 더 명확하게 파악할 수 있게 되었습니다. 또한 EXPLAIN ANALYZE 명령이 비동기 I/O 활동을 보고하도록 개선되어 쿼리 계획에 대한 가시성이 높아졌습니다.\n\n개발자 경험과 관련해서는 데이터 일관성 보장을 위한 WAIT FOR 명령이 추가되었고, 윈도우 함수에서 NULL 값을 건너뛰는 기능과 INSERT ON CONFLICT DO SELECT 구문을 통해 데이터 처리의 유연성을 확보했습니다. 복제 기능 면에서는 서버 재시작 없이 논리적 복제 설정이 가능해졌고, 시퀀스 동기화 기능을 지원하여 운영 편의성을 높였습니다. \n\n보안 영역에서는 레거시 MD5 인증 사용 시 경고 메시지를 노출하여 SCRAM-SHA-256이나 IAM 인증으로의 전환을 유도하며, 암호 만료 사전 경고 임계값을 설정할 수 있는 기능이 추가되었습니다.",
+    "url": "https://cloud.google.com/blog/products/databases/postgresql-19-now-available-on-cloud-sql/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Naresh Gandi"
+      ],
+      "title": [
+        "PostgreSQL Database Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-17T17:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
+    "title": "1M sandboxes in under 28 seconds: Scaling Agent Substrate on GKE for RL",
+    "summary": "In agentic reinforcement learning (RL), a model doesn’t just predict the next token, it learns by doing. At every training step, the model runs thousands of parallel trial-and-error attempts (rollouts",
+    "aiSummary": "에이전트 강화학습과 대규모 평가를 지원하기 위해 GKE 환경에서 확장 가능한 Agent Substrate를 공개합니다. 본 기술은 CNCF의 오픈소스 샌드박스 런타임을 기반으로 하며, 하나의 GKE 클러스터에서 100만 개의 샌드박스를 28초 이내에 생성하는 성능을 기록했습니다.\n\n기존의 쿠버네티스 파드 방식은 에이전트의 잦은 생성과 삭제 과정에서 제어 평면의 부하를 유발합니다. 이를 해결하기 위해 Agent Substrate는 파드 계층 상위에 상태 유지 에이전트 액터를 배치하고, gVisor나 마이크로VM을 활용한 커널 격리 기술을 적용하여 다중 샌드박스를 호스트 노드에 효율적으로 다중화합니다.\n\n주요 기술적 특징은 다음과 같습니다.\n\n첫째, 대규모 이미지 스트리밍 플러그인을 통해 수십 테라바이트에 달하는 수만 개의 컨테이너 이미지를 전체 다운로드 없이 필요한 블록만 즉시 스트리밍하여 실행 속도를 최적화합니다.\n\n둘째, 샌드박스 생성과 복구 시 P95 기준 1초 미만의 지연 시간을 보장하며, 높은 연산 밀도를 제공하여 코어당 수십 개의 샌드박스를 동시에 구동합니다.\n\n셋째, 강화학습 과정에서 필수적인 상태 유지와 강력한 보안 격리를 제공하면서도 대규모 부하 환경에서 오류 없이 안정적으로 작동하도록 설계되었습니다.\n\n실제 테스트에서 628개의 VM으로 구성된 단일 GKE 클러스터가 55TB 규모의 이미지를 활용해 100만 개 이상의 활성 샌드박스를 5분간 지속적으로 운영했으며, 초당 5,000건 이상의 시작 및 재개 작업을 안정적으로 처리했습니다. 현재 Agent Substrate는 오픈소스로 공개되어 있으며, 강화학습 및 모델 평가 파이프라인의 효율성을 극대화하려는 팀에서 즉시 활용 가능합니다.",
+    "url": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Tomer Glottmann"
+      ],
+      "title": [
+        "Staff Software Engineer"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-17T17:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
+    "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+    "title": "A new fund to help scientists validate AI-generated ideas",
+    "summary": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+    "aiSummary": "글로벌 과학자들이 AI를 활용하여 생명을 구하고 세상을 변화시킬 혁신적인 연구 성과를 앞당길 수 있도록 지원하는 연구 활성화 펀드가 새롭게 출범합니다.\n\n해당 펀드는 과학자들이 AI를 이용해 자신의 아이디어를 검증하고 연구 과정을 가속화할 수 있도록 돕는 데 목적을 두고 있습니다. 이를 통해 복잡한 과학적 난제를 해결하고 전 세계적인 기술 발전을 도모하는 것이 핵심 목표입니다.",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Leslie Yeh"
+      ],
+      "title": [
+        "Director"
+      ],
+      "department": [
+        "Scientific Progress"
+      ],
+      "company": [
+        "Google.org"
+      ]
+    },
+    "pubDate": "2026-12-17T17:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+    "title": "Secret risk assessments now show enterprise public leaks",
+    "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is…",
+    "aiSummary": "GitHub은 기업이 GitHub Secret Protection 서비스를 이용하지 않더라도 자사 기업과 관련된 공개된 비밀 정보 유출 건수를 확인할 수 있는 새로운 보안 기능을 도입했습니다.\n\n이번 업데이트를 통해 기업 관리자는 별도의 유료 보호 서비스를 구독하지 않아도 GitHub의 공개 모니터링 시스템이 식별한 기업 대상 비밀 노출 사례를 Secret risk assessment 페이지에서 즉시 조회할 수 있습니다. \n\n이를 통해 기업은 보안 취약점을 사전에 인지하고, 민감한 정보가 외부로 유출되는 리스크를 더욱 효과적으로 관리할 수 있게 됩니다.",
+    "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-17T16:46:51.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.docker.com/?p=96838",
+    "title": "Docker Sandboxes Now Come with Built-in Inference ",
+    "summary": "Developers can now directly access leading open-weight models with no API keys to configure and no external inference accounts to manage.",
+    "aiSummary": "Docker는 개발자가 별도의 API 키 설정이나 외부 추론 계정 관리 없이도 주요 오픈 웨이트 모델을 즉시 활용할 수 있도록 Docker Sandbox 내에 자체 추론 기능을 탑재했습니다. 이를 통해 개발자는 복잡한 환경 구성 과정 없이 Docker 환경에서 바로 AI 모델을 호출하고 사용할 수 있게 되었습니다.",
+    "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
+    "category": "클라우드 & 인프라",
+    "source": "Docker Blog",
+    "author": "Jin Kim",
+    "pubDate": "2026-12-17T16:30:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Docker",
+      "Infra"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.6.0",
+    "title": "1.6.0",
+    "summary": "Added Agent View (agy agentview with optional --needs-you and search query, or Alt+[ in an interactive session, with Alt+[ and Alt+] stepping between list-only, split, and conversation-only layouts, p",
+    "aiSummary": "이번 1.6.0 업데이트는 사용자 편의성과 시스템 안정성, 보안 강화를 중심으로 대규모 기능 개선과 버그 수정을 포함합니다.\n\n주요 기능 추가 사항으로는 대화 목록, 승인, 검색, 상태 관리 등을 한 화면에서 처리할 수 있는 Agent View가 도입되었습니다. 또한 여러 터미널에서 세션을 공유하고 백그라운드 작업을 유지할 수 있는 로컬 CLI 서버 기능과 로컬 포트를 통해 웹 UI를 실행할 수 있는 허브 기능이 추가되었습니다. 사용자 정의 색상 테마를 지원하여 환경을 개인화할 수 있게 되었으며 비즈니스 라이선스 계정을 위한 음성 받아쓰기 기능도 적용되었습니다.\n\n운영 효율을 위해 서브 에이전트와 워크플로우 작업은 기본적으로 비대화형으로 실행되도록 변경되어 사용자 입력을 기다리며 프로세스가 멈추는 현상을 방지합니다. 자동 모드는 MCP 도구 호출에 대한 응답성을 높이고 권한 검증 절차를 최적화하여 성능을 향상했습니다.\n\n보안 측면에서는 에이전트 파일 도구 및 샌드박스가 OAuth 자격 증명 파일에 접근하지 못하도록 차단하고 플러그인과 MCP에 대한 HTTPS 연결 강제화 및 URL 검증을 강화했습니다. 또한 대화 요약 로딩 속도 개선, 클라우드 대화 시작 지연 시간 단축, 대규모 Diff 처리 성능 최적화 등 사용자 경험을 전반적으로 개선했습니다.\n\n이외에도 윈도우 11 환경에서의 파이썬 샌드박스 실행 오류, 스웜 모드에서의 모델 전환 시 발생하는 동기화 문제, 대화 목록의 상태 표시 오류 등 다수의 버그가 해결되어 전체적인 시스템 안정성이 크게 향상되었습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.0",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-17T16:26:29.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+    "title": "GitHub Code Quality checks billing before you enable it",
+    "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…",
+    "aiSummary": "GitHub Team 및 GitHub Enterprise Cloud 사용자는 앞으로 프라이빗 또는 내부 리포지토리에서 GitHub Code Quality 기능을 활성화할 때 반드시 유효한 결제 수단이 설정되어 있어야 합니다. 이번 정책 변경은 조직이나 기업 계정의 결제 정보가 정상적으로 등록된 경우에만 해당 기능을 사용할 수 있도록 제한하는 것을 골자로 합니다. 기존에 이미 기능을 사용 중인 경우에는 별도의 영향이 없을 것으로 보이나, 새로운 기능을 도입하거나 설정을 변경하려는 사용자들은 사전에 결제 정보를 확인해야 합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-17T16:20:31.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.percona.com/?p=57834",
+    "title": "Thank you to our 2026 contributors: a coin is waiting for you",
+    "summary": "This year, a lot of you spent evenings and weekends on our open source software. You chased down bugs, fixed docs, added the features you needed, and sent it all back to us as pull requests. We saw ev",
+    "aiSummary": "Percona는 2026년 한 해 동안 자사의 오픈 소스 소프트웨어 발전을 위해 기여해 준 개발자들에게 깊은 감사를 표했습니다. 버그 수정과 문서 보완, 신규 기능 추가 등 오픈 소스 생태계를 위해 헌신한 기여자들의 노고를 인정하고자 특별한 보상을 준비했습니다. 이번 기여에 대한 감사의 의미로 특정 자격을 갖춘 기여자들에게 기념 주화를 증정할 예정입니다. 전 세계의 많은 개발자가 주말과 야간 시간을 할애하여 보낸 pull request가 프로젝트에 큰 도움이 되었음을 강조하며 Percona는 앞으로도 커뮤니티와의 긴밀한 협력을 지속해 나갈 계획입니다.",
+    "url": "https://www.percona.com/blog/thank-you-to-our-2026-contributors-a-coin-is-waiting-for-you/",
+    "category": "데이터베이스",
+    "source": "MySQL Blog (Percona)",
+    "author": "Laura Czajkowski",
+    "pubDate": "2026-12-17T15:28:41.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "MySQL",
+      "Database"
+    ]
+  },
+  {
+    "id": "/blog/release/v26.15.1?1797520729512",
+    "title": "Node.js 26.15.1 (LTS)",
+    "summary": "Skip to content (https://nodejs.org/en/blog/release/v26.15.1#main) (https://nodejs.org/en)Learn (https://nodejs.org/learn)About (https://nodejs.org/en/about)Download (https://nodejs.org/en/download)Bl",
+    "aiSummary": "Node.js 26.15.1 LTS 버전인 Lithium이 2026년 12월 17일에 공식 출시되었습니다. 이번 업데이트는 전반적인 시스템 안정성 강화와 성능 최적화, 그리고 다양한 버그 수정에 초점을 맞추고 있습니다.\n\n주요 변경 사항은 다음과 같습니다.\n\nBuffer 및 파일 시스템 관련 개선 사항으로 Typed Arrays를 활용한 64비트 BigInt 접근 방식이 도입되었고, indexOf 연산 최적화와 더불어 파일 시스템 API에서의 예외 처리 및 권한 검증 로직이 보완되었습니다. 특히 fs 모듈에서 발생하던 다양한 에러 리포트와 스택 트레이스 문제가 해결되어 디버깅 편의성이 향상되었습니다.\n\n네트워크 및 프로토콜 영역에서는 HTTP와 HTTP/2 세션 관리 로직이 개선되었습니다. 만료된 소켓 재사용을 방지하고, HTTP/2 스트림 종료 처리와 관련된 이슈들을 수정하여 통신 안정성을 높였습니다. QUIC 프로토콜 구현에서도 핸드셰이크 실패 시의 비정상 종료 방지 및 페이로드 크기 검증 강화 등 안정적인 연결을 위한 업데이트가 이루어졌습니다.\n\n빌드 및 내부 종속성 업데이트로는 V8 엔진의 최신 패치가 적용되었으며, 컴파일 환경 개선을 위해 Python 3.15 지원 추가 및 GCC 빌드 경고 수정 등이 포함되었습니다. 또한, 모듈 시스템과 소스 맵 처리 로직을 개선하여 성능 효율을 높였으며, 개발자들이 문서화된 API를 더 정확하게 사용할 수 있도록 관련 가이드와 문서 정비 작업도 병행되었습니다.\n\n이번 릴리스는 Node.js 26 LTS 환경을 사용하는 프로젝트에서 발생할 수 있는 잠재적인 불안정성을 제거하고, 전체적인 실행 성능과 보안성을 최신 상태로 유지하는 데 기여합니다.",
+    "url": "https://nodejs.org/en/blog/release/v26.15.1",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Node.js Blog",
+    "pubDate": "2026-12-17T15:18:49.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/160919119/0.168.2",
+    "title": "0.168.2",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI 0.168.2 버전이 공개되었습니다. 이번 업데이트의 핵심은 코딩 에이전트가 설치된 버전의 최신 기능과 권장 패턴을 효과적으로 활용하도록 돕는 공식 스킬이 추가된 점입니다. 사용자는 uvx library-skills 명령어를 통해 해당 기능을 프로젝트에 설치할 수 있습니다.\n\n이번 릴리스를 통해 FastAPI Cloud 및 Pydantic 스킬에 대한 지원이 강화되었습니다. 또한, 기존 애플리케이션을 FastAPI 스킬을 사용하여 업그레이드하는 방법과 애플리케이션 팩토리 구성에 관한 가이드 문서가 업데이트되었습니다.\n\n번역 측면에서는 모든 언어에 대한 번역 데이터가 갱신되었으며, 특히 러시아어 번역 일부가 조정되었습니다. 해당 변경 사항은 tiangolo, YuriiMotov 등 기여자들의 작업이 반영된 결과입니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.2",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-17T15:17:02.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/innovation/when-physical-ai-changes-the-factory-audit-trail-must-keep-up",
+    "title": "When Physical-AI Changes the Factory, the Audit Trail Must Keep Up",
+    "summary": "How MongoDB and Atlas Agent Engine can support GMP-compliant workflows by connecting production interventions to evidence, controlled review, and documented outcomes.\nPhysical AI is no longer just obs",
+    "aiSummary": "제조 현장에서 Physical AI가 도입되어 생산 공정을 자율적으로 조정함에 따라 이를 뒷받침할 수 있는 엄격한 데이터 기록 및 감사 추적 체계의 중요성이 커지고 있습니다. 특히 GMP와 같은 규제 환경에서는 AI의 개입으로 발생한 모든 변경 사항에 대해 그 원인과 근거, 승인 주체를 명확히 재구성할 수 있어야 합니다.\n\n이를 해결하기 위해 MongoDB와 Atlas Agent Engine을 활용하여 생산 현장의 자율적인 조치를 실시간으로 기록하고 검증 가능한 변경 이력으로 변환하는 방식이 제시됩니다. 이 과정에서 documentation agent는 생산 시스템에서 발생하는 데이터를 수집하고 정책을 준수하는지 확인하며, 최종적으로 승인자가 검토할 수 있는 기록을 생성합니다.\n\nMongoDB는 이러한 데이터의 연결 고리로서 다양한 운영 데이터를 통합하고 구조화된 증거 기록을 생성하는 역할을 수행합니다. Atlas Agent Engine은 AI의 실행 흔적과 추론 과정을 저장하며, 메타데이터 필터와 Vector Search를 통해 당시 적용된 규정과 절차를 정확히 참조할 수 있게 돕습니다. 또한, Atlas Stream Processing을 활용하면 생산이 진행됨과 동시에 실시간으로 변경 이력을 구축할 수 있습니다.\n\n제조업체는 이러한 기술을 도입할 때 한 번에 완전한 자동화를 추진하기보다 관찰 모드에서 시작하여 점진적으로 시스템을 고도화하는 접근 방식을 권장합니다. 결과적으로 AI는 생산 효율성을 최적화하는 역할을 수행하고, 별도의 documentation agent는 모든 개입을 설명 가능하고 추적 가능한 상태로 유지함으로써 생산 공정의 자율성과 규제 준수라는 두 가지 목표를 동시에 달성할 수 있습니다.",
+    "url": "https://www.mongodb.com/company/blog/innovation/when-physical-ai-changes-the-factory-audit-trail-must-keep-up",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-17T15:00:02.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://blog.jetbrains.com/?post_type=team&p=768793",
+    "title": "Sustainability at JetBrains: Our First EcoVadis Assessment",
+    "summary": "As part of our commitment to transparency and accountability in how we manage sustainability, we have completed our first EcoVadis sustainability assessment. The participating JetBrains entities recei",
+    "aiSummary": "JetBrains는 지속 가능성 경영에 대한 투명성과 책임 강화를 위해 첫 번째 EcoVadis 지속 가능성 평가를 완료했습니다.\n\n이번 평가에서 JetBrains는 100점 만점에 72점을 획득하여 Bronze Medal을 수상했습니다. 이는 EcoVadis가 평가한 전 세계 기업 중 상위 35%에 해당하는 성과입니다. 이번 결과는 JetBrains가 기업 운영 전반에 걸쳐 환경 및 사회적 책임을 다하기 위해 기울여 온 노력을 객관적으로 입증받은 사례입니다.",
+    "url": "https://blog.jetbrains.com/team/2026/12/17/sustainability-at-jetbrains-our-first-ecovadis-assessment/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Evgeniya Igolnikova",
+    "pubDate": "2026-12-17T14:46:13.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "title": "What artists taught us about creative tools in 2026",
+    "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+    "aiSummary": "2026년 한 해 동안 영화 제작자, 음악가, 디자이너, 큐레이터 등 다양한 분야의 창작자들은 자신들이 창의적인 도구에서 진정으로 필요로 하는 가치가 무엇인지 명확히 보여주었습니다.\n\n첫째, 창작자들은 도구의 복잡성보다는 직관적인 사용성과 창작 과정의 흐름을 방해하지 않는 매끄러운 환경을 중요하게 생각합니다.\n\n둘째, 기술이 창작자의 고유한 예술적 의도를 대신하는 것이 아니라, 이를 증폭시키고 기술적 제약을 해결하는 보조적인 역할에 머물러야 한다는 점이 강조되었습니다.\n\n셋째, 협업 과정에서의 원활한 데이터 공유와 실시간 피드백 시스템이 고도화된 창작 활동의 핵심 요소로 자리 잡았습니다.\n\n넷째, 개별적인 기능을 넘어 창작자의 스타일을 학습하고 이를 반영하여 일관된 결과물을 도출할 수 있는 맞춤형 도구에 대한 요구가 높아졌습니다.\n\n이러한 통찰은 향후 창작 도구 개발이 단순한 기능 확장을 넘어, 사용자의 작업 방식과 철학을 깊이 이해하는 방향으로 나아가야 함을 시사합니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Mira Lane"
+      ],
+      "title": [
+        "VP"
+      ],
+      "department": [
+        "Technology & Society"
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-17T14:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
     "id": "https://www.php.net/archive/2026.php#2026-12-17-1",
     "title": "PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1. Released!",
     "summary": "The PHP development team announces the immediate availability of PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1.\nThese are security releases.\nAll PHP 8.2, PHP 8.3, PHP 8.4, PHP 8.5, and",
@@ -47,6 +466,23 @@
     ]
   },
   {
+    "id": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt",
+    "title": "Supabase MCP now supports managed authorization in ChatGPT",
+    "summary": "Admins can enable automatic sign-in to Supabase for their teams in ChatGPT, using OpenAI or Okta. In beta on ChatGPT Business and Enterprise.",
+    "aiSummary": "Supabase MCP가 ChatGPT 내에서 관리형 권한 부여 기능을 지원하기 시작했습니다. 이번 업데이트를 통해 관리자는 팀원들이 OpenAI 또는 Okta 계정을 사용하여 Supabase에 자동으로 로그인할 수 있도록 설정할 수 있습니다. 현재 해당 기능은 ChatGPT Business 및 Enterprise 플랜 사용자를 대상으로 베타 버전으로 제공됩니다.",
+    "url": "https://supabase.com/blog/supabase-mcp-now-supports-managed-authorization-in-chatgpt",
+    "category": "데이터베이스",
+    "source": "Supabase Blog",
+    "author": "Supabase Blog",
+    "pubDate": "2026-12-17T07:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Supabase",
+      "PostgreSQL",
+      "BaaS"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
     "title": "GitHub Copilot is now generally available in Xcode",
     "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…",
@@ -60,6 +496,38 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000",
+    "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
+    "summary": "The Node.js ProjectSummary (https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability#summary)\nNode.js 26.15.1 fixes a critical memory corruption vulnerability in\nJSON.parse() th",
+    "aiSummary": "Node.js 26.15.1 버전이 JSON.parse() 함수 내에서 발견된 치명적인 메모리 손상 취약점인 CVE-2026-143945를 해결하기 위해 출시되었습니다. 이번 취약점은 Node.js 26 버전의 V8 14.6 엔진에서 특정 형식을 갖춘 잘못된 JSON 데이터를 처리할 때 발생하며, 원격 공격자가 프로세스를 강제로 종료하거나 서버에서 임의 코드를 실행할 수 있게 만듭니다.\n\n이 문제는 Node.js 26.x 라인의 모든 이전 버전과 Node.js 27 alpha의 초기 버전에 영향을 미칩니다. 반면, Node.js 24와 22 버전은 영향을 받는 V8 코드를 포함하고 있지 않아 안전합니다. try/catch 문으로 오류를 예외 처리하더라도 메모리 손상 상태는 해결되지 않으므로 반드시 버전 업그레이드가 필요합니다.\n\nNode.js 프로젝트 측은 이 취약점이 원격 코드 실행으로 이어질 수 있는 심각한 위험을 내포하고 있어, 정기 보안 릴리스 일정을 기다리지 않고 즉시 패치를 발표했습니다. Node.js 26 버전을 사용 중인 환경에서는 26.15.1 버전 이상으로 즉시 업그레이드하고, 서비스 및 컨테이너의 프로세스를 재시작할 것을 강력히 권장합니다. 현재 사용 중인 버전은 node --version 명령어를 통해 확인할 수 있습니다.",
+    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Node.js Blog",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/elastic-aws-reinvent-2026",
+    "title": "Elastic and AWS accelerate the agentic AI era",
+    "summary": "From enterprise search and data federation to agentic AI, security, and intelligent operations, Elastic and AWS are advancing a shared vision for the next generation of enterprise technology as eviden",
+    "aiSummary": "Elastic과 AWS는 AWS re:Invent를 통해 엔터프라이즈 검색, 데이터 연합, Agentic AI, 보안 및 지능형 운영 전반에 걸쳐 차세대 엔터프라이즈 기술을 구현하기 위한 공동의 비전을 가속화하고 있습니다. 양사는 기업이 인공지능 기술을 업무 현장에 효과적으로 통합하고 운영할 수 있도록 인프라와 플랫폼 측면에서 긴밀하게 협력하며 기술 혁신을 주도하고자 합니다. 이러한 협력을 바탕으로 기업들은 데이터 활용 능력을 높이고 복잡한 IT 환경을 더욱 지능적으로 관리할 수 있는 토대를 마련하게 됩니다.",
+    "url": "https://www.elastic.co/blog/elastic-aws-reinvent-2026",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Udayasimha Theepireddy,Jennifer Michel,Brian Bergholm,Cory Engwicht",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T19:49:03.649Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
     ]
   },
   {
