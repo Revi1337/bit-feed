@@ -1,5 +1,70 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+    "title": "AI Scan adds alerts for weak and classical cryptography",
+    "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).\nThe post AI Scan adds alerts for weak and classica",
+    "aiSummary": "GitHub의 AI Scan 기능이 취약한 암호화 방식과 고전적인 암호화 방식을 탐지하는 경고 기능을 새롭게 추가하였습니다. 이번 업데이트를 통해 사용자는 코드 저장소 내에서 보안상 위험한 암호화 알고리즘을 손쉽게 찾아낼 수 있습니다. 또한 향후 도래할 양자 컴퓨터 시대에 대비한 포스트 양자 암호인 PQC로의 전환 과정을 더욱 효과적으로 준비할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-18T13:37:18.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+    "title": "Separate policy for Copilot in GitHub Mobile",
+    "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.\nThe post Separate policy for Copilot in GitHub Mobile appe",
+    "aiSummary": "GitHub은 엔터프라이즈 환경에서 모바일 앱인 GitHub Mobile 내 GitHub Copilot 사용 여부를 별도로 제어할 수 있는 정책을 정식 출시하였습니다.\n\n이제 관리자는 조직의 보안 및 운영 기준에 따라 GitHub Mobile 환경에서의 GitHub Copilot 접근 권한을 관리할 수 있습니다. 해당 기능은 모든 엔터프라이즈 고객이 즉시 사용할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-18T13:32:36.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/technical/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
+    "title": "Move Your Emergent App From Vibe-Coded Prototype to Your Own MongoDB Atlas Cluster",
+    "summary": "With Emergent, you can now move a published app to a dedicated MongoDB Atlas cluster in your own Atlas organization without rewriting its data layer, and Emergent copies the data, creates the database",
+    "aiSummary": "Emergent를 사용하여 개발한 앱을 코드 수정 없이 사용자가 직접 관리하는 MongoDB Atlas 클러스터로 이전할 수 있는 기능을 제공합니다. 초기 개발 단계에서는 Emergent에서 제공하는 관리형 데이터베이스가 효율적이지만, 엔터프라이즈 고객 확보 시 요구되는 데이터 주권, 보안 준수, 감사 로그 등의 까다로운 요건을 충족하기 위해서는 전용 클러스터로의 전환이 필요합니다.\n\n이전 과정은 Emergent의 게시 화면에서 MongoDB Atlas 계정을 연동하고 원하는 클러스터를 선택하는 3단계로 진행됩니다. 데이터 마이그레이션은 백그라운드에서 안전하게 이루어지며, 완료 후 앱의 연결 정보가 자동으로 업데이트되어 별도의 코드 배포 없이도 즉시 운영 환경으로 전환됩니다. 마이그레이션이 완료되면 암호화 키 관리, 세분화된 접근 제어, 데이터 백업 등 기업 수준의 보안 정책을 직접 설정할 수 있습니다.\n\n또한 전용 클러스터로 이전하면 MongoDB Vector Search를 활용할 수 있게 되어 자연어 기반의 의미론적 검색 기능을 앱에 추가할 수 있습니다. 이를 통해 사용자는 정확한 키워드 일치 없이도 문맥을 이해하는 검색 결과를 얻을 수 있습니다. Emergent는 데이터베이스 이전 후에도 기존과 동일한 방식으로 앱을 빌드하고 수정할 수 있는 개발 환경을 지속적으로 지원합니다. 결과적으로 이 기능은 개발 초기 단계의 빠른 프로토타이핑과 성숙기 단계의 엄격한 보안 요구사항을 모두 충족할 수 있는 확장 가능한 경로를 제공합니다.",
+    "url": "https://www.mongodb.com/company/blog/technical/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-18T12:36:26.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/80945428/v12.7.3",
+    "title": "v12.7.3",
+    "summary": "v12.7.3 (2026-12-18)\nNotable changes\nRegression fixes\n@nestjs/platform-fastify: a setHeaders callback of useStaticAssets() that returns the reply, such as (reply) => reply.header('Cache-Control', 'no-",
+    "aiSummary": "NestJS 버전 v12.7.3이 2026년 12월 18일에 공개되었습니다. 이번 업데이트는 주로 Fastify 플랫폼과 마이크로서비스 관련 버그 수정 및 개선 사항을 포함하고 있습니다.\n\nFastify 관련 주요 수정 사항으로는 useStaticAssets에서 setHeaders 콜백이 프로세스를 비정상적으로 종료하던 문제가 해결되었으며, 미들웨어가 전역 접두사에서 제외된 루트 경로에서 Express와 동일하게 동작하도록 개선되었습니다. 또한 FastifyAdapter와 NestFastifyApplication의 enableCors 설정 시 콜백 위임 방식에 대한 타입 제약이 강화되어, 잘못된 설정 시 명확한 에러를 발생시키도록 변경되었습니다.\n\n마이크로서비스 분야에서는 gRPC의 단일 호출 시 인터셉터의 완료 콜백이 정상적으로 동작하지 않던 문제가 수정되어 메트릭 추적이 올바르게 수행됩니다. 또한 KafkaJS에서 인코딩할 수 없는 요청 토픽을 거부하도록 처리하는 기능이 추가되었습니다.\n\n테스팅 기능에서는 TestingModule의 createNestApplication 메서드가 어댑터로부터 애플리케이션 타입을 자동으로 추론할 수 있도록 개선되었습니다. 이번 릴리스를 통해 NestJS 사용자들은 더욱 안정적인 Fastify 연동과 예측 가능한 마이크로서비스 통신 환경을 기대할 수 있습니다.",
+    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.3",
+    "category": "백엔드",
+    "source": "NestJS Releases",
+    "author": "kamilmysliwiec",
+    "pubDate": "2026-12-18T08:17:05.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "NestJS",
+      "Node.js",
+      "TS"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
     "title": "Corrected VS Code agent counts in Copilot usage metrics",
     "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.\nThe post Corre",
@@ -29,6 +94,38 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+    "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+    "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central!\n2.1.1: Release notes",
+    "aiSummary": "Spring AI 2.1.1과 2.0.4 버전이 Maven Central을 통해 정식으로 공개되었습니다. 이번 업데이트는 각각 Spring Boot 4.2.1과 4.1.4를 기반으로 하며 세 가지 주요 보안 취약점(CVE)에 대한 수정 사항을 포함합니다.\n\n주요 변경 사항으로는 OpenAI 모델 기본값이 변경되어 gpt-5-mini와 gpt-image-1-mini 대신 gpt-5.4-mini와 gpt-image-2.6-flare가 새롭게 기본 모델로 설정되었습니다. 또한 RedisVectorStore의 필터 값 처리 방식이 변경되었으며 2.1.1 버전은 Google GenAI Java SDK 2.x 버전을 사용합니다. MarkdownDocumentReader의 리소스 처리 로직도 단일 리소스 읽기로 표준화되었습니다.\n\n2.1.1 버전의 새로운 기능으로는 Amazon Bedrock Converse 모델에 대한 Guardrails 지원이 추가되었으며 MCP 클라이언트를 위한 현대적인 STDIO 연결 자동 설정이 강화되었습니다. 더불어 Gemini 기반의 DecisionModel이 도입되었고 세션 API 기능이 개선되었습니다. 2.0.4 버전은 Anthropic 관련 기능들에 대한 안정성 향상과 버그 수정을 포함합니다.\n\n문서화 측면에서는 작업 단위의 참조 가이드 재구조화가 이루어졌고 Agent나 Advisor 모델에 대한 설명이 보강되었습니다. 또한 Spring AI Agent 프로젝트는 0.8.0 및 0.8.1 버전을 통해 A2A 전송 방식과 도구 호출 기능을 개선했습니다. 이외에도 Spring AI Community 산하의 다양한 프로젝트들이 2.1 버전 기반으로 업데이트되어 향상된 에이전트 오케스트레이션과 통합 기능을 제공합니다.",
+    "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+    "category": "백엔드",
+    "source": "Spring Releases",
+    "author": "tzolov",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_yaap-v005-independent-vectorized-olap-engine-as-a-postgresql-18-extension-3495/",
+    "title": "pg_yaap v0.0.5 — independent vectorized OLAP engine as a PostgreSQL 18 extension\n",
+    "summary": "Hi,\nI would like to announce pg_yaap v0.0.5, an Apache-2.0 licensed PostgreSQL\nextension that adds an independent query optimizer and a multi-process\nvectorized execution engine for analytical SELECT ",
+    "aiSummary": "PostgreSQL 18을 지원하는 새로운 확장 기능인 pg_yaap v0.0.5가 공개되었습니다. 이 프로젝트는 Apache-2.0 라이선스를 따르며, PostgreSQL의 네이티브 힙 테이블 위에서 직접 동작하는 독립적인 벡터화된 OLAP 엔진 및 쿼리 최적화 도구를 제공합니다.\n\n가장 큰 특징은 PostgreSQL 커널 수정 없이 확장 메커니즘만을 사용한다는 점입니다. 별도의 ETL 과정이나 컬럼형 복제본을 생성할 필요 없이 기존 데이터를 그대로 활용하며, 대규모 분석 쿼리 처리에 최적화된 비용 기반 조인 최적화, 술어 푸시다운, 서브쿼리 비상관화 등의 기능을 자체적으로 수행합니다. 또한 해시 조인, 정렬, 윈도우 집계 등을 처리하는 다중 프로세스 기반의 벡터화된 파이프라인을 갖추고 있습니다.\n\n지원 범위는 매우 폭넓습니다. INNER, LEFT, RIGHT, FULL 조인을 포함한 다양한 조인 방식과 CTE, 재귀 쿼리, UNION, GROUPING SETS 등 복잡한 분석 쿼리를 지원합니다. 데이터 타입 역시 NUMERIC, TEXT, 날짜 및 시간 형식, UUID 등 주요 유형을 폭넓게 다루며, EXPLAIN ANALYZE를 통한 성능 통계 및 Perfetto를 이용한 실행 추적 기능을 제공합니다.\n\n현재 pg_yaap은 실험적인 단계로 프로덕션 환경에 바로 적용하기에는 무리가 있습니다. PostgreSQL의 기본 저장소, 트랜잭션, 보안 인프라를 대체하지 않으며, 일부 쿼리에서는 결과값이 기존 PostgreSQL과 다를 가능성이 존재합니다. 다만, 정기적인 회귀 테스트와 SQLsmith를 활용한 퍼징 테스트를 통해 정확성을 개선하고 있으며, 사용자들의 버그 제보와 피드백을 적극적으로 권장하고 있습니다.\n\n성능 측면에서는 TPC-H SF100 환경에서 유의미한 분석 쿼리 속도를 보여주며, Ubuntu 24.04용 설치 패키지와 Docker 이미지를 통해 쉽게 테스트할 수 있습니다. 자세한 문서와 소스 코드는 GitHub 저장소를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_yaap-v005-independent-vectorized-olap-engine-as-a-postgresql-18-extension-3495/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
     ]
   },
   {
@@ -640,6 +737,54 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a",
+    "title": "Spring AI Agent meets A2A: calling and exposing agents across the network",
+    "summary": "In the recent Spring AI Agent announcement post (https://spring.io/blog/2026/12/03/spring-ai-agent-announcement), we promised a closer look at A2A support.\nLast week, Inside ModelGraphAgent (https://s",
+    "aiSummary": "Spring AI Agent는 A2A라는 오픈 프로토콜을 도입하여 네트워크를 통해 서로 다른 프레임워크나 언어로 작성된 에이전트 간의 상호 운용성을 지원합니다. 이를 통해 로컬 에이전트가 원격 에이전트를 마치 자신의 일부처럼 호출하거나, 반대로 로컬 에이전트를 외부에서 호출할 수 있는 서버로 노출하는 것이 가능해졌습니다.\n\nA2A 프로토콜은 에이전트 카드라는 JSON 문서를 통해 이름, 기술, 인터페이스 정보를 정의하며, JSON-RPC, HTTP+JSON, gRPC 등 다양한 전송 계층을 지원합니다. Spring AI Agent는 A2A Java SDK를 기반으로 클라이언트와 서버 양방향을 모두 지원하며, 별도의 복잡한 설정 없이도 도메인 객체를 A2A 데이터 형식으로 자동 변환해 줍니다.\n\n특히 중요한 특징은 네트워크를 넘나드는 인간의 개입인 휴먼 인 더 루프 기능입니다. A2A를 사용하면 에이전트가 작업 중 인간의 승인을 기다려야 하는 상태에서 로컬과 원격 에이전트 모두 중단 지점을 저장하고, 나중에 인간이 응답하면 작업을 재개할 수 있습니다. 이 과정에서 에이전트는 상태를 유지하며 애플리케이션 재시작 등에도 작업 내용을 보존할 수 있습니다.\n\n클라이언트 측에서는 A2ARemoteAgent를 통해 원격 에이전트를 그래프의 한 노드로 쉽게 통합할 수 있고, 서버 측에서는 AdvertisedAgent 빈을 등록하여 특정 에이전트를 외부로 공개할 수 있습니다. 현재 이러한 기능은 Spring AI Agent 깃허브 저장소에서 인큐베이팅 프로젝트로 제공되고 있습니다.",
+    "url": "https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "ilayaperumalg",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
+    "title": "Spring Data 2026.1.1, 2026.0.4 and 2025.1.10 released",
+    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
+    "aiSummary": "Broadcom은 Spring Data 프로젝트의 유지보수 업데이트 버전인 2026.1.1, 2026.0.4, 2025.1.10을 새롭게 발표하였습니다.\n\n이번 릴리스는 기존 Spring Data 프레임워크의 안정성을 강화하고 버그를 수정하는 데 중점을 두었습니다. 개발자들은 프로젝트의 안정적인 운영을 위해 각 버전에 맞는 최신 업데이트를 적용할 것을 권장합니다.",
+    "url": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
+    "category": "백엔드",
+    "source": "Spring Releases",
+    "author": "christophstrobl",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
+    "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
+    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
+    "aiSummary": "Broadcom이 Spring Web Services의 새로운 버전인 5.1.1과 5.0.5를 공식 출시했습니다. 이번 업데이트는 기존 소프트웨어의 안정성과 유지보수를 위한 정기적인 릴리스입니다. 사용자는 해당 버전들을 통해 향상된 안정성을 확보할 수 있습니다.",
+    "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
+    "category": "백엔드",
+    "source": "Spring Releases",
+    "author": "snicoll",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T14:05:21.103Z",
+    "tags": [
+      "Spring",
+      "Java"
     ]
   },
   {
