@@ -1,5 +1,101 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+    "title": "Corrected VS Code agent counts in Copilot usage metrics",
+    "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.\nThe post Corre",
+    "aiSummary": "GitHub가 Visual Studio Code 내의 Copilot 에이전트 활동이 사용량 지표에 중복으로 집계되던 버그를 수정했습니다.\n\n이번 조치는 데이터 집계 방식에 대한 오류를 바로잡은 것일 뿐이며 개발자가 실제로 사용한 Copilot 사용량에는 아무런 변화가 없습니다. 따라서 이번 수정은 지표의 정확성을 높이기 위한 단순 오류 개선에 해당합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-18T00:58:37.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+    "title": "GitHub Copilot app versions now available in the usage metrics API",
+    "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.\nThe post GitHub Copilot app versions now available in the usage metrics API appeared fi",
+    "aiSummary": "GitHub가 제공하는 사용자별 GitHub Copilot 사용량 측정 API에서 이제 각 사용자가 사용 중인 최신 Copilot 앱 버전을 확인할 수 있게 되었습니다. 이번 업데이트를 통해 관리자는 사용자별 사용 현황 보고서에서 구체적인 앱 버전 정보를 조회하여 더욱 상세한 데이터 분석이 가능합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-18T00:46:43.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://webkit.org/?p=18688",
+    "title": "Release Notes for Safari Technology Preview 259",
+    "summary": "Safari Technology Preview Release 259 is now available for download for macOS Golden Gate and macOS Tahoe.",
+    "aiSummary": "Apple은 macOS Golden Gate 및 macOS Tahoe 운영체제를 위한 Safari Technology Preview 259 버전을 배포하였습니다. 해당 업데이트를 통해 최신 웹 기술과 브라우저 기능을 미리 경험할 수 있습니다. 사용자는 공식 홈페이지를 통해 관련 소프트웨어를 내려받을 수 있습니다.",
+    "url": "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/",
+    "category": "웹 생태계 & 브라우저",
+    "source": "WebKit Blog",
+    "author": "WebKit Blog",
+    "pubDate": "2026-12-17T22:21:09.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "WebKit",
+      "Safari"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/160919119/0.168.3",
+    "title": "0.168.3",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI가 버전 0.168.3으로 업데이트되었습니다. 이번 업데이트에는 설치된 버전에 맞춰 코딩 에이전트가 새로운 기능과 권장 패턴을 활용할 수 있도록 돕는 공식 스킬이 추가되었으며, 이는 uvx library-skills 명령어를 통해 프로젝트에 설치할 수 있습니다.\n\n버그 수정 부문에서는 postponed annotations를 사용할 때 발생하는 Depends(max_concurrency=...) 관련 오류가 해결되었습니다. 내부적으로는 FastAPI 후원사 목록에서 MicroAuth가 제거되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.3",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-17T21:43:36.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+    "title": "List GitHub Code Quality findings with the GitHub MCP server",
+    "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nT",
+    "aiSummary": "GitHub MCP server에 list_code_quality_findings 도구가 새롭게 추가되었습니다. 이를 통해 AI 에이전트는 사용자가 직접 번호를 조회할 필요 없이 GitHub 리포지토리 내의 코드 품질 진단 결과를 스스로 확인하고 분류할 수 있게 되었습니다. 이러한 기능 업데이트는 개발 과정에서 코드 품질을 점검하는 자동화 작업을 더욱 효율적으로 개선합니다.",
+    "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-17T21:38:38.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+    "title": "Rerun checks and manage reviews from pull request Overview",
+    "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nThe post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub",
+    "aiSummary": "GitHub의 새로운 Pull request Overview 페이지를 통해 실패한 체크 항목을 재실행하고 리뷰를 보다 간편하게 관리할 수 있게 되었습니다. 사용자는 이제 복잡한 이동 없이 통합된 페이지 내에서 효율적으로 워크플로우를 처리할 수 있습니다. 이번 업데이트는 개발자가 Pull request를 검토하고 통합하는 과정에서의 편의성을 높이는 데 초점을 맞추고 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-17T20:17:50.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
     "id": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
     "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
     "summary": "Antler, a leading early-stage venture capital firm, has been recognized by organizations like Pitchbook and Dealroom as among the most active investors globally, making hundreds of bets on startups a ",
@@ -45,6 +141,22 @@
     "tags": [
       "MongoDB",
       "NoSQL"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+    "title": "Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta",
+    "summary": "AI/ML training, batch processing and other distributed workloads need the scheduler\nto treat a group of Pods as one unit:\nplace all of it or none of it, keep it close together on the network,\nand pree",
+    "aiSummary": "Kubernetes v1.38 버전에서 Workload-Aware Scheduling(WAS) 핵심 기능들이 베타 단계로 격상되었습니다. 이번 업데이트를 통해 토폴로지 인식 스케줄링(topology-aware scheduling)과 CompositePodGroup API가 베타로 전환되었으며, 기존의 갱 스케줄링(gang scheduling) 및 워크로드 인식 선점(workload-aware preemption)과 결합하여 전체 WAS 코어가 처음으로 베타 수준에 도달했습니다.\n\n갱 스케줄링은 PlacementFeasible을 구성 가능한 확장 지점으로 변경하여 외부 플러그인 연동을 지원하며, 스케줄링 실패 시의 오류 보고 체계가 개선되어 PodGroup의 상태 정보를 보다 명확하게 파악할 수 있게 되었습니다. 또한, 대규모 클러스터에서의 안정성을 강화하기 위해 PodGroup 및 CompositePodGroup에 대한 메트릭이 세분화되었습니다.\n\n워크로드 인식 선점 기능은 더욱 효율적인 희생자(victim) 선정을 위해 노드 랭킹 시스템을 개선했습니다. 이제 스케줄러는 선점 대상 노드를 평가할 때 비용을 기준으로 우선순위를 결정하며, 이 과정에서 Reserve 확장 지점을 활용해 불필요한 추방을 최소화합니다. 아울러 PodGroup 수준의 preemptionPolicy가 베타 API로 통합되어 그룹 전체에 일관된 선점 정책을 적용할 수 있게 되었습니다.\n\n토폴로지 인식 스케줄링은 대규모 클러스터에서의 성능 최적화를 위해 percentageOfPlacementsToScore 설정을 도입했습니다. 이는 스케줄러가 모든 가능한 배치 후보를 평가하지 않고도 최적의 배치를 찾도록 제한하여 처리 속도를 높입니다. 이 외에도 Job 컨트롤러와의 연동이 베타로 격상되었으며, Deployment 컨트롤러와의 연동은 알파 기능으로 새롭게 도입되었습니다. 모든 관련 기능은 기본적으로 비활성화되어 있으며, 관련 기능 게이트를 활성화하여 사용할 수 있습니다.",
+    "url": "https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-17T18:30:00.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
     ]
   },
   {
@@ -370,6 +482,22 @@
     ]
   },
   {
+    "id": "https://www.apollographql.com/blog/meet-the-first-apollo-champion-award-winners",
+    "title": "Meet the first Apollo Champion Award winners",
+    "summary": "This week, live at our Champions Meetup, we handed out the first-ever Apollo Champion Awards to 32 engineers and platform leaders who made their mark this year at some of the biggest brands in the wor",
+    "aiSummary": "Apollo GraphOS를 활용하여 기술 혁신을 주도한 엔지니어와 플랫폼 리더 32명을 대상으로 제1회 Apollo Champion Awards가 개최되었습니다. 이번 시상식은 크게 영향력, 기반 기술, 명예의 전당 부문으로 나뉘어 진행되었습니다.\n\n영향력 부문은 기업 내 API 플랫폼을 개선하고 AI 에이전트를 도입하여 실질적인 비즈니스 성과를 창출한 인물들에게 수여되었습니다. 대표적으로 N-able의 Dhanik Alkegama는 API 통합을 통해 AI 에이전트 기반의 보안 대응 시스템을 구축하였으며, Coolblue의 Gijs Martens와 Bart van Lakwijk은 자발적인 도입 문화를 조성하여 API 플랫폼을 성공적으로 확산시켰습니다. Brex의 Clarice Abreu는 AI를 활용한 기술 부채 제거 프로세스를 자동화하여 효율성을 극대화하였습니다.\n\n기반 기술 부문은 안정적이고 확장 가능한 그래프 아키텍처를 구축한 인물들을 기념합니다. Delivery Hero의 Arne Wieding은 스키마 관리와 API 연결성을 강화하였고, PayPal과 Custom Ink의 팀은 대규모 플랫폼 재설계를 통해 개발 생산성을 크게 높였습니다. 또한 American Airlines의 Praga Prakasam과 Marriott의 Kenny Hammerlund는 기존 레거시 시스템 위에 신뢰할 수 있는 AI 기반 그래프를 구축하여 AI 에이전트 도입을 위한 토대를 마련하였습니다. RS Group의 Juan Carlos Blanco Delgado는 MCP 기술을 통해 AI 에이전트와 협업하여 운영 효율을 두 배로 높이는 등 컨텍스트 엔지니어링 분야에서 탁월한 성과를 보였습니다.\n\n명예의 전당에는 수년간 Apollo 생태계 성장에 기여하고 기술 커뮤니티의 기틀을 닦은 12명의 선구자가 이름을 올렸습니다. 이들은 PayPal, Wayfair, Indeed, Starbucks, Sephora, Booking.com, MLB, Liberty Mutual, ClinicaMind, Intuit, The New York Times, Block 등 주요 기업에서 그래프 아키텍처를 전파하고 후배 엔지니어들을 이끌어왔습니다.\n\nApollo는 이번 수상을 통해 인간 에이전트라 불리는 개발자들의 노고를 치하하였으며, 앞으로도 그래프 기반의 혁신을 지속하는 챔피언들과 함께할 예정입니다. 시상식에 대한 자세한 내용은 Apollo의 공식 채널과 On The Graph 팟캐스트를 통해 확인할 수 있습니다.",
+    "url": "https://www.apollographql.com/blog/meet-the-first-apollo-champion-award-winners",
+    "category": "데이터베이스",
+    "source": "Apollo GraphQL",
+    "author": "Dan Boerner",
+    "pubDate": "2026-12-17T14:55:01.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "GraphQL",
+      "Apollo"
+    ]
+  },
+  {
     "id": "https://blog.jetbrains.com/?post_type=team&p=768793",
     "title": "Sustainability at JetBrains: Our First EcoVadis Assessment",
     "summary": "As part of our commitment to transparency and accountability in how we manage sustainability, we have completed our first EcoVadis sustainability assessment. The participating JetBrains entities recei",
@@ -431,6 +559,22 @@
     "fetchedAt": "2026-12-17T14:29:21.992Z",
     "tags": [
       "PHP"
+    ]
+  },
+  {
+    "id": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
+    "title": "The Official Swift SDK for MCP Reaches 1.0",
+    "summary": "This guest blog post is written by maintainers of the Model Context Protocol and its Swift SDK.\nThe Model Context Protocol (MCP) is an open protocol that lets\napplications built on large language mode",
+    "aiSummary": "MCP(Model Context Protocol)를 위한 공식 Swift SDK 버전 1.0이 정식 출시되었습니다. 이번 1.0 버전은 API 안정화를 완료하고 최신 MCP 사양을 완벽하게 지원하며, 공식 적합성 테스트에서 클라이언트와 서버 모두 100% 점수를 기록했습니다. 해당 SDK는 애플의 모든 플랫폼과 Linux 환경을 지원하는 오픈 소스 프로젝트로, Swift의 강력한 동시성 모델과 타입 안정성을 활용하여 개발자가 효율적인 MCP 서버 및 클라이언트를 구축할 수 있도록 돕습니다.\n\n이번 릴리스는 MCP 프로젝트 내에서 Tier 1 상태로 지정되어, 새로운 기능의 즉각적인 지원과 신속한 이슈 해결 및 버그 수정을 보장합니다. 주요 기능으로는 Decodable 및 Encodable 타입을 활용한 간편한 데이터 처리, 고수준의 서버 API 제공, 그리고 상태 비저장형 HTTP 서버 지원 등이 포함됩니다.\n\n특히 Foundation Models 프레임워크와의 긴밀한 통합이 강점입니다. 개발자는 동일한 툴 정의를 사용하여 로컬 온디바이스 모델과 외부 MCP 클라이언트를 동시에 지원할 수 있으며, 사용자 승인 절차를 포함한 유연한 도구 호출 환경을 구현할 수 있습니다. \n\n이외에도 1.0 버전은 Skills, MCP Apps, Server Cards, Tasks를 비롯한 다수의 프로토콜 확장 기능을 구현했습니다. 또한 OAuth 2.1을 포함한 강화된 보안 인증 체계와 Multi round-trip 요청 처리를 지원합니다. 향후 로드맵에는 MCP Events 확장 및 MCP Apps 지원 확대가 포함되어 있으며, 2027년 3월 예정된 차기 MCP 사양 역시 출시 당일에 지원할 계획입니다.",
+    "url": "https://www.swift.org/blog/swift-sdk-for-mcp-reaches-1.0/",
+    "category": "프로그래밍 언어",
+    "source": "Swift Blog",
+    "author": "Jean-Matthieu Schaffhauser",
+    "pubDate": "2026-12-17T13:00:00.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "Swift",
+      "Apple"
     ]
   },
   {
@@ -496,6 +640,70 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "tag:blog.golang.org,2013:blog.golang.org/go-256ecc-pqc",
+    "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
+    "summary": "The Go Blog\nGo, 256-bit ECC, and Post-Quantum Cryptography\nOn December 2, 2026, the U.S. National Security Agency issued an advisory\nurging an immediate transition to post-quantum cryptography followi",
+    "aiSummary": "미국 국가안보국이 최근 양자 암호 관련 위협에 대응하여 즉각적인 전환을 권고함에 따라 Go 프로젝트 팀은 최신 버전인 Go 1.27.5 및 Go 1.26.12를 통해 보안 업데이트를 발표했습니다. 이번 업데이트의 핵심은 양자 컴퓨터의 공격으로부터 데이터를 보호하기 위한 포스트 양자 암호 체계의 도입입니다.\n\nGo 체크섬 데이터베이스는 기존의 Ed25519 서명 외에 새로운 ML-DSA-44 서명을 추가하여 공급망 보안을 강화했습니다. 또한 crypto/tls 패키지는 양자 내성 하이브리드 키 교환 방식인 X25519MLKEM768을 기본으로 설정하며 TLS 1.3 통신에서 보안성을 높였습니다. 다만 이러한 변화는 핸드셰이크 과정에서 더 많은 CPU 자원을 소모하며, 일부 레거시 서버와의 연결 시 지연 시간이 발생할 수 있습니다. 개발자는 GODEBUG 설정을 통해 특정 정책을 강제하거나 기존 동작 방식을 조정할 수 있습니다.\n\nTLS 인증 부문에서는 아직 포스트 양자 암호화가 완전히 대중화되지 않았으나, Go 팀은 향후 공개 신뢰 인증서의 P-256 사용이 중단될 것에 대비해 점진적인 변화를 준비 중입니다. 현재는 비공개 루트를 사용하는 경우 ML-DSA 인증서를 활용할 수 있습니다.\n\nSSH 패키지 역시 golang.org/x/crypto v0.38.0 이상에서 mlkem768x25519-sha256 키 교환을 지원하며 보안이 강화되었습니다. OpenSSH와의 호환성을 고려한 다양한 설정 옵션이 제공되며, 호스트 키 인증 방식 또한 점진적으로 개선되고 있습니다.\n\n마지막으로 이번 업데이트에는 FIPS 140-3 규정을 준수하는 Go Cryptographic Module v1.26.0이 포함되었습니다. 이 모듈은 ML-DSA를 공식 지원하며, GOFIPS140=v1.26.0 설정을 통해 사용할 수 있습니다. Go 프로젝트 팀은 앞으로도 양자 암호 전환 과정에서 사용자들이 겪는 불편을 최소화하고 기술적 변화를 지속적으로 모니터링할 예정입니다.",
+    "url": "https://go.dev/blog/go-256ecc-pqc",
+    "category": "프로그래밍 언어",
+    "source": "The Go Blog",
+    "author": "Filippo Valsorda (Geomys) and Neal Patel (Google)",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "Go"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/17/spring-batch-6",
+    "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
+    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
+    "aiSummary": "Spring Batch 6.1.1 버전과 6.0.7 버전이 새롭게 출시되었습니다. 이번 업데이트는 안정성 향상과 보안 강화를 목적으로 하며, 해당 프레임워크를 사용하는 개발자들은 최신 버전으로의 전환을 권장합니다. 각 버전별 구체적인 변경 사항과 개선점은 공식 Spring 공식 홈페이지를 통해 확인할 수 있습니다.",
+    "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
+    "category": "백엔드",
+    "source": "Spring Releases",
+    "author": "fmbenhassine",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "Spring",
+      "Java"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
+    "title": "On Rails — David Sojevic & Josef Strzibny: One Search Model, 160 Engines",
+    "summary": "David Sojevic is an engineering director and Josef Strzibny is a Ruby developer advocate at SerpApi, which turns search results and other public web pages into structured data from a Rails app it has ",
+    "aiSummary": "SerpApi의 Engineering Director인 David Sojevic과 Ruby Developer Advocate인 Josef Strzibny가 On Rails 팟캐스트에 출연하여 서비스 운영 경험을 공유하였습니다.\n\nSerpApi는 2017년부터 Ruby on Rails 기반의 애플리케이션을 운영하며 검색 결과 및 공공 웹 페이지 데이터를 구조화된 정보로 변환하는 서비스를 제공하고 있습니다. 이들은 약 160여 개의 검색 엔진을 단일 검색 모델로 통합하여 관리하는 기술적 노하우를 설명하였습니다.\n\n또한, 기존의 Nokogiri를 대체하여 더 빠른 성능을 구현하기 위해 직접 개발한 Nokolexbor 프로젝트에 대해 다루었습니다. 더불어 엔지니어들이 Customer Success 팀부터 법무 담당자에 이르기까지 사내 전 부서와 정기적으로 협업하는 페어링 세션 문화를 소개하며 기술과 조직 운영 전반에 걸친 통찰을 제시하였습니다.",
+    "url": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Rails Foundation",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "Rails",
+      "Ruby"
+    ]
+  },
+  {
+    "id": "https://firebase.blog/posts/2026/12/mongodb-workloads-to-firestore",
+    "title": "Bringing your MongoDB workloads to Firestore",
+    "summary": "Migrate your MongoDB collections and MQL code to Firestore Enterprise edition with zero rewrites, and use Firebase Client SDKs and Security Rules on the same database.",
+    "aiSummary": "Google은 MongoDB 워크로드를 Firestore Enterprise edition으로 손쉽게 이전할 수 있는 기능을 제공합니다. 사용자는 MongoDB 컬렉션과 MQL 코드를 별도의 재작성 과정 없이 그대로 Firestore로 마이그레이션할 수 있습니다. 이를 통해 개발자는 동일한 데이터베이스 환경 내에서 Firebase Client SDK와 Security Rules를 그대로 활용하여 애플리케이션을 운영할 수 있습니다.",
+    "url": "https://firebase.blog/posts/2026/12/mongodb-workloads-to-firestore",
+    "category": "데이터베이스",
+    "source": "Firebase Blog",
+    "author": "Firebase Blog",
+    "pubDate": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T02:31:12.728Z",
+    "tags": [
+      "Firebase",
+      "NoSQL",
+      "BaaS"
     ]
   },
   {
