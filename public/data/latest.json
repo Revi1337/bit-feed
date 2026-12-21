@@ -1,5 +1,166 @@
 [
   {
+    "id": "https://www.mongodb.com/company/blog/innovation/agentic-smart-payment-routing-part-ii-card-routing-cascading-failover",
+    "title": "Agentic Smart Payment Routing With MongoDB / Part II: Card Routing and Cascading Failover",
+    "summary": "Sure, making an online payment tends to look like a very simple process to the customer. They click a checkout button in their cart and, assuming their method of payment has funds, everything goes thr",
+    "aiSummary": "온라인 결제 과정에서 발생하는 카드 라우팅은 발급사 식별 번호, 업종 코드, 금액, 통화 등 다양한 변수에 따라 승인율과 비용이 달라지기 때문에 매우 복잡한 작업입니다. 많은 기업이 여전히 정적인 규칙과 스프레드시트를 사용해 이 문제를 해결하고 있지만, 본문에서는 Agentic AI와 MongoDB를 결합하여 결제 경로를 최적화하고 장애를 예방하는 지능형 라우팅 아키텍처를 제시합니다.\n\n제시된 시스템은 AI를 결제 승인 경로에 직접 배치하지 않고, 비동기적인 제어 평면과 고속 데이터 평면으로 분리하여 운영합니다. 제어 평면에서는 여러 AI 에이전트가 결제 데이터를 분석하고 최적의 경로를 시뮬레이션하여 인간 관리자에게 승인 규칙을 제안합니다. 이 과정에서 텔레메트리 에이전트, 분석 및 시뮬레이션 에이전트, 정책 에이전트 등이 협력하며 관리자의 최종 승인을 거친 규칙만이 데이터 평면에 적용됩니다.\n\n데이터 평면은 고속 실행을 담당하며 사전에 정의된 결정론적 규칙에 따라 결제 요청을 처리합니다. 여기에는 일차적인 경로 설정뿐만 아니라, 장애 발생 시 즉각적으로 대응하는 연쇄적 장애 복구 기능이 포함되어 있습니다. 연쇄적 복구는 에이전트가 생성한 재사용 가능한 경로 규칙을 따르므로 별도의 AI 호출 없이도 거의 지연 시간 없이 작동합니다.\n\nMongoDB는 이 시스템의 핵심 데이터 저장소로서 표준화된 결제 모델 관리, 벡터 검색을 통한 이상 징후 탐지, 스트리밍 텔레메트리 처리 및 즉각적인 규칙 업데이트 등을 지원합니다. 특히 MongoDB의 유연한 스키마 구조는 복잡한 ISO 8583 및 ISO 20022 메시지 형식을 효율적으로 관리할 수 있게 합니다.\n\n결론적으로 이 아키텍처는 데이터 분석과 규칙 제안은 AI에 맡기고, 핵심적인 승인 규칙에 대한 최종 결정권은 인간에게 두는 구조를 취합니다. 이를 통해 결제 승인율을 높이고 비용을 절감하며, 결제 경로 상의 복잡성을 관리 가능한 수준으로 낮추는 실용적인 스마트 라우팅 전략을 실현합니다.",
+    "url": "https://www.mongodb.com/company/blog/innovation/agentic-smart-payment-routing-part-ii-card-routing-cascading-failover",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-21T15:00:04.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+    "title": "GPT-Ada is now in private preview for GitHub Copilot",
+    "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nThe post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blo",
+    "aiSummary": "OpenAI의 새로운 모델인 GPT-Ada가 GitHub Copilot 사용자를 대상으로 비공개 프리뷰를 시작합니다. 현재 일부 제한된 고객 그룹을 통해서만 해당 기능을 경험할 수 있습니다. 이번 조치를 통해 GitHub Copilot 서비스의 성능과 효율성이 한층 강화될 것으로 기대됩니다.",
+    "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-21T14:43:59.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/160919119/0.168.4",
+    "title": "0.168.4",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI 0.168.4 버전이 릴리스되었습니다.\n\n이번 업데이트에서는 코딩 에이전트가 설치된 버전의 새로운 기능과 권장 패턴을 활용할 수 있도록 돕는 공식 스킬이 추가되었습니다. 해당 기능은 프로젝트 내에서 uvx library-skills 명령어를 통해 설치할 수 있습니다.\n\n수정 사항으로는 포함된 라우터의 repr() 및 동등성 비교에서 라우트 캐시를 제외하도록 변경되었습니다.\n\n내부적으로는 OpenTelemetry 1.46 버전과 관련된 텔레메트리 테스트 오류가 수정되었으며, GitHub 워크플로우에서 pull_request_target 트리거를 제거하여 보안 및 운영 효율성을 개선하였습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.4",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-21T14:34:26.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://www.percona.com/?p=57940",
+    "title": "Open the Black Box: Live Memory Profiling for MySQL, MariaDB and MongoDB",
+    "summary": "Databases typically need a significant amount of memory to perform optimally. At the same time, memory management and instrumentation are generally quite complex.  Even experienced sysadmins, DBAs, De",
+    "aiSummary": "데이터베이스는 최적의 성능을 유지하기 위해 많은 메모리를 필요로 하지만, 메모리 관리와 계측 과정은 매우 복잡한 기술적 난제로 통합니다. 시스템 관리자나 데이터베이스 관리자조차도 RSS, VSZ, THP, NUMA, 페이지 캐시, 스왑 등 다양한 지표와 용어들 사이에서 혼란을 겪는 경우가 많습니다.\n\nPercona는 이러한 데이터베이스의 메모리 사용 문제를 투명하게 파악하기 위해 MySQL, MariaDB, MongoDB를 대상으로 실시간 메모리 프로파일링을 수행하는 방법을 제시합니다. 복잡한 데이터베이스 메모리 구조를 블랙박스처럼 다루지 않고 상세히 분석함으로써, 시스템 운영 효율을 높이고 메모리 관련 문제를 근본적으로 해결하는 데 초점을 맞추고 있습니다.",
+    "url": "https://www.percona.com/blog/open-the-black-box-live-memory-profiling-for-mysql-mariadb-and-mongodb/",
+    "category": "데이터베이스",
+    "source": "MySQL Blog (Percona)",
+    "author": "Przemysław Malkowski",
+    "pubDate": "2026-12-21T14:24:19.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "MySQL",
+      "Database"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/voyager",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "aiSummary": "OpenAI Voyager는 기업과 연구자들이 AI 기술의 차세대 도약을 경험할 수 있도록 지원하는 새로운 프로그램입니다. 이 프로그램은 오랜 기간 해결되지 않았던 난제들을 풀고 기존에 불가능했던 성과를 달성하는 것을 목표로 합니다. 이를 통해 사용자들은 OpenAI가 보유한 최첨단 AI 역량을 직접 활용하여 혁신적인 기술 발전의 기회를 얻게 됩니다.",
+    "url": "https://openai.com/index/voyager",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-21T14:00:00.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+    "title": "Code scanning webhook for completed SARIF uploads",
+    "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it…\n",
+    "aiSummary": "GitHub은 코드 스캐닝 작업의 완료 시점을 실시간으로 파악할 수 있는 새로운 웹훅 기능을 도입했습니다.\n\n기존에는 SARIF 업로드 후 처리 완료 여부를 확인하기 위해 API를 주기적으로 호출해야 하는 불편함이 있었으나, 이제는 code_scanning_analysis 웹훅을 통해 작업이 완료되는 즉시 completed 이벤트를 수신할 수 있습니다. \n\n이번 업데이트를 통해 개발자는 별도의 폴링 과정 없이 스캐닝 작업 결과를 효율적으로 추적하고 자동화 워크플로우를 더욱 원활하게 관리할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-21T08:46:08.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.djangoproject.com/weblog/2026/dec/21/2026-coc-transparency-report/",
+    "title": "2026 Code of Conduct Transparency Report",
+    "summary": "The Code of Conduct Working Group received 4 reports and met 11 times in 2026. This transparency report is a brief account of how those reports were handled, along with the changes the group made this",
+    "aiSummary": "2026년 Code of Conduct Working Group은 총 4건의 보고를 접수하고 11차례의 회의를 진행했습니다. 주요 운영 방식은 월간 온라인 회의이며, Slack 채널을 통한 논의와 DjangoCon US 기간 중의 오프라인 모임 등을 활용합니다.\n\n올해 4월 Django는 새로운 행동 강령으로 Contributor Covenant 3를 도입했습니다. 당초 외부 컨설턴트의 도움을 받을 계획이었으나 Working Group이 직접 개정을 수행하여 행사 내 연락처 명시, 관련 프로그램 범위 설정, 신고 절차 남용 방지 등의 내용을 보완했습니다. 이와 함께 타 Django 프로젝트가 Working Group을 상위 신고 접수처로 지정할 수 있는 제도를 마련했으며, Djangonaut Space와 Django Commons가 해당 프로그램에 합류했습니다. 통계 보고 방식 또한 개선되어 결과를 상세히 기록하고 과거 데이터를 재산출했습니다.\n\n운영 체계 측면에서는 2월부터 구성원의 임기를 1년 단위로 전환하고 90일 이상 활동이 없는 경우 제명하는 규정을 도입했습니다. 또한 전문성 확보를 위해 투표권이 없는 고문 역할을 신설했으며, 7월에는 Natalia Bidart가 부의장으로 선임되었습니다.\n\n접수된 4건의 사례에 대한 조치 결과는 다음과 같습니다. CVE 보고서 내 특정 기재 사항 수정 요청 건은 관계 부서 검토 후 거부되었습니다. Working Group 이메일로 잘못 전달된 일반 메시지 1건은 보고 대상이 아니어서 종결되었습니다. DjangoCon US에서 발생한 부적절한 행위 1건은 현장 대응팀이 조치했고, 행사 전 사전 참가 제한 조치가 이루어진 1건은 기록을 위해 등록되었습니다. DjangoCon US 관련 사례는 해당 행사의 별도 투명성 보고서에도 상세히 기재되어 있습니다.",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/21/2026-coc-transparency-report/",
+    "category": "백엔드",
+    "source": "Django Weblog",
+    "author": "Dan Ryan, Code of Conduct WG Chair",
+    "pubDate": "2026-12-21T08:05:30.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "Django",
+      "Python"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/80945428/v12.7.4",
+    "title": "v12.7.4",
+    "summary": "v12.7.4 (2026-12-21)\nNotable changes\nPerformance fix\nHTTP routes are back to about the CPU cost per request they had in 12.6.3. Since 12.7.0, every response added an entry to a WeakMap, which kept the",
+    "aiSummary": "Nest v12.7.4 버전이 공개되며 성능 개선 및 주요 기능 수정이 이루어졌습니다.\n\n성능 측면에서는 v12.7.0 이후 발생했던 HTTP 라우트의 CPU 사용량 증가 문제를 해결했습니다. 기존에는 모든 응답에 WeakMap 항목이 추가되면서 가비지 컬렉터 부하가 커졌으나, 이번 수정으로 12.6.3 수준의 CPU 효율성을 회복했습니다.\n\n애플리케이션 종료 프로세스도 최적화되었습니다. app.close() 호출 시 파일 다운로드 등 진행 중인 응답이 있을 때 keep-alive 타임아웃을 최대 1초로 단축하여, 이전보다 훨씬 빠르게 서버를 종료할 수 있게 되었습니다.\n\n테스트와 관련하여 overrideModule() 기능을 강화하여 다른 모듈에서 재내보내는 모듈도 정상적으로 오버라이드할 수 있도록 수정했습니다. 또한 compile() 사용 시 발생하던 의존성 오류 문제를 해결했습니다.\n\nFastify 관련 수정으로는 setViewEngine 설정 시 오타가 있던 asyncProperyName을 올바른 asyncPropertyName으로 수정하여 컴파일 오류를 방지했습니다.\n\nWebSockets 및 SSE 영역에서는 게이트웨이 메시지가 각각 독립적인 async scope 내에서 실행되도록 변경하여 상태 관리 안정성을 높였으며, SSE 핸들러의 경우 응답이 종료되면 Observable 구독이 즉시 해제되도록 개선했습니다. 그 외 문서 오타 수정 등이 포함되었습니다.",
+    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.4",
+    "category": "백엔드",
+    "source": "NestJS Releases",
+    "author": "kamilmysliwiec",
+    "pubDate": "2026-12-21T08:01:00.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "NestJS",
+      "Node.js",
+      "TS"
+    ]
+  },
+  {
+    "id": "https://inside.java/2026/12/21/beyond-java-vector-api/",
+    "title": "Beyond Java’s Vector API: A Quest for a Lower Level API",
+    "summary": "(Recorded at JavaOne 2026 (https://dev.java/community/javaone-2026/) - for more, check our JavaOne 2026 playlist (https://www.youtube.com/playlist?list=PLX8CzqL3ArzUMVSzm-z_-if8BIB55EGl4).)\n\t\t\tJava’s ",
+    "aiSummary": "Java의 Vector API는 플랫폼 독립적인 방식으로 고성능 벡터 연산을 제공하기 위해 설계되었으나, 일부 알고리즘 구현에는 한계가 존재합니다. 이를 극복하기 위해 Project Panama의 Foreign Function & Memory API 및 jextract를 활용하여 Java와 하드웨어 사이의 간극을 좁히는 새로운 접근 방식이 논의되고 있습니다.\n\n발표에서는 기존 Vector API의 성과와 한계를 분석하고 이를 FFM API 및 jextract와 연계하는 방안을 제시합니다. 또한 Project Panama와 Project Babylon에서 진행 중인 코드 리플렉션을 통한 자동 벡터화, FFM API 내 벡터 호출 규약 지원, JVM의 하드웨어 인트린직 활용 등 향후 Java의 저수준 프로그래밍을 위한 기술적 발전 방향을 다룹니다.",
+    "url": "https://inside.java/2026/12/21/beyond-java-vector-api/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Vladimir Ivanov",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/21/2026-wrap-up-rails-foundation",
+    "title": "2026 Wrap Up from the Rails Foundation",
+    "summary": "Each year in December, I sum up what the Rails Foundation accomplished throughout the year, and I gotta be honest, folks: this year was a doozy.\nThanks to AI, we’ve been pivoting our mission at the Fo",
+    "aiSummary": "Rails Foundation은 2026년 한 해 동안 AI 기술의 급격한 발전 속에서 프레임워크의 방향성을 재정립하고 운영 효율을 높이는 데 집중했습니다. 기술 환경의 변화에 발맞추어 모든 활동을 재점검하는 과정이 있었으며, 내부적으로는 Claude를 활용해 행정 업무를 자동화하는 등 실질적인 성과를 거두었습니다.\n\n주요 활동으로 문서화 작업을 완수하여 총 48개의 Rails Guides를 정비하고, 접근성 가이드와 Hotwire 가이드를 새롭게 발행했습니다. 또한 웹사이트 개편을 통해 Rails의 새로운 모토인 From Prompt to IPO를 반영하고, 실제 오픈소스 애플리케이션을 학습할 수 있는 Reference Apps 라이브러리를 공개했습니다.\n\n교육 분야에서는 Chris Oliver가 주도한 Learn Rails 튜토리얼 시리즈를 완결하여 초보자부터 실무 수준까지의 학습 경로를 완성했습니다. 기술적인 성과로는 AI 코딩 에이전트의 성능을 측정하는 벤치마크인 Agents on Rails를 시작하여, 다양한 모델의 효율성과 정확성을 데이터로 제공하기 시작했습니다.\n\n커뮤니티와 이벤트 면에서는 미국에서 처음으로 Rails World를 개최하여 1,100명이 넘는 개발자와 소통했으며, 다양한 지역 커뮤니티와 Y Combinator와의 파트너십을 통해 생태계 확장을 도모했습니다. 또한 Planning Center가 새롭게 멤버로 합류하며 재단의 재정적 기반을 더욱 공고히 했습니다.\n\n2027년에는 AI로 생성된 보안 패치를 전문적으로 검토할 Rails 보안 워킹 그룹을 신설하고, Agents on Rails 4단계 벤치마크를 진행할 예정입니다. 더불어 10월에는 리스본에서 Rails World 2027을 개최하며 더욱 내실 있는 커뮤니티 행사를 이어갈 계획입니다.",
+    "url": "https://rubyonrails.org/2026/12/21/2026-wrap-up-rails-foundation",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Amanda Perino",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-21T16:58:36.080Z",
+    "tags": [
+      "Rails",
+      "Ruby"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.6.1",
     "title": "1.6.1",
     "summary": "Added support for loading Agent Plugins 1.1.0 plugins and their portable hooks.json files (previously rejected as an unsupported version), running SessionStart, PreToolUse, PostToolUse, and Stop hooks",
@@ -2914,342 +3075,6 @@
     "tags": [
       "GCP",
       "Cloud"
-    ]
-  },
-  {
-    "id": "d4661d793c1d115fbbeb9499b153ebad869686cc",
-    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
-    "summary": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
-    "aiSummary": "AWS가 AWS Organizations 전반의 비용을 분석하고 관리할 수 있는 AWS Ops Agent for FinOps 프리뷰 버전을 공개했습니다.\n\n이번 서비스는 Billing and Cost Management Data Hub와 연동되어 리소스 단위의 상세한 비용 데이터를 자연어로 질문하고 답변을 얻을 수 있는 기능을 제공합니다.\n\n이를 통해 엔지니어들은 별도의 복잡한 절차 없이 AWS Ops Agent 내에서 직접 비용 상태를 확인하고 최적화할 수 있게 됩니다.",
-    "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
-    "category": "클라우드 & 인프라",
-    "source": "AWS News Blog",
-    "author": "Daniel Abib",
-    "pubDate": "2026-12-14T16:30:02.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "AWS",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=767094",
-    "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
-    "summary": "Kotlin Toolchain 0.15 is a small but important update, allowing you to consume dependencies in the KAR format. Install Kotlin Toolchain Or try this prompt in your favorite agent: Create a new Kotlin M",
-    "aiSummary": "Kotlin Toolchain 0.15 버전이 새롭게 공개되었습니다. 이번 업데이트의 핵심은 Kotlin 2.5 버전에 대한 지원과 새롭게 도입된 KAR 형식의 의존성을 사용할 수 있게 된 점입니다. 사용자는 Kotlin Toolchain CLI를 통해 Android, iOS, desktop, web을 아우르는 Kotlin Multiplatform 애플리케이션을 보다 효율적으로 생성하고 관리할 수 있습니다. 최신 기능을 활용하려면 Kotlin Toolchain을 최신 버전으로 설치하여 이용할 수 있습니다.",
-    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
-    "category": "프로그래밍 언어",
-    "source": "Kotlin Blog",
-    "author": "Kirill Likhodedov",
-    "pubDate": "2026-12-14T16:18:54.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "Kotlin",
-      "Android"
-    ]
-  },
-  {
-    "id": "https://blog.jetbrains.com/?post_type=kotlin&p=767094",
-    "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
-    "summary": "Kotlin Toolchain 0.15 is a small but important update, allowing you to consume dependencies in the KAR format. Install Kotlin Toolchain Or try this prompt in your favorite agent: Create a new Kotlin M",
-    "aiSummary": "Kotlin Toolchain 0.15 버전이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 Kotlin 2.5 버전을 공식 지원하며, 새로운 배포 형식인 KAR 포맷의 의존성을 사용할 수 있게 된 점입니다. 사용자는 Kotlin Toolchain CLI를 통해 Android, iOS, desktop, web을 아우르는 Kotlin Multiplatform 애플리케이션을 더욱 효율적으로 개발할 수 있습니다. 최신 기능에 대한 자세한 정보는 공식 웹사이트를 통해 확인할 수 있습니다.",
-    "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
-    "category": "IDE & 개발 도구",
-    "source": "JetBrains Blog",
-    "author": "Kirill Likhodedov",
-    "pubDate": "2026-12-14T16:18:54.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "JetBrains",
-      "IDE"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/blog/innovation/auditing-ai-assisted-ev-lease-decisions",
-    "title": "Auditing AI-Assisted EV Lease Decisions with MongoDB",
-    "summary": "In the past few years, leasing has become the main way dealers sell electric vehicles. Cox Automotive data show the EV lease share rising from about 15% in 2022 to 67% by March 2025, well above the ro",
-    "aiSummary": "최근 전기차 리스 시장의 급격한 성장과 함께 리스 만기 도래에 따른 잔존 가치 하락 및 AI 기반 신용 평가의 불확실성이 금융권의 주요 리스크로 부상하고 있습니다. 이러한 상황에서 금융 기관은 대출 실행 당시의 판단 근거와 가정 내용을 명확히 입증해야 하는 책임이 커지고 있습니다.\n\n이 기사는 MongoDB를 활용하여 AI 기반의 의사결정 과정을 투명하게 관리하고 리스 자산의 잔존 가치를 실시간으로 추적하는 솔루션을 제시합니다. 제안된 솔루션은 각 대출 신청 건마다 입력 데이터, LLM 에이전트의 판단 단계, 사용된 정책 버전, 그리고 최종 결정 내용을 포함하는 결정 문서를 저장하여 사후 감사와 규제 대응을 지원합니다.\n\n특히 AI 모델의 판단력을 사후 검증하기 위해 저장된 데이터를 기반으로 기존 모델과 새로운 모델을 비교하는 재실행 기능을 제공합니다. 이를 통해 금융 기관은 모델 변경에 따른 승인율 변화를 파악하고 차별적 요소를 검토할 수 있습니다. 또한, 전기차의 실제 주행 거리, 배터리 상태 등 실시간 데이터를 바탕으로 잔존 가치를 재평가하여 예상 손실을 선제적으로 관리할 수 있습니다.\n\nMongoDB의 유연한 문서형 모델은 다양한 형태의 리스 계약 정보를 효율적으로 통합하고, 애그리게이션 프레임워크를 통해 별도의 분석 시스템으로 데이터를 이동시키지 않고도 즉각적인 데이터 처리 및 비교가 가능하게 합니다. 이러한 데이터 기반의 접근 방식은 복잡한 AI 의사결정을 객관적으로 기록하고, 급변하는 전기차 시장 환경 속에서 리스크 관리 및 규제 준수 역량을 강화하는 데 도움을 줍니다.",
-    "url": "https://www.mongodb.com/company/blog/innovation/auditing-ai-assisted-ev-lease-decisions",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-12-14T15:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-mcp-1-4-0",
-    "title": "Laravel MCP 1.4.0 Adds Database-Backed Agent Skills",
-    "summary": "Laravel MCP 1.4.0 serves agent skills from database records or object storage and lets tools and prompts return documents as embedded resources.\nThe post Laravel MCP 1.4.0 Adds Database-Backed Agent S",
-    "aiSummary": "Laravel MCP 1.4.0 버전이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 에이전트 스킬을 데이터베이스 레코드나 객체 스토리지에서 직접 가져와 제공할 수 있게 된 점입니다. 또한 도구와 프롬프트가 임베디드 리소스 형태로 문서를 반환할 수 있도록 기능이 확장되었습니다. 이를 통해 Laravel 기반의 MCP 환경에서 더욱 유연하고 체계적인 에이전트 관리가 가능해집니다.",
-    "url": "https://laravel-news.com/laravel-mcp-1-4-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Yannick Lyn Fatt",
-    "pubDate": "2026-12-14T14:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-    "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
-    "summary": "At a glance\nPyl.Tech saw an estimated 6% of project margin protected in the first three weeks, by catching budget drift and scope creep early.\nThe director of engineering saved about 8 hours a week on",
-    "aiSummary": "Pyl.Tech는 Gemini agent를 도입하여 프로젝트 관리 및 거버넌스 과정을 자동화함으로써 운영 효율성을 크게 향상했습니다. 이 회사는 HubSpot, Jira, BigQuery, Google Workspace를 비롯한 20개 이상의 데이터 소스를 Gemini agent와 연결하였으며, 기존에 운영하던 MCP 서버를 활용해 추가적인 백엔드 코드 개발 없이 시스템을 통합했습니다.\n\nGemini agent는 프로젝트 착수 단계부터 마일스톤 관리, 청구서 작성 및 프로젝트 종료에 이르는 전 과정을 지원합니다. 매주 프로젝트 진행 상황을 점검하여 예산 이탈이나 마진 축소 위험이 감지될 경우 관리자에게 즉시 알림을 제공하며, 이를 통해 Pyl.Tech는 도입 3주 만에 프로젝트 마진의 약 6퍼센트를 보호하는 성과를 거두었습니다. 또한 엔지니어링 이사가 수동으로 수행하던 반복 업무를 자동화하여 주당 약 8시간의 업무 시간을 절감했습니다.\n\n데이터 신뢰성과 보안을 위해 Pyl.Tech는 세 가지 핵심 원칙을 수립했습니다. 첫째, Gemini agent는 직접적인 재무 계산을 수행하지 않으며, BigQuery의 공식과 별도의 Python 스크립트를 사용하여 정확성을 보장합니다. 둘째, 권한 관리를 통해 실무 팀과 관리자가 확인하는 정보의 범위를 분리하였습니다. 셋째, 모든 주요 청구 및 결제 과정에는 반드시 담당자의 최종 승인 단계를 거치도록 설계하여 인적 책임을 유지했습니다.\n\n이러한 성공 사례는 기업이 기존 시스템을 그대로 활용하면서도 MCP와 재사용 가능한 기술 패키지를 통해 복잡한 관리 업무를 자동화할 수 있음을 보여줍니다. Pyl.Tech는 향후 프로젝트 범위 변경이나 거래 마감 등 더 넓은 영역으로 Gemini agent의 활용 범위를 확장해 나갈 계획입니다.",
-    "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Samer El Housseini"
-      ],
-      "title": [
-        "Senior Software engineer"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-14T14:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
-    "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
-    "summary": "When a human analyst opens a dashboard that’s running with a 30-second cache and spots a stale number, it can be a minor annoyance. But experience or intuition usually clocks the mismatch, and they ju",
-    "aiSummary": "자율형 AI 에이전트가 실시간 운영 데이터를 처리할 때 발생하는 가장 큰 문제는 데이터 지연으로 인해 잘못된 판단을 내리는 것입니다. 사람이 대시보드를 볼 때는 오류를 인지하고 새로고침을 할 수 있지만, 자동화된 에이전트는 지연된 데이터를 기반으로 잘못된 결론을 도출하고 이를 다음 단계의 의사결정에 그대로 반영하여 큰 실수를 범하게 됩니다. 특히 모터스포츠의 실시간 코칭이나 금융, 의료와 같은 정밀한 분야에서는 이러한 데이터 신선도와 처리 속도의 불균형이 치명적인 결과를 초래합니다.\n\n구글은 이러한 문제를 해결하기 위해 Knowledge Catalog, BigQuery, AlloyDB for PostgreSQL, Gemini를 결합한 에이전트 데이터 클라우드 아키텍처를 제시합니다. 기존의 방식은 고정된 캐시를 사용하거나 매번 새로운 SQL을 생성해야 하는 비효율성을 안고 있었으나, 이 통합 시스템은 데이터의 성격에 맞춰 지능적으로 대응합니다. 즉, 거의 변하지 않는 과거 데이터는 신속하게 조회하고, 실시간으로 변하는 최신 데이터는 즉각 반영함으로써 속도와 정확성을 동시에 확보합니다.\n\n이 과정에서 Knowledge Catalog는 데이터의 의미와 맥락을 제공하여 에이전트가 모호한 데이터 해석을 하지 않도록 돕습니다. 또한 AlloyDB for PostgreSQL은 밀리초 단위의 빠른 운영 및 벡터 검색을 지원하며, BigQuery는 방대한 과거 기록을 처리하고 제로 ETL 방식을 통해 실시간 데이터와 즉시 연동됩니다. 이처럼 데이터 거버넌스, 운영 속도, 분석 규모라는 세 가지 요소를 통합 시스템 내에서 관리하는 것이 자율형 에이전트의 신뢰성을 보장하는 핵심입니다.\n\n기업은 단순히 기술적인 속도만을 추구할 것이 아니라, 데이터를 파티셔닝하여 효율적인 조회를 돕고 비즈니스 용어의 일관성을 확보하는 등 체계적인 기반을 먼저 다져야 합니다. 결과적으로 자율형 AI가 실전에서 제대로 작동하려면 신뢰할 수 있는 데이터 위에서만 추론이 이루어지도록 설계해야 하며, 이는 AI가 챗봇 단계를 넘어 실질적인 업무를 수행하는 디지털 동료로 진화하는 데 필수적인 선결 과제입니다.",
-    "url": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "John Abel"
-      ],
-      "title": [
-        "Managing Director, Specialized Software, Office of the CTO"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-14T13:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "tag:blog.golang.org,2013:blog.golang.org/llm-era",
-    "title": "Go Contributions in the LLM Era",
-    "summary": "The Go Blog\nGo Contributions in the LLM Era\nSometime in early 2026, publicly available generative AI systems became much more capable of producing working code. Over the course of this year, these sys",
-    "aiSummary": "LLM의 발전으로 인해 오픈소스 프로젝트인 Go에 기여하려는 시도가 급증하고 있으며, 이로 인해 메인테이너들의 업무 부담이 크게 가중되고 있습니다. 특히 LLM을 활용한 기여는 프로젝트에 대한 이해도 없이 생성되는 경우가 많아 기여 성공률이 급감하고 있으며, 프로젝트의 아키텍처와 장기적인 유지보수성을 저해하는 요소로 작용하고 있습니다.\n\nGo 프로젝트 팀은 보안, 금융, 인프라 등 높은 품질과 신뢰성이 요구되는 분야에 활용되는 언어의 특성을 고려하여 인간에 의한 엄격한 코드 리뷰가 필수적이라고 강조합니다. 코드 생성 자체보다 해당 변경 사항이 왜 필요한지에 대한 판단과 설계 철학을 이해하는 과정이 중요하며, 이는 소프트웨어의 장기적인 안정성을 유지하는 핵심 요소입니다.\n\n이러한 상황에 대응하기 위해 Go 프로젝트는 새로운 기여 정책을 수립하였습니다. 모든 기여자는 코드를 제출하기 전 직접 검토를 마쳐야 하며, 자신의 코드와 변경 사항에 대해 완벽하게 설명할 수 있어야 합니다. AI를 공동 저자로 표기하는 것은 금지되며, 오직 사람만이 기여에 대한 책임을 집니다. \n\n또한 버그 리포트와 CL 설명에는 실질적인 영향력과 중요성에 대한 명확한 근거가 포함되어야 합니다. 만약 이러한 기대치에 미치지 못하는 기여는 메인테이너에 의해 검토 없이 거절될 수 있으며, 반복적인 정책 위반 시 기여가 금지될 수 있습니다. Go 프로젝트 팀은 AI 도구를 활용하는 것은 장려하지만, 기여자가 스스로 책임감을 가지고 코드를 검토하고 이해하는 인간 중심의 엔지니어링 문화를 지속하고자 합니다.",
-    "url": "https://go.dev/blog/llm-era",
-    "category": "프로그래밍 언어",
-    "source": "The Go Blog",
-    "author": "The Go team",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "Go"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pgbreaker-010-released-3488/",
-    "title": "pgbreaker 0.1.0 released\n",
-    "summary": "pgbreaker 0.1.0, a lock-free C99 SQL circuit breaker and concurrency/QPS limiter for PostgreSQL 14-18, is now available under the PostgreSQL License.\npgbreaker is a pure C99 + PGXS extension with zero",
-    "aiSummary": "PostgreSQL 14에서 18 버전을 지원하는 lock-free 방식의 C99 SQL 서킷 브레이커이자 동시성 및 QPS 제한 도구인 pgbreaker 0.1.0이 공개되었습니다. 이 확장은 외부 의존성 없이 순수 C99와 PGXS로 구현되었으며, query_id와 db_oid, role_oid를 기준으로 쿼리 실패를 빠르게 처리하고 동시성 제한 및 GCRA 방식의 트래픽 조절 기능을 제공합니다.\n\n주요 특징으로는 pgbreaker.trip을 이용한 실시간 서킷 브레이킹과 pgbreaker.set_rule을 통한 멱등성 규칙 설정이 가능합니다. 성능 면에서는 고정된 공유 메모리를 활용한 lock-free 방식의 핫 패스 구조를 채택했으며, 64비트 CAS 동시성 제한기를 사용하여 오버헤드를 최소화했습니다.\n\n또한, 별도의 백그라운드 워커나 카탈로그 기록 없이 노드 로컬 방식의 파일 저장을 지원하여 읽기 전용 핫 스탠바이 환경에서도 제어가 가능합니다. 슈퍼유저, 병렬 워커, EXPLAIN 실행, 중첩 쿼리 등에 대한 예외 처리를 포함하며, 과도한 로그 기록을 방지하는 기능도 갖추고 있습니다. 해당 도구는 PostgreSQL License로 배포되며 GitHub, PGXN, 그리고 전용 패키지를 통해 이용할 수 있습니다.",
-    "url": "https://www.postgresql.org/about/news/pgbreaker-010-released-3488/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/check_pgbackrest-25-has-been-released-3489/",
-    "title": "check_pgbackrest 2.5 has been released\n",
-    "summary": "Mons, Belgium, December 14, 2026\ncheck_pgbackrest is a monitoring plugin for\npgBackRest backups. It follows the conventions of\nthe Nagios plugins, so that it can be used with Nagios and the systems ab",
-    "aiSummary": "pgBackRest 백업 모니터링 플러그인인 check_pgbackrest 2.5 버전이 출시되었습니다. 이 도구는 Nagios와 호환되는 방식으로 백업 보존 상태와 WAL 세그먼트의 일관성을 모니터링하며 결과를 JSON 또는 사람이 읽을 수 있는 형태로 제공합니다.\n\n이번 업데이트의 주요 기능은 다음과 같습니다. --orphans 옵션이 추가되어 pgBackRest 저장소에서 제거되어야 할 불필요한 백업 디렉토리나 오래된 WAL 아카이브를 식별하고 경고합니다. 백업 진행 중에는 상태 값을 변경하지 않고 진행률을 백분율로 표시하며, 최신 백업의 시간과 용량, 저장소 사용량에 대한 새로운 성능 데이터를 제공합니다. 또한 여러 인스턴스가 동일한 저장소에 아카이브할 때 발생하는 타임라인 분기 현상을 사전에 감지합니다.\n\n업그레이드시 주의할 점도 있습니다. 이번 버전은 pgBackRest 2.55.0 이상 버전만을 지원합니다. pgBackRest 명령이 실패할 경우 서비스는 UNKNOWN 상태와 함께 해당 오류 메시지를 출력하도록 변경되었습니다. 보존 서비스의 경고 메시지에 원인이 된 옵션이 명시되도록 수정되었으므로 기존 모니터링 규칙을 사용하는 경우 설정 조정이 필요합니다. 이 밖에도 다양한 버그 수정이 포함되었으며 전체 변경 사항은 프로젝트 깃허브 저장소에서 확인할 수 있습니다.",
-    "url": "https://www.postgresql.org/about/news/check_pgbackrest-25-has-been-released-3489/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pg_rowbranch-012-git-style-branches-for-table-rows-in-postgresql-18-3487/",
-    "title": "pg_rowbranch 0.1.2: git-style branches for table rows in PostgreSQL 18\n",
-    "summary": "pg_rowbranch 0.1.2, a PostgreSQL 18 extension that keeps git-style branches of table rows inside the database, is now available on PGXN.\nAn enabled table keeps its name and its existing rows, and the ",
-    "aiSummary": "PostgreSQL 18을 위한 확장 프로그램인 pg_rowbranch 0.1.2가 PGXN을 통해 공개되었습니다. 이 도구는 데이터베이스 내의 테이블 행에 대해 git 방식의 브랜치 기능을 제공하여 개발자가 실데이터를 직접 수정하면서도 안전하게 변경 사항을 관리할 수 있도록 돕습니다.\n\n사용자는 특정 테이블을 활성화한 뒤 브랜치를 생성하고 전환할 수 있으며, 이후 수행되는 SELECT, INSERT, UPDATE, DELETE 작업은 현재 설정된 브랜치 환경에 따라 독립적으로 처리됩니다. 데이터 복제 없이 브랜치를 생성하므로 저장 공간 효율이 높고 시스템 부하가 적습니다.\n\n변경 사항 확인을 위한 diff 기능과 상위 브랜치로 변경 내용을 통합하는 merge 기능을 지원합니다. 특히 병합 과정에서 데이터 충돌이 발생할 경우 이를 거부하고 rowbranch.conflicts를 통해 충돌 목록을 확인할 수 있는 안전장치도 마련되어 있습니다. 해당 확장은 shared_preload_libraries를 통해 로드하며 PostgreSQL 라이선스로 배포됩니다.",
-    "url": "https://www.postgresql.org/about/news/pg_rowbranch-012-git-style-branches-for-table-rows-in-postgresql-18-3487/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pgday-boston-2027-call-for-papers-is-open-3484/",
-    "title": "PGDay Boston 2027 Call for Papers is open\n",
-    "summary": "We're looking for talks on any PostgreSQL topic: real-world deployments, performance and tuning, operations, development, extensions, tooling, and what's new in PostgreSQL 19. First-time speakers are ",
-    "aiSummary": "PostgreSQL 관련 기술 컨퍼런스인 PGDay Boston 2027이 발표자를 모집합니다. 이번 행사에서는 PostgreSQL 실무 적용 사례, 성능 최적화, 운영, 개발, 확장 기능, 도구 등 다양한 주제를 다루며 PostgreSQL 19의 새로운 기능에 대한 발표도 환영합니다. 초보 발표자도 적극적으로 참여할 수 있습니다.\n\n발표 제안서 제출 기한은 2027년 1월 15일까지이며, 공식 웹사이트를 통해 신청할 수 있습니다. 선정된 모든 발표는 영상으로 녹화됩니다.\n\n행사는 2027년 4월 10일 토요일, 미국 매사추세츠주 메드포드에 위치한 Tufts University 내 Joyce Cummings Center에서 개최됩니다. 본 행사는 United States PostgreSQL Association인 PgUS가 주최하며 PostgreSQL Community Event Guidelines에 따라 운영됩니다.",
-    "url": "https://www.postgresql.org/about/news/pgday-boston-2027-call-for-papers-is-open-3484/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.elastic.co/blog/observability-for-SIEM",
-    "title": "A quiet SIEM isn't a healthy SIEM: See what’s missing with Elastic",
-    "summary": "Monitor the SIEM itself: give the SOC visibility into its own pipeline with SLOs, error budgets, and burn-rate alerts to catch blind spots within minutes — using the Elastic Agents you've already depl",
-    "aiSummary": "Elastic은 자사 SIEM 솔루션을 통해 SOC가 보안 파이프라인의 상태를 직접 모니터링할 수 있는 가시성을 제공합니다.\n\n기존에 배포된 Elastic Agent를 활용하여 SLO, 에러 예산, 버른 레이트 알림을 설정함으로써 보안 관제 시스템의 사각지대를 수분 이내에 즉각적으로 탐지할 수 있습니다.\n\n특히 인터넷 연결이 차단된 폐쇄망이나 불안정한 네트워크 환경에서도 동일한 모니터링 기능을 안정적으로 수행할 수 있는 것이 핵심입니다.",
-    "url": "https://www.elastic.co/blog/observability-for-SIEM",
-    "category": "데이터베이스",
-    "source": "Elastic Blog",
-    "author": "Sean Placchetti",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "ElasticSearch",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "deepseek-2026-12-14",
-    "title": "DeepSeek Update: DeepSeek-V4.1-Flash-1214 Update",
-    "summary": "DeepSeek V4.1 Flash was jointly trained on NVIDIA and Ascend 950DT GPUs and has been updated to the latest version DeepSeek-V4.1-Flash-1214. The new model is now live across Web, App &amp; API. The AP",
-    "aiSummary": "DeepSeek-V4.1-Flash 모델이 12월 14일 자 업데이트를 통해 DeepSeek-V4.1-Flash-1214 버전으로 새롭게 공개되었습니다.\n\n이번 모델은 NVIDIA 및 Ascend 950DT GPU를 공동 활용하여 학습되었으며 현재 웹과 앱 그리고 API를 통해 즉시 이용할 수 있습니다.\n\nAPI 호출 방식과 이용 가격은 이전과 동일하게 유지되므로 기존의 deepseek-flash 식별자를 그대로 사용하여 최신 모델에 접근할 수 있습니다.",
-    "url": "https://api-docs.deepseek.com/updates#date-2026-12-14",
-    "category": "인공지능",
-    "source": "DeepSeek",
-    "author": "DeepSeek AI",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "DeepSeek",
-      "LLM",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates/",
-    "title": "Training Java: Ahead of Time Updates from Project Leyden",
-    "summary": "(Recorded at JavaOne 2026 (https://dev.java/community/javaone-2026/) - for more, check our JavaOne 2026 playlist (https://www.youtube.com/playlist?list=PLX8CzqL3ArzUMVSzm-z_-if8BIB55EGl4).)\n\t\t\tProject",
-    "aiSummary": "Project Leyden은 Java 애플리케이션의 시작 속도를 높이고 예열 시간을 단축하여 최적의 성능에 더 빠르게 도달하도록 설계된 프로젝트입니다. 이 프로젝트는 성능 향상을 위해 수행해야 할 작업을 사전에 처리하는 방식을 채택하고 있습니다.\n\nJDK 25부터는 클래스 로딩, 링킹, 그리고 메서드 프로파일링 작업을 학습 실행 과정을 통해 주요 경로에서 제거하였습니다. 현재 Leyden 팀은 이와 같은 사전 처리 범위를 확장하여 JIT 컴파일까지 사전에 수행하는 기술을 개발하고 있습니다. 향후 Project Leyden은 애플리케이션의 성능 최적화를 더욱 고도화하기 위한 새로운 기능들을 지속적으로 선보일 예정입니다.",
-    "url": "https://inside.java/2026/12/14/training-java-ahead-of-time-updates/",
-    "category": "프로그래밍 언어",
-    "source": "Inside Java",
-    "author": "Dan Heidinga",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T10:52:04.594Z",
-    "tags": [
-      "Java"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/introducing-pgassistant-41-and-the-first-release-of-pgassistant-auto-tune-3470/",
-    "title": "Introducing pgAssistant 4.1 and the first release of pgAssistant Auto-Tune\n",
-    "summary": "Both releases support the same goal: helping teams build a continuous PostgreSQL improvement process, from identifying issues to implementing changes and measuring the results.\npgAssistant 4.1: Cleare",
-    "aiSummary": "pgAssistant 4.1 버전이 출시되어 데이터베이스 관리의 효율성과 가독성을 대폭 개선했습니다. 이번 업데이트를 통해 대시보드와 어드바이저 인터페이스가 더욱 직관적으로 개편되었으며, 다크 모드 지원과 함께 데이터베이스 문제 해결을 위한 우선순위 파악 및 변경 사항 이력 추적 기능이 강화되었습니다. 특히 Index Advisor는 B-tree 인덱스에 대한 최적화 제안을 통해 성능 향상을 돕습니다.\n\n함께 공개된 pgAssistant Auto-Tune은 데이터베이스 최적화 작업을 자동화하는 신규 솔루션입니다. 사용자가 설정한 정책에 따라 인덱스 작업, VACUUM, ANALYZE 등의 권장 사항을 단일 데이터베이스 또는 다수 환경에서 자동으로 실행할 수 있습니다. 시스템 안정성을 위해 SQL 미리 보기 기능을 지원하며, 작업 제한 및 타임아웃 설정을 통해 안전한 제어가 가능합니다.\n\n이 두 가지 구성 요소는 데이터베이스의 관측부터 진단, 계획, 실행, 결과 측정으로 이어지는 지속적인 개선 프로세스를 지원합니다. 모든 분석 과정은 결정론적 방식을 기반으로 하며, 사용자는 필요에 따라 AI 지원 기능을 선택적으로 활용하여 데이터베이스 운영 체계를 최적화할 수 있습니다.",
-    "url": "https://www.postgresql.org/about/news/introducing-pgassistant-41-and-the-first-release-of-pgassistant-auto-tune-3470/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T10:52:04.594Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/postgres-19-support-added-to-pglifecycle-pgfmt-libpgfmt-libpgdump-postgres-lsp-and-tree-sitter-postgres-3469/",
-    "title": "Postgres 19 support added to pglifecycle, pgfmt, libpgfmt, libpgdump, postgres-lsp, and tree-sitter-postgres\n",
-    "summary": "I am pleased to announce updates to six of my PostgreSQL related projects. These include the first stable release of the pglifecycle Rust rewrite, streaming archive support in libpgdump, and improveme",
-    "aiSummary": "PostgreSQL 관련 6개 프로젝트인 pglifecycle, pgfmt, libpgfmt, libpgdump, postgres-lsp, tree-sitter-postgres가 최신 버전으로 업데이트되었습니다. 이번 업데이트의 핵심은 모든 프로젝트에 대한 PostgreSQL 19 지원이 추가되었다는 점입니다.\n\npglifecycle 2.1.0 버전은 Rust 재작성 이후 안정성을 강화했습니다. 기존 1.x 버전과의 호환성을 개선하여 아카이브 비교 시 정확한 배포 계획을 생성하며, 역할 관리, 파티셔닝 테이블, CSV 데이터 복구 등 다양한 기능을 보완하였습니다.\n\nlibpgdump 3.0 버전에는 스트리밍 아카이브 지원이 추가되었습니다. 메모리 효율성을 크게 개선하여 전체 데이터를 메모리에 올리지 않고도 대용량 아카이브를 처리할 수 있게 되었으며, 파이프를 통한 입출력 기능이 강화되었습니다.\n\npgfmt 2.3.6과 libpgfmt 1.5.5는 SQL 포맷팅 시 발생할 수 있는 구문 누락이나 의미 변형 문제를 해결하였습니다. 특히 조인 구조 유지와 캐스트 연산자 처리 등이 정교해졌으며, 원본 파일 보호를 위한 임시 파일 방식의 쓰기 기능이 도입되었습니다.\n\npostgres-lsp 1.3.3 버전은 문서 편집 시 발생하는 충돌 문제를 해결하고 CRLF 및 비 ASCII 텍스트 처리를 개선하였습니다. 포맷팅 오류 발생 시 사용자에게 명확한 피드백을 제공하도록 변경되었습니다.\n\ntree-sitter-postgres 19.0.0 버전은 PostgreSQL 19.0 문법을 완벽히 지원하며 문서화된 모든 구문을 성공적으로 파싱합니다. 또한 비 ASCII 식별자 파싱 오류를 수정하여 전반적인 파서 신뢰도를 높였습니다.",
-    "url": "https://www.postgresql.org/about/news/postgres-19-support-added-to-pglifecycle-pgfmt-libpgfmt-libpgdump-postgres-lsp-and-tree-sitter-postgres-3469/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-14T00:00:00.000Z",
-    "fetchedAt": "2026-12-14T10:52:04.594Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-    "title": "Decision models in GitHub Copilot",
-    "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.\nThe post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
-    "aiSummary": "GitHub Copilot SDK 및 모든 클라이언트 환경에서 Decision models를 프로그래밍 방식으로 활용할 수 있는 기능이 퍼블릭 프리뷰로 공개되었습니다. 이제 개발자는 GitHub Copilot 생태계 내에서 의사 결정 모델을 직접 연동하여 더욱 효율적인 개발 환경을 구축할 수 있습니다. 해당 기능은 GitHub Copilot의 확장성을 높이고 사용자에게 유연한 통합 개발 경험을 제공합니다.",
-    "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-12T20:14:56.000Z",
-    "fetchedAt": "2026-12-13T06:00:07.169Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/1237979735/1.5.30",
-    "title": "1.5.30",
-    "summary": "Added automatic fallback to the CLI's bundled Python runtime on Linux, macOS, and Windows for local MCP servers in official first-party Marketplace plugins and organization-managed plugins when no usa",
-    "aiSummary": "이번 업데이트는 MCP 서버 운영, 보안 강화, 그리고 사용자 편의성 개선을 중심으로 진행되었습니다.\n\n우선 MCP 서버의 로컬 실행 환경을 개선하여 PATH에 python3이나 관련 인터프리터가 없을 경우 CLI 번들 런타임을 자동으로 사용하도록 변경하였습니다. 또한 Context 윈도우 표시 방식을 토큰 개수에서 백분율로 변경하고, 사용량 표시 기능을 실시간으로 업데이트하여 가독성을 높였습니다. Google Cloud 관련 설정은 기본적으로 최신 모델 카탈로그를 가져오도록 변경하였으며, HTTP 요청의 User-Agent 헤더 명칭을 수정하였습니다.\n\n보안 측면에서는 POSIX 셸의 명령어 실행 권한을 보다 엄격하게 제한하여 실행 환경 변수를 조작하는 명령어를 차단하도록 개선하였습니다. 브라우저 MCP와 기업용 URL 정책 보안을 강화하여 Chrome DevTools 및 각종 브라우저 자동화 도구에서의 무단 접근을 방지하고, URL 유효성 검사를 통해 부적절한 스키마나 메타문자가 포함된 입력을 거부하도록 했습니다.\n\n그 외에도 다수의 오류 수정이 이루어졌습니다. 설정 파일 내 홈 디렉터리 경로 인식 오류와 내장 스킬의 토큰 제한 반영 문제를 해결하였습니다. 또한 Jujutsu 리포지토리 루트 감지 기능 복구, 대화 전환 시 알림 표시 위치 조정, 그리고 /resume 명령어와 관련된 로컬 스토리지 오류를 개선하였습니다. 특히 원격 제어 및 브라우저 연동 환경에서 세션 전환 시 발생하는 인증 정보 캐싱 문제와 연결 끊김 시 데이터 손실 문제를 해결하여 안정성을 높였습니다. \n\n추가로 voice 기능 사용 시 스트림 타임아웃 문제를 개선하였고, custom 모델 설정 시 발생하는 다양한 동작 오류를 수정하였으며, 시스템 서비스 등록 시 경로 문자열 이스케이프 처리를 강화하여 전반적인 시스템 운영의 안전성을 확보하였습니다.",
-    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.30",
-    "category": "IDE & 개발 도구",
-    "source": "Antigravity CLI",
-    "author": "haofan",
-    "pubDate": "2026-12-12T08:02:16.000Z",
-    "fetchedAt": "2026-12-13T06:00:07.169Z",
-    "tags": [
-      "Antigravity",
-      "CLI",
-      "AI"
     ]
   }
 ]
