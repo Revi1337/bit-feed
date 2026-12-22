@@ -1,5 +1,101 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
+    "title": "Email notification fixes on github.com",
+    "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting.\nThe post Email notification fixes on github.com ap",
+    "aiSummary": "GitHub는 github.com에서 발생하던 이메일 알림 관련 문제들을 해결했습니다. 이번 수정 사항에는 이메일 헤더 업데이트와 Pull Request pushes 설정과 관련된 오류 수정이 포함되어 있습니다. 이를 통해 사용자는 보다 정확하고 안정적인 알림 서비스를 경험할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-21T22:29:48.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+    "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+    "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot.\nThe post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appear",
+    "aiSummary": "Anthropic의 최신 AI 모델인 Claude Opus 5.6과 Claude Sonnet 5.6이 GitHub Copilot에 공식적으로 도입되었습니다. 이제 개발자들은 GitHub Copilot 환경 내에서 Anthropic의 고성능 모델들을 활용하여 더욱 효율적인 코딩 작업을 수행할 수 있습니다. 이번 업데이트를 통해 GitHub Copilot 사용자는 필요에 따라 모델을 선택하여 프로젝트에 적용할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-21T22:00:36.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+    "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+    "summary": "Kubernetes has always been rather strict when it comes to backwards compatibility.\nYou can read about it in the version skew policy\nor in the deprecation policy.\nOn the one hand, this strong guarantee",
+    "aiSummary": "Kubernetes v1.38 릴리스를 통해 kubectl user preferences인 kuberc 기능이 정식으로 안정화되었습니다. 그동안 하위 호환성을 엄격하게 유지해야 했던 kubectl의 제약 사항을 극복하고, 개별 사용자가 기존 스크립트에 영향을 주지 않으면서 안전하고 효율적으로 환경을 설정할 수 있게 되었습니다.\n\nkuberc의 주요 기능은 크게 세 가지로 분류됩니다. 첫째는 Aliases로, 자주 사용하는 명령어에 대한 단축어 생성 및 옵션 설정을 지원합니다. 둘째는 Defaults 기능으로, 특정 명령어 실행 시 자동으로 적용될 기본 플래그 값을 지정할 수 있습니다. 예를 들어 apply 명령어에 server-side 옵션을, delete 명령어에 interactive 옵션을 기본값으로 설정하여 사용자 실수를 방지할 수 있습니다.\n\n셋째는 Credential Plugin Policy로, 인증에 사용되는 바이너리 실행 권한을 제어합니다. AllowAll, DenyAll, Allowlist 세 가지 정책을 통해 사용자는 보안 요구 사항에 맞춰 외부 실행 파일을 제한할 수 있습니다.\n\n설정 파일은 기본적으로 ~/.kube/kuberc 경로에 생성되며, kubectl kuberc 명령어를 통해 직접 파일을 편집하거나 조회 및 설정값을 변경할 수 있습니다. 또한 상세한 디버깅이 필요할 경우 -v=5 옵션을 사용하여 설정과 관련된 동작을 확인할 수 있습니다. 이번 기능의 정식 도입은 사용자가 자신의 작업 환경을 더욱 유연하게 최적화할 수 있는 계기가 될 것입니다.",
+    "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-21T18:30:00.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+    "title": "Issue timeline preview on by default and draft issue status",
+    "summary": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…",
+    "aiSummary": "GitHub은 모든 플랜의 사용자를 대상으로 Issue timeline 미리보기 기능을 기본적으로 활성화합니다. 해당 기능은 향후 일주일 동안 순차적으로 전체 사용자에게 적용될 예정입니다.\n\n이 기능은 GitHub의 이슈 페이지에서 더 많은 댓글과 주요 업데이트를 효율적으로 불러와 사용자 경험을 개선합니다. 또한 새롭게 추가된 Draft issue status를 통해 작업 중인 이슈를 임시 상태로 관리할 수 있게 되어 프로젝트 진행 과정을 보다 체계적으로 추적할 수 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-21T18:07:50.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+    "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+    "summary": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead.\nAs with all Cloud CISO Perspect",
+    "aiSummary": "2026년은 사이버 보안 분야에서 공격자와 방어자 모두가 에이전트 기반의 자동화 기술을 도입하며 기계적인 속도로 공방이 이루어지는 시대가 되었음을 확인한 해입니다. Google Cloud의 CISO인 Chris Betz는 이러한 변화 속에서 보안 리더들이 반드시 주목해야 할 세 가지 핵심 교훈을 제시합니다.\n\n첫째, 보안의 기본 원칙을 더욱 철저히 준수해야 합니다. 공격자들이 기계적인 속도로 시스템을 타격함에 따라 공격 표면 최소화, 피싱 방지용 다중 인증 도입, 자산 가시성 확보, 그리고 신뢰할 수 있는 원격 측정 데이터 구축과 같은 보안의 기초가 그 어느 때보다 중요해졌습니다.\n\n둘째, 기술 부채를 적극적으로 해결해야 합니다. 오래된 자격 증명과 접근 권한을 정리하고, 소프트웨어 취약점을 영향 범위에 따라 우선순위를 정해 제거하며, 양자 내성 암호 전환에 대비해 암호화 기술 부채를 점진적으로 해소해야 합니다. 특히 LLM을 통해 기존 코드의 취약점이 쉽게 드러나고 있는 상황에서 레거시 시스템의 현대화는 필수적입니다.\n\n셋째, 방어 체계의 속도를 획기적으로 높여야 합니다. 기존의 수동적인 보안 검토나 티켓 기반의 대응 방식으로는 기계 속도의 공격을 막을 수 없습니다. 따라서 개발 수명 주기 전반에 검증된 자동화 파이프라인을 도입하고, 보안 운영의 중심을 단순 경보 확인에서 위험 관리 및 정책 수립으로 전환하며, 엔지니어링 조직과 경영진 간의 거버넌스를 가속화해야 합니다.\n\n결론적으로 2026년은 방어자가 수년간 수행해야 할 보안 현대화 과정을 단 몇 달 만에 압축해야 하는 도전적인 시기였습니다. 2027년에는 에이전트가 핵심 비즈니스 워크플로우에 본격적으로 통합될 예정이므로, 보안 리더들은 이러한 기본기 강화와 자동화된 방어 전략을 통해 조직의 회복 탄력성을 확보해야 합니다.",
+    "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+    "category": "클라우드 & 인프라",
+    "source": "Google Cloud Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "Chris Betz"
+      ],
+      "title": [
+        "CISO, Google Cloud"
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-21T17:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "GCP",
+      "Cloud"
+    ]
+  },
+  {
     "id": "https://www.mongodb.com/company/blog/innovation/agentic-smart-payment-routing-part-ii-card-routing-cascading-failover",
     "title": "Agentic Smart Payment Routing With MongoDB / Part II: Card Routing and Cascading Failover",
     "summary": "Sure, making an online payment tends to look like a very simple process to the customer. They click a checkout button in their cart and, assuming their method of payment has funds, everything goes thr",
@@ -127,6 +223,92 @@
       "NestJS",
       "Node.js",
       "TS"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/nspm-19-requirements-and-deadlines",
+    "title": "NSPM-19 readiness: Requirements, deadlines, and next steps",
+    "summary": "On December 11, the White House issued National Security Presidential Memorandum 19 (NSPM-19), Strengthening American Cybersecurity in the Era of Super Intelligence. Learn about the memo's requirement",
+    "aiSummary": "백악관은 12월 11일 초지능 시대의 미국 사이버 보안 강화를 골자로 하는 국가 안보 대통령 각서인 NSPM-19를 발표했습니다. 해당 각서는 국가 안보와 직결된 인공지능 시스템의 안전성을 확보하고 잠재적인 사이버 위협에 대응하기 위한 구체적인 지침을 담고 있습니다.\n\n주요 내용에는 인공지능 모델 개발 및 배포 과정에서 준수해야 할 필수적인 보안 요구 사항과 각 기관이 이행해야 할 정책적 의무가 포함되어 있습니다. 또한 각 항목별로 정해진 기한 내에 관련 조치를 완료해야 하며 향후 지속적인 모니터링과 기술 검증 절차를 거쳐야 합니다. 관련 조직은 이번 NSPM-19 지침을 바탕으로 내부 보안 체계를 재정비하고 실질적인 대응 방안을 마련해야 합니다.",
+    "url": "https://www.elastic.co/blog/nspm-19-requirements-and-deadlines",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Chris Townsend,John Harmon",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://firebase.blog/posts/2026/12/auth-triggers-2nd-gen-functions",
+    "title": "Firebase Authentication triggers for 2nd gen Cloud Functions",
+    "summary": "Build and migrate Firebase Auth 2nd gen triggers with onUserCreated and onUserDeleted in Cloud Functions (Node.js and Python) on Eventarc and Cloud Run.",
+    "aiSummary": "Firebase Authentication에서 2nd gen Cloud Functions 트리거를 활용할 수 있게 되었습니다.\n\n이제 Node.js 및 Python 환경의 Cloud Functions에서 onUserCreated와 onUserDeleted 함수를 통해 사용자 생성 및 삭제 이벤트를 처리할 수 있습니다. \n\n이번 업데이트는 Eventarc와 Cloud Run을 기반으로 하며, 이를 통해 기존 Firebase Auth 트리거를 2nd gen으로 원활하게 구축하거나 마이그레이션할 수 있습니다.",
+    "url": "https://firebase.blog/posts/2026/12/auth-triggers-2nd-gen-functions",
+    "category": "데이터베이스",
+    "source": "Firebase Blog",
+    "author": "Firebase Blog",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "Firebase",
+      "NoSQL",
+      "BaaS"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "aiSummary": "OpenAI가 취약점 연구와 바이너리 역공학에 특화된 최신 사이버 보안 모델인 GPT-6.2 Cyber를 공개했습니다. 해당 모델은 보안 분야에 최적화된 성능을 제공하며 현재 Daybreak Red를 통해 초기 액세스 형태로 이용할 수 있습니다. 이번 모델 도입은 사이버 보안과 관련된 정밀한 분석 작업을 지원하기 위한 목적으로 개발되었습니다.",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://www.anthropic.com/news/policy",
+    "title": "Policy",
+    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry ClaudeNewsPolicy(function(){try{var p=new URLSearchParams(location.search);if(![\"sort\",\"view\",\"group\",\"category\",\"team\"].some(function(k){re",
+    "aiSummary": "Anthropic은 자사의 AI 모델인 Claude의 안전성을 확보하고 책임감 있는 기술 발전을 도모하기 위해 다양한 정책적 노력을 기울이고 있습니다. 우선 Claude의 학습 방향과 행동 지침을 규정한 헌법을 업데이트하였으며, AI 모델의 고도화 과정에서 발생할 수 있는 위험을 제어하기 위해 연구 기간을 14일간 제한하는 등의 시도를 진행했습니다.\n\n기술 평가 분야에서는 비영리 단체인 METR에 자사 시스템에 대한 내부 수준의 접근 권한을 부여하고 Hugging Face 등 외부 기관들과 협력하여 모델의 안전성을 객관적으로 검증하는 체계를 구축하고 있습니다. 또한 이용 정책을 새롭게 개정하여 변화하는 기술 환경에 맞춘 가이드라인을 제시하였습니다.\n\n이외에도 Anthropic은 급변하는 AI 기술 속도에 맞춰 기존의 정책 결정 구조가 대응할 수 있도록 관련 제도 개선을 위한 정책 제안을 지속하고 있습니다. 더불어 Public First Action에 2천만 달러를 추가로 지원하며 총 4천만 달러 규모의 기여를 이어가고 있으며, 미국 정부의 수출 통제 지침 준수 등 국제적 규제 흐름에도 적극적으로 동참하고 있습니다.",
+    "url": "https://www.anthropic.com/news/policy",
+    "category": "인공지능",
+    "source": "Anthropic News",
+    "author": "Anthropic",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI",
+      "LLM"
+    ]
+  },
+  {
+    "id": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "title": "Updating Claude’s constitution",
+    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry Claude{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Updating Claude’s constitution\",\"description\":\"We’ve updated Claude",
+    "aiSummary": "Anthropic이 Claude의 학습 목표인 헌법을 v2로 업데이트했습니다. 이는 Claude의 기능이 고도화되고 자율성이 확대됨에 따라 AI의 성격과 행동 기준을 더욱 명확히 하기 위한 조치입니다.\n\n이번 개정은 지난 2026년 1월에 발표된 v1의 기조를 유지하면서도 문구를 정교화하고 논리적 일관성을 강화하는 데 초점을 맞추었습니다. 특히 다른 AI 에이전트와 협업하는 상황 등 구체적인 사례에 대한 지침을 보완하여 모델이 복잡한 환경에서도 안전하고 신뢰할 수 있게 작동하도록 설계했습니다.\n\nClaude의 헌법은 모델의 지향점을 정의하는 동시에, 모델 스스로 헌법에 기반한 문서를 생성하고 학습 데이터를 구성하는 Constitutional AI 방식의 핵심 요소로 활용됩니다. Anthropic은 이번 헌법을 Creative Commons CC0 1.0 라이선스로 공개하여 누구나 자유롭게 사용할 수 있도록 개방했습니다.",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "category": "인공지능",
+    "source": "Anthropic News",
+    "author": "Anthropic",
+    "pubDate": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "Anthropic",
+      "Claude",
+      "AI",
+      "LLM"
     ]
   },
   {
@@ -919,6 +1101,22 @@
     "tags": [
       "GitHub",
       "DevOps"
+    ]
+  },
+  {
+    "id": "https://devblogs.microsoft.com/typescript/?p=5530",
+    "title": "Announcing TypeScript 7.1",
+    "summary": "Today we’re excited to announce the release of TypeScript 7.1! If you’re not familiar with TypeScript, it’s a language that builds on JavaScript by adding syntax for types. Using TypeScript’s compiler",
+    "aiSummary": "TypeScript 7.1 버전이 새롭게 출시되었습니다. TypeScript는 JavaScript에 타입 문법을 추가하여 코드의 안정성을 높여주는 언어입니다. 개발자는 TypeScript 컴파일러와 타입 체커인 tsc를 활용함으로써 null 값 체크 누락이나 속성 오타와 같은 일반적인 오류를 사전에 효과적으로 방지할 수 있습니다.",
+    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+    "category": "프로그래밍 언어",
+    "source": "TypeScript Blog",
+    "author": "Daniel Rosenwasser",
+    "pubDate": "2026-12-17T21:19:39.000Z",
+    "fetchedAt": "2026-12-22T03:59:08.648Z",
+    "tags": [
+      "TypeScript",
+      "JS"
     ]
   },
   {
