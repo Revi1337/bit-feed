@@ -1,5 +1,167 @@
 [
   {
+    "id": "https://www.djangoproject.com/weblog/2026/dec/22/2027-dsf-board-election-results/",
+    "title": "2027 DSF Board Election Results",
+    "summary": "We are pleased to share the results of the 2027 DSF Board election. Congratulations to the five candidates elected to the Board:\nJeff Triplett\nDaniele Procida\nAbigail Afi Gbadago\nWill Vincent\nPaolo Me",
+    "aiSummary": "2027년 DSF 이사회 선거 결과가 발표되었습니다. 새롭게 선출된 이사는 Jeff Triplett, Daniele Procida, Abigail Afi Gbadago, Will Vincent, Paolo Melchiorre입니다.\n\n임기가 만료되는 Tom Carrick과 Jacob Kaplan-Moss는 이사회에서 물러나며, 2026년에 선출되어 임기가 1년 남은 Priya Pahwa와 Ryan Cheley는 차기 이사회에 합류합니다.\n\n이번 선거의 초기 투표율은 45.1%로 정족수에 미달했습니다. 이에 따라 2024년과 2025년 선거 모두에 투표하지 않은 회원을 비활동 상태로 처리하여 정족수를 재산정했으며, 그 결과 최종 투표율 60.6%로 정족수를 충족하여 선거가 성립되었습니다.",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/22/2027-dsf-board-election-results/",
+    "category": "백엔드",
+    "source": "Django Weblog",
+    "author": "Priya Pahwa",
+    "pubDate": "2026-12-22T20:24:39.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "Django",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "title": "How we got Gemini back to the frontier",
+    "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+    "aiSummary": "Google의 Melvin Johnson 팀이 Gemini 모델의 성능을 최첨단 수준으로 회복하기 위해 수행한 일련의 과정을 설명합니다.\n\n해당 팀은 사후 학습 단계에서 모델을 재구축하여 전반적인 성능을 개선했습니다. 또한 안전한 AI 에이전트를 설계하고 구현하는 데 중점을 두었습니다.\n\n모델의 품질을 유지하기 위해 10만 명의 Google 엔지니어가 참여하여 매일 철저한 테스트를 진행하고 있습니다. 이를 통해 기술적 완성도를 높이고 신뢰성을 확보하는 전략을 구사합니다.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "News from Google Team"
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-22T19:20:00.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/chatgpt-financial-services-updates",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "aiSummary": "금융 서비스 분야를 위해 설계된 새로운 ChatGPT는 GPT-6.3 Astra 모델을 탑재하여 더욱 향상된 기능을 제공합니다.\n\n이번 업데이트를 통해 금융 관련 추론 능력이 크게 강화되었으며 금융 데이터 검색과 분석의 정확도가 한층 개선되었습니다. 또한 기업 정보를 선별할 수 있는 스크리닝 도구가 추가되었으며 더욱 방대하고 확장된 금융 데이터를 활용할 수 있게 되었습니다.",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-22T19:00:00.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/laravel-rust-go-0-5-0",
+    "title": "Laravel Rust and Go v0.5: Localization and Database Retries",
+    "summary": "Laravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits.\nThe post Laravel Rust and Go v0.5: Localization a",
+    "aiSummary": "Laravel Rust와 Laravel Go 버전 0.5.0이 새롭게 출시되었습니다. 이번 업데이트에는 JSON 번역 파일을 통한 로컬라이제이션 기능이 추가되었습니다.\n\n또한 데이터베이스 연결이 끊어졌을 때 자동으로 재시도하는 기능이 도입되었으며 IPv6 주소에 대한 속도 제한 기능도 새롭게 포함되었습니다.",
+    "url": "https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Paul Redmond",
+    "pubDate": "2026-12-22T17:52:00.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/laravel-rust-go-ai-sdk",
+    "title": "Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings",
+    "summary": "The Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents, tools, structured output, streaming, embeddings, and classification.\nThe post Laravel Rust and Go AI SDKs: Agents, Too",
+    "aiSummary": "Laravel Rust와 Laravel Go를 위한 Laravel AI SDK가 새롭게 출시되었습니다. 해당 SDK는 AI 에이전트 구축을 비롯하여 도구 활용, 구조화된 출력, 스트리밍 처리, 임베딩, 그리고 분류 기능을 포괄적으로 지원합니다. 이를 통해 개발자는 다양한 언어 환경에서 Laravel 기반의 AI 애플리케이션을 보다 효율적으로 개발할 수 있게 됩니다.",
+    "url": "https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Paul Redmond",
+    "pubDate": "2026-12-22T17:35:00.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+    "title": "Secret scanning adds a detector for Confluent",
+    "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.",
+    "aiSummary": "GitHub의 Secret scanning 기능이 업데이트를 통해 Confluent 관련 자격 증명을 탐지할 수 있는 새로운 탐지기를 추가했습니다. 이번 기능 확장을 통해 사용자는 코드 내에 노출된 Confluent 관련 기밀 정보를 더욱 효과적으로 식별하고 보안 사고를 예방할 수 있게 되었습니다. 본 업데이트는 보안 감지 범위를 넓혀 개발 환경의 안전성을 강화하는 데 목적이 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-22T17:07:53.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+    "title": "Public monitoring adds alerts for generic patterns",
+    "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.\nThe post Public monitor",
+    "aiSummary": "GitHub의 Public monitoring 기능이 업데이트되어 특정 서비스 제공업체에 국한되지 않는 범용 패턴의 보안 위협까지 탐지할 수 있게 되었습니다.\n\n이제 기업 사용자는 별도의 서비스 연결 여부와 관계없이 Private keys나 Database connection strings와 같이 민감한 정보가 노출되었을 때 알림을 받을 수 있습니다.\n\n이번 개선을 통해 보안 관리자는 더욱 폭넓은 범위의 잠재적 보안 위험을 사전에 식별하고 대응할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-22T17:03:34.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "https://www.docker.com/?p=96968",
+    "title": "My 2026 in Agents",
+    "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly dec",
+    "aiSummary": "올해 3월까지는 AI가 GitHub 저장소에 직접 코드를 수정할 권한을 갖는 것에 대해 강력히 반대했으나, 12월 현재는 다수의 AI 에이전트가 매일 서명된 커밋을 저장소에 직접 푸시하고 있으며 인간은 의사결정 역할에 집중하는 방식으로 업무 환경이 변화했습니다.\n\n과거에는 에이전트의 동작을 통제하는 유일한 방법이 내부 환경에 가두어두는 것뿐이라고 생각했으나, 이제는 에이전트가 더 넓은 범위의 도구와 리소스에 접근하도록 허용하는 것이 생산성과 효율성 측면에서 훨씬 유리함을 깨달았습니다.\n\n이러한 변화의 핵심은 에이전트의 활동을 완벽하게 제한하는 것이 아니라, 에이전트가 수행한 작업을 검토하고 승인하는 체계를 구축하여 인간과 AI가 협업하는 프로세스를 확립하는 데 있습니다.\n\n2026년의 경험을 통해 에이전트의 쓰기 권한 부여는 보안상 위험하다는 고정관념에서 벗어나, 적절한 안전장치가 마련된다면 AI가 능동적으로 개발을 수행하는 환경이 차세대 소프트웨어 엔지니어링의 표준이 될 것이라는 결론에 도달했습니다.",
+    "url": "https://www.docker.com/blog/my-2026-in-agents/",
+    "category": "클라우드 & 인프라",
+    "source": "Docker Blog",
+    "author": "Christian Dupuis",
+    "pubDate": "2026-12-22T17:00:00.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "Docker",
+      "Infra"
+    ]
+  },
+  {
+    "id": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus",
+    "title": "Secure Atlas Metrics with AWS PrivateLink for Prometheus",
+    "summary": "MongoDB Atlas now supports AWS PrivateLink as a private network path for Prometheus to scrape the Atlas Prometheus integration on dedicated clusters. PrivateLink changes how Prometheus reaches the int",
+    "aiSummary": "MongoDB Atlas가 전용 클러스터의 Prometheus 메트릭 수집을 위해 AWS PrivateLink를 지원합니다. 이번 업데이트를 통해 사용자는 공용 인터넷이나 VPC 피어링을 거치지 않고 AWS 내부의 비공개 네트워크 경로를 통해 안전하게 데이터를 수집할 수 있게 되었습니다. 이는 보안 경계가 엄격한 환경에서도 모니터링 시스템의 효율성과 신뢰성을 유지할 수 있도록 설계되었습니다.\n\n이번 기능의 주요 장점은 크게 세 가지입니다. 첫째, 모든 메트릭 수집 트래픽이 AWS 인프라 내부에서만 처리되어 외부 노출을 차단하고 보안 규정 준수를 강화합니다. 둘째, VPC 피어링 대비 복잡한 라우팅 설정이나 CIDR 중복 문제 없이 간편한 네트워크 관리가 가능합니다. 셋째, AWS 백본 네트워크를 활용하여 예측 가능한 대기 시간과 처리량을 제공하며 지역별로 최적화된 경로 설정이 가능합니다.\n\n본 기능은 MongoDB Atlas의 Dedicated 인스턴스인 M10 이상에서 지원됩니다. 사용자는 기존에 MongoDB Atlas 클러스터 연결을 위해 사용하던 PrivateLink 엔드포인트를 그대로 활용할 수 있어 별도의 추가 설정 부담이 적습니다. 또한 MongoDB Atlas UI에서 제공하는 샘플 구성 파일을 이용하거나 Terraform 등 IaC 도구를 통해 쉽게 설정할 수 있습니다. 다중 지역 클러스터의 경우 각 리전별로 Prometheus 스크레이퍼와 PrivateLink 엔드포인트를 배치하여 최적화된 로컬 모니터링 환경을 구축하는 것이 권장됩니다.",
+    "url": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus",
+    "category": "데이터베이스",
+    "source": "MongoDB Blog",
+    "author": "MongoDB Blog",
+    "pubDate": "2026-12-22T16:08:59.000Z",
+    "fetchedAt": "2026-12-22T20:54:22.622Z",
+    "tags": [
+      "MongoDB",
+      "NoSQL"
+    ]
+  },
+  {
     "id": "https://blog.jetbrains.com/?post_type=datalore&p=769969",
     "title": "Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More",
     "summary": "Datalore 2026.5 introduces agentic AI chats and Data Apps. AI chats let you explore data and build notebooks, reports, and apps outside of a single notebook. Data Apps let you host web applications in",
