@@ -1,5 +1,154 @@
 [
   {
+    "id": "https://blog.jetbrains.com/?post_type=datalore&p=769969",
+    "title": "Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More",
+    "summary": "Datalore 2026.5 introduces agentic AI chats and Data Apps. AI chats let you explore data and build notebooks, reports, and apps outside of a single notebook. Data Apps let you host web applications in",
+    "aiSummary": "Datalore 2026.5 버전은 에이전트 기반의 AI 채팅과 데이터 앱 기능을 새롭게 선보입니다. AI 채팅은 사용자가 단일 노트북 환경에 국한되지 않고 데이터를 탐색하며 노트북, 보고서, 애플리케이션을 유연하게 구축할 수 있도록 지원합니다.\n\n데이터 앱은 기존 보고서 형식과 더불어 웹 애플리케이션을 Datalore 내에서 직접 호스팅할 수 있게 함으로써 활용 범위를 넓혔습니다. 또한 이번 업데이트를 통해 SharePoint 및 OneDrive와의 연동 기능이 추가되었으며, 전반적인 사용자 경험을 개선하기 위해 내비게이션 구조가 전면 개편되었습니다.",
+    "url": "https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/",
+    "category": "IDE & 개발 도구",
+    "source": "JetBrains Blog",
+    "author": "Vlad Ivoninskii",
+    "pubDate": "2026-12-22T14:06:20.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "JetBrains",
+      "IDE"
+    ]
+  },
+  {
+    "id": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "aiSummary": "Google DeepMind가 개발 중인 AI 에이전트 내장형 보안 감독 시스템에 대한 초기 평가가 이루어졌습니다. 이 기술은 AI 에이전트가 수행하는 작업을 실시간으로 모니터링하고 잠재적인 보안 위협을 사전에 차단하는 것을 목표로 합니다. AI의 자율성이 높아짐에 따라 발생할 수 있는 오작동이나 악의적인 활용을 방지하기 위한 안전장치로서 중요한 의미를 갖습니다. 이번 평가는 AI 에이전트의 효율성을 저해하지 않으면서도 시스템의 무결성을 유지하는 보안 프레임워크의 가능성을 보여줍니다.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-22T14:02:46.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/pest-5-5-0",
+    "title": "Combined Coverage for Sharded Test Runs in Pest v5.5",
+    "summary": "Pest v5.5.0 merges code coverage from sharded CI runs into one report, starts the slowest files first in parallel runs, and adds XML schema and float checks.\nThe post Combined Coverage for Sharded Tes",
+    "aiSummary": "Pest v5.5.0 업데이트를 통해 분산된 CI 환경에서 실행된 테스트들의 코드 커버리지를 하나의 보고서로 통합하는 기능이 추가되었습니다.\n\n또한 병렬 테스트 실행 시 가장 느린 파일을 우선적으로 처리하도록 개선하여 전체 테스트 시간을 최적화했습니다.\n\n이와 함께 XML 스키마 검증 기능과 부동 소수점 수치를 확인하는 새로운 체크 기능이 포함되었습니다.",
+    "url": "https://laravel-news.com/pest-5-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Paul Redmond",
+    "pubDate": "2026-12-22T13:45:00.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/80945428/v12.7.6",
+    "title": "v12.7.6",
+    "summary": "v12.7.6 (2026-12-22)\nNotable changes\nSecurity update\n@nestjs/platform-ws uses ws 8.23.4, which fixes two denial-of-service vulnerabilities in ws: GHSA-25qv-j4h4-x525 and GHSA-8862-65x6-997w. The secon",
+    "aiSummary": "NestJS 프레임워크의 v12.7.6 버전이 2026년 12월 22일에 릴리스되었습니다. 이번 업데이트는 보안 강화에 중점을 두었으며 의존성 패키지인 ws를 v8.23.4로 업데이트하는 내용을 포함합니다.\n\n해당 업데이트를 통해 @nestjs/platform-ws에서 발생할 수 있는 2건의 서비스 거부 공격 취약점인 GHSA-25qv-j4h4-x525 및 GHSA-8862-65x6-997w가 해결되었습니다. 특히 두 번째 취약점의 경우 perMessageDeflate 기능과 관련이 있으나 기본적으로는 비활성화된 상태입니다. 이번 변경 사항은 Kamil Mysliwiec에 의해 진행되었습니다.",
+    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.6",
+    "category": "백엔드",
+    "source": "NestJS Releases",
+    "author": "kamilmysliwiec",
+    "pubDate": "2026-12-22T13:33:22.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "NestJS",
+      "Node.js",
+      "TS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/80945428/v11.2.15",
+    "title": "v11.2.15",
+    "summary": "What's changed\nThis release updates dependencies to versions that fix published security advisories.\n@nestjs/platform-ws\n\nfix(deps): update dependency ws to v8.23.4 — fixes five denial-of-service vuln",
+    "aiSummary": "NestJS v11.2.15 버전은 주요 의존성 패키지의 보안 취약점을 해결하는 데 초점을 맞추어 배포되었습니다.\n\n@nestjs/platform-ws 패키지는 ws 라이브러리를 v8.23.4로 업데이트하여 다섯 가지 서비스 거부 공격 취약점을 해결하였습니다.\n\n@nestjs/platform-fastify 패키지의 경우 fastify를 v5.12.10으로, @fastify/middie를 v9.3.10으로, find-my-way를 v9.10.1로, @fastify/cors를 v11.4.0으로 각각 상향 조정하여 다수의 보안 결함을 보완하였습니다.\n\n특히 @fastify/cors 업데이트 과정에서 enableCors 설정 시 hook 옵션에 onSend를 사용하는 기능이 지원 중단되었으며, 해당 설정을 사용할 경우 서버 시작 시 오류가 발생하므로 다른 훅을 사용하거나 기본값을 적용해야 합니다.",
+    "url": "https://github.com/nestjs/nest/releases/tag/v11.2.15",
+    "category": "백엔드",
+    "source": "NestJS Releases",
+    "author": "kamilmysliwiec",
+    "pubDate": "2026-12-22T13:25:47.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "NestJS",
+      "Node.js",
+      "TS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/80945428/v12.7.5",
+    "title": "v12.7.5",
+    "summary": "v12.7.5 (2026-12-22)\nNotable changes\nSecurity update\n@nestjs/platform-ws uses ws 8.23.2, which fixes two denial-of-service vulnerabilities in ws: GHSA-rx28-c24h-x234 and GHSA-w7p6-25gg-jppr – #18949\nB",
+    "aiSummary": "NestJS v12.7.5 버전이 2026년 12월 22일에 릴리스되었습니다. 이번 업데이트의 핵심은 보안 강화, 동작 방식의 변경, 그리고 버그 수정입니다.\n\n보안 측면에서는 @nestjs/platform-ws에서 사용하는 ws 패키지를 8.23.2 버전으로 업데이트하여 기존에 존재하던 두 가지 서비스 거부 취약점을 해결했습니다.\n\n동작 방식의 변화로는 Fastify 환경에서 app.useBodyParser('text/plain') 사용 시 기존에는 Buffer로 반환되던 데이터가 이제는 string으로 반환되도록 변경되었습니다. 또한 여러 모듈에서 공유하는 인스턴스의 라이프사이클 훅이 모듈마다 실행되지 않고 전체에서 한 번만 실행되도록 개선되었으며, 이를 통해 공유 연결이 조기에 종료되는 문제를 방지합니다.\n\n마이크로서비스 영역에서는 각 메시지가 독립적인 AsyncLocalStorage 스코프 내에서 실행되도록 개선하여 안정성을 높였습니다. \n\n지연 로딩 모듈과 관련해서는 요청 범위 또는 일시적 글로벌 인핸서(APP_GUARD, APP_INTERCEPTOR 등)가 의존성을 올바르게 주입받도록 수정되었습니다.\n\n이 외에도 다양한 개선 사항이 포함되었습니다. 내구성이 있는 프로바이더(durable provider)가 REQUEST를 주입받을 때 페이로드가 없으면 경고를 표시하며, routeConflictPolicy의 shadow 옵션 사용 시 와일드카드로 인해 발생하던 경로 충돌을 더 정확하게 감지하여 앱 시작 단계에서 오류를 보고합니다. 기타 core 및 플랫폼 관련 종속성 업데이트와 버그 수정도 함께 진행되었습니다.",
+    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.5",
+    "category": "백엔드",
+    "source": "NestJS Releases",
+    "author": "kamilmysliwiec",
+    "pubDate": "2026-12-22T12:56:14.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "NestJS",
+      "Node.js",
+      "TS"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.6.2",
+    "title": "1.6.2",
+    "summary": "Added /rewind (and /undo) and double-Esc rewind to --remote-agent sessions, returning a remote conversation to an earlier message and restoring your prompt draft if the rewind fails.\nAdded a review st",
+    "aiSummary": "이번 1.6.2 업데이트에서는 대화 흐름 제어와 에이전트 성능 개선, 보안 및 편의성 강화가 폭넓게 이루어졌습니다.\n\n핵심 기능으로 원격 에이전트 세션에 대화를 이전 단계로 되돌리는 rewind 및 undo 명령어가 추가되었으며, 플러그인 설치 시 후크와 실행 명령을 미리 검토하는 단계가 도입되었습니다. 에이전트 모드에서는 동시에 최대 16개의 도구 호출을 병렬로 처리하여 속도를 높였으며, 개인 Google 계정을 사용하는 Gemini 모델에서의 서브 에이전트 지원 범위가 확대되고 대용량 미디어 처리 용량이 64 MiB로 상향되었습니다.\n\n사용자 인터페이스와 경험 측면에서는 로컬 HTML 위젯의 렌더링 방식이 개선되었고, /projects 명령어에서 최근 사용한 프로젝트를 확인할 수 있게 되었습니다. 보이스 딕테이션의 SSH 환경 지원 강화와 OSC 7501 터미널 상태 미리보기 기능도 추가되었습니다.\n\n보안과 관련해서는 특정 작업에 대한 권한 규칙이 명확해졌으며, MCP 및 플러그인 연동 시 OAuth 검증과 symlink 보안이 강화되었습니다. 또한 원격 제어 및 인증 프로세스에서의 비정상적인 종료 현상을 수정하고, Windows 환경에서의 파일 경로 인식 문제나 불필요한 콘솔 창 노출 등 다양한 플랫폼별 버그를 해결하여 전반적인 시스템 안정성을 높였습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.2",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-22T07:01:54.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/elastic-stack-8-19-27-released",
+    "title": "Elastic Stack 8.19.27 released",
+    "summary": "Version 8.19.27 of the Elastic Stack was released today. We recommend you upgrade to this latest version. We recommend 8.19.27 over the previous versions 8.19.26\nFor details of the issues that have be",
+    "aiSummary": "Elastic Stack 8.19.27 버전이 새롭게 출시되었습니다. 이번 업데이트는 이전 버전인 8.19.26보다 개선된 사항들을 포함하고 있으므로 업그레이드를 권장합니다.\n\n이번 릴리스의 핵심 수정 사항은 Azure 저장소에 기록된 스냅샷 데이터가 손상될 수 있는 기존 문제 해결입니다. 또한 중요한 보안 패치가 포함되어 있어 사용자는 반드시 Elastic Security Advisories를 통해 상세 내용을 확인해야 합니다.\n\n각 제품별 변경 사항 및 상세 수정 목록은 공식 릴리스 노트를 통해 확인할 수 있습니다.",
+    "url": "https://www.elastic.co/blog/elastic-stack-8-19-27-released",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Vincent Deuschle",
+    "pubDate": "2026-12-22T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
+    "id": "https://www.elastic.co/blog/elastic-stack-9-5-9-released",
+    "title": "Elastic Stack 9.5.9 released",
+    "summary": "Version 9.5.9 of the Elastic Stack was released today. We recommend you upgrade to this latest version. We recommend 9.5.9 over the previous versions 9.5.8\nFor details of the issues that have been fix",
+    "aiSummary": "Elastic Stack 9.5.9 버전이 새롭게 출시되었습니다. 이번 업데이트는 이전 버전인 9.5.8에서 발견된 문제들을 개선한 최신 버전으로 사용자들에게 업그레이드를 권장합니다.\n\n주요 변경 사항으로는 Azure 저장소에 기록되는 스냅샷 데이터가 손상될 수 있는 기존 알려진 문제가 해결되었습니다. 또한 보안 패치가 포함되어 있어 잠재적인 취약점에 대응합니다. 상세한 수정 사항과 제품별 변경 내역은 공식 릴리스 노트를 통해 확인할 수 있으며 보안과 관련된 자세한 정보는 Elastic Security Advisories 페이지에서 확인이 가능합니다.",
+    "url": "https://www.elastic.co/blog/elastic-stack-9-5-9-released",
+    "category": "데이터베이스",
+    "source": "Elastic Blog",
+    "author": "Vincent Deuschle",
+    "pubDate": "2026-12-22T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T15:07:54.676Z",
+    "tags": [
+      "ElasticSearch",
+      "NoSQL"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com",
     "title": "Email notification fixes on github.com",
     "summary": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting.\nThe post Email notification fixes on github.com ap",
@@ -2833,90 +2982,6 @@
     "tags": [
       "Laravel",
       "PHP"
-    ]
-  },
-  {
-    "id": "https://code.visualstudio.com/updates/v1_152",
-    "title": "Visual Studio Code 1.152 (Insiders)",
-    "summary": "Learn what's new in Visual Studio Code 1.152 (Insiders)\nRead the full article",
-    "aiSummary": "Visual Studio Code 1.152 Insiders 버전의 새로운 기능과 변경 사항이 발표되었습니다. 이번 업데이트를 통해 에디터의 성능 개선과 함께 사용자 편의성을 높이는 다양한 기술적 수정이 포함되었습니다. 상세한 업데이트 내역과 기능적 개선 사항은 공식 기술 블로그의 전체 기사를 통해 확인하실 수 있습니다.",
-    "url": "https://code.visualstudio.com/updates/v1_152",
-    "category": "IDE & 개발 도구",
-    "source": "VS Code",
-    "author": "Visual Studio Code Team",
-    "pubDate": "2026-12-15T12:05:34.320Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "VS Code",
-      "Editor"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v11.2.13",
-    "title": "v11.2.13",
-    "summary": "What's changed\n@nestjs/common\n\nfix(common): reject arrays and objects as string items of parsed arrays — ParseArrayPipe with items: String now answers a nested array or object with a 400\n@nestjs/core\n",
-    "aiSummary": "NestJS v11.2.13 버전에서는 다양한 패키지에 걸쳐 안정성 개선과 버그 수정이 이루어졌습니다.\n\n@nestjs/common 패키지에서는 ParseArrayPipe 사용 시 문자열 항목으로 배열이나 객체가 전달될 경우 400 에러를 반환하도록 수정하였습니다.\n\n@nestjs/core 패키지에서는 요청 범위 라우트 로드 실패 시 응답을 정상적으로 반환하고, 슬래시로 끝나는 라우트 하위의 제외 경로들을 올바르게 처리하도록 개선하였습니다.\n\n@nestjs/microservices 패키지에서는 클라이언트 응답을 비동기 컨텍스트로 전달하고 Kafka 요청 처리와 관련된 메모리 누수를 방지하였으며, TCP 메시지 처리 시 maxConcurrentMessages 제한에 도달할 경우 다음 이벤트 루프에서 메시지를 재개하도록 최적화하였습니다.\n\n@nestjs/platform-express 및 @nestjs/platform-fastify 패키지에서는 청크 바디가 없는 경우 트레일러 헤더 전송을 방지하고, 커스텀 스토리지 엔진 오류 처리와 파일 업로드 보안성 등을 강화하였습니다. 또한 Fastify 환경에서의 미들웨어 실행 경로 매칭과 HTTP/2 스트리밍 헤더 유지 기능이 보완되었습니다.\n\n@nestjs/platform-ws 패키지에서는 필터 응답이 쌓일 때 클라이언트로부터 데이터를 읽는 동작을 제어하여 시스템 안정성을 높였습니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v11.2.13",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-12-15T10:04:55.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "title": "Gemini Decision 2: A frontier decision model",
-    "summary": "Dec 15, 2026\n                \n                \n                  |\n                \n              \n\n\n            \n            \n              \n                Gemini Decision 2 is frontier on the Artif",
-    "aiSummary": "Google DeepMind가 기존 Gemini Decision 1보다 향상된 성능과 빠른 처리 속도를 갖춘 차세대 의사결정 모델 Gemini Decision 2를 출시했습니다. 해당 모델은 Artificial Analysis Decision Index에서 79점을 기록하며 업계 최고 수준의 성능을 입증했습니다.\n\n이 모델은 텍스트를 순차적으로 생성하는 일반적인 생성형 모델과 달리 텍스트, 이미지, 오디오, 비디오, PDF 등 다양한 형태의 입력을 받아 정해진 질문에 대한 확률 점수를 한 번에 반환하는 방식으로 작동합니다. 특히 최대 256K 토큰의 긴 문맥을 처리할 수 있으며 다단계 추론, 다국어 이해, 멀티모달 태스크 등에서 대폭적인 성능 향상을 보였습니다. 120~170ms 수준의 짧은 API 지연 시간 덕분에 대규모 데이터 처리나 실시간 에이전트 라우팅 작업에 최적화되어 있습니다.\n\n가격은 기존과 동일하게 100만 입력 토큰당 0.10달러이며 출력 토큰 비용은 없습니다. 현재 Google AI Studio와 Gemini for business를 통해 사용할 수 있으며 LangChain, Vercel, LiteLLM 등 주요 프레임워크와도 원활하게 연동됩니다. YouTube 추천 시스템이나 Google Shopping의 상품 품질 평가 등 다양한 실무 영역에서 이미 활용되고 있습니다.",
-    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-    "category": "인공지능",
-    "source": "Google DeepMind",
-    "author": "Google DeepMind",
-    "pubDate": "2026-12-15T09:55:26.000Z",
-    "fetchedAt": "2026-12-16T07:24:19.174Z",
-    "tags": [
-      "DeepMind",
-      "Gemini",
-      "AI"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v12.7.0",
-    "title": "v12.7.0",
-    "summary": "v12.7.0 (2026-12-15)\nNotable changes\nNew options\nMQTT and Redis: maxMessageSize (16 MiB by default; in characters for Redis) for incoming messages and replies. The server logs and skips a larger messa",
-    "aiSummary": "NestJS 프레임워크의 v12.7.0 버전 업데이트에는 성능 개선, 보안 강화, 그리고 안정적인 서비스 운영을 위한 다수의 기능 변경 사항과 버그 수정이 포함되어 있습니다.\n\n주요 변경 사항으로는 MQTT 및 Redis 환경에서 메시지 크기 제한을 설정할 수 있는 maxMessageSize 옵션이 추가되었으며, 업로드 필드 중첩 깊이에 대한 기본 제한이 적용되었습니다. 또한, Express 및 Node 기반의 업로드 인터셉터에서 유효하지 않은 파일명에 대한 보안 처리가 강화되었고, Pipe 및 인터셉터의 동작 방식이 더욱 엄격하고 예측 가능하도록 개선되었습니다.\n\n코어 시스템 영역에서는 각 요청이 별도의 AsyncLocalStorage 컨텍스트에서 실행되도록 격리하여 안정성을 높였으며, 요청 범위 및 영속적 트리에서의 Provider 인스턴스 관리 방식이 최적화되었습니다. 애플리케이션 종료 시 마이크로서비스와 HTTP 서버가 조화롭게 연결을 종료하도록 조정되었으며, 특정 설정값이 없는 경우 기본값을 유지하도록 변경되었습니다.\n\n마이크로서비스 관련해서는 TCP 패킷 크기 제한 강화, RabbitMQ 및 NATS의 에러 처리 로직 개선, gRPC 단일 호출 처리 방식 변경 등이 이루어졌습니다. 특히 잘못된 미들웨어 정의나 호스트 설정 등에 대해 시작 단계에서 애플리케이션을 중단시켜 잠재적인 런타임 오류를 사전에 방지하도록 변경되었습니다.\n\n이 외에도 다수의 공통 모듈 버그 수정과 플랫폼별(Express, Fastify, Node) 라우팅 및 유효성 검사 로직의 정교화가 진행되었습니다. NestJS 팀은 핵심 코어와 플랫폼 패키지를 항상 함께 업데이트할 것을 권장합니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.0",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-12-15T09:03:07.000Z",
-    "fetchedAt": "2026-12-15T12:05:34.320Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account",
-    "title": "You can now sign in to Supabase with your Claude account",
-    "summary": "Create your Supabase account straight from the Supabase plugin for Claude, or use your Claude account to sign in to Supabase.",
-    "aiSummary": "Supabase 플러그인을 사용하여 Claude 계정으로 Supabase에 직접 가입하거나 기존 Claude 계정을 통해 Supabase에 로그인하는 기능이 추가되었습니다. 이 통합을 통해 사용자는 별도의 계정 생성 절차 없이 더욱 간편하게 Supabase 서비스를 이용할 수 있게 되었습니다.",
-    "url": "https://supabase.com/blog/you-can-now-sign-in-to-supabase-with-your-claude-account",
-    "category": "데이터베이스",
-    "source": "Supabase Blog",
-    "author": "Supabase Blog",
-    "pubDate": "2026-12-15T07:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "Supabase",
-      "PostgreSQL",
-      "BaaS"
     ]
   }
 ]
