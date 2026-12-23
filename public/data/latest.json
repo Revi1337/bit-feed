@@ -1,5 +1,86 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/1237979735/1.6.3",
+    "title": "1.6.3",
+    "summary": "Added /diff to --remote-agent sessions, showing All Changes for remote Git repositories and Per Turn diffs without waking a stopped environment (Commit Tree is hidden). Custom status line scripts in -",
+    "aiSummary": "이번 1.6.3 업데이트에서는 원격 Git 저장소 변경 사항을 확인할 수 있는 /diff 기능이 --remote-agent 세션에 추가되었으며, 환경을 활성화하지 않고도 변경 내용을 조회할 수 있도록 개선되었습니다. 또한 로컬 세션의 자동 대화 제목 생성 방식이 자연스러운 문장 형태로 변경되었고, 모델 가용성 오류나 타임아웃 발생 시 더 구체적인 오류 메시지를 제공하도록 수정되었습니다.\n\nAgent View의 요약 기능이 강화되어 오류 발생 시 관련 메시지를 즉시 표시하고, subagent가 요청한 승인 절차를 명확하게 안내하도록 개선되었습니다. 시작 시 권한 설정이 덮어쓰여지는 문제를 해결하고, Vim 모드에서의 입력 처리, Kitty 터미널 프로토콜 사용 시 단축키 오작동, Windows 환경에서의 파일 접근성 문제 등 다양한 버그가 수정되었습니다.\n\n또한 MCP 서버 및 플러그인 관리 과정에서의 안정성을 높이고, /artifact 내 승인 및 거부 로직을 최적화하였습니다. 특히 Git worktree 생성 시 발생하는 오류를 방지하고, 로컬 경로 자동 완성 시 Windows 환경에서 발생하던 충돌 문제를 해결하는 등 전반적인 사용자 경험과 시스템 안정성을 향상시켰습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.3",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-23T04:03:51.000Z",
+    "fetchedAt": "2026-12-23T14:59:27.121Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgpool-ii-480-released-3503/",
+    "title": "Pgpool-II 4.8.0 released.\n",
+    "summary": "Pgpool Global Development Group is pleased to announce the availability of Pgpool-II 4.8.0.\nThis is the first stable release of Pgpool-II 4.8.x.\nPgpool-II is a tool to add useful features to PostgreSQ",
+    "aiSummary": "Pgpool Global Development Group은 PostgreSQL의 연결 풀링, 로드 밸런싱, 자동 장애 조치 기능을 제공하는 도구인 Pgpool-II의 4.8.0 정식 버전을 출시했습니다.\n\n이번 4.8.0 버전에는 PostgreSQL 19 SQL 파서 도입과 세션 간 최근 테이블 쓰기 기록을 추적하여 로드 밸런싱을 제어하는 기능이 추가되었습니다. 또한 외부 명령어를 통한 복제 지연 시간 확인 기능과 Pgpool-II 재시작 없이 SSL 인증서를 갱신하는 기능이 포함되었습니다.\n\n이외에도 확장 쿼리 동기화 요청을 참여 백엔드에만 전송하도록 개선되었으며, 기존에 지원하던 프론트엔드 및 백엔드 프로토콜 버전 2에 대한 지원은 종료되었습니다. 상세한 변경 사항은 공식 웹사이트의 릴리스 노트를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgpool-ii-480-released-3503/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T14:59:27.121Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_parallel_bulkload-parallel-bulk-loader-for-postgresql-18-3500/",
+    "title": "pg_parallel_bulkload: parallel bulk loader for PostgreSQL 18\n",
+    "summary": "pg_parallel_bulkload is a bulk loader for PostgreSQL 18, designed to be compatible with pg_bulkload.\nIt uses parallel workers that share the work of reading the input, converting tuples, writing heap ",
+    "aiSummary": "pg_parallel_bulkload는 PostgreSQL 18 환경에서 대량의 데이터를 고속으로 적재하기 위해 개발된 도구입니다. 기존의 pg_bulkload와 호환되도록 설계되었으며, 입력을 읽고 튜플을 변환하며 힙 페이지를 작성하고 B-tree 인덱스를 구축하는 전 과정을 병렬화하여 처리합니다.\n\n이 도구는 멀티코어 시스템의 자원을 효율적으로 활용함으로써 데이터 적재 속도를 획기적으로 개선합니다. 실제로 약 955만 개의 행과 6개의 인덱스를 포함한 데이터셋으로 벤치마크를 수행한 결과, 1개의 CPU를 사용했을 때 41.17초가 소요되던 작업 시간이 16개의 CPU를 활용했을 때 4.05초로 단축되는 성능 향상을 보였습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_parallel_bulkload-parallel-bulk-loader-for-postgresql-18-3500/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T14:59:27.121Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/welcoming-new-members-to-the-postgresql-code-of-conduct-committee-3502/",
+    "title": "Welcoming new members to the PostgreSQL Code of Conduct Committee\n",
+    "summary": "Last month, the PostgreSQL Code of Conduct Committee put out a call for new volunteers to serve in the 2027 term. We received 15 excellent applications from across the globe, which made the selection ",
+    "aiSummary": "PostgreSQL Code of Conduct Committee가 2027년 임기를 함께할 세 명의 신규 위원을 선임하였습니다. 지난달 공개 모집을 통해 지원한 15명의 후보자 중 최종 선발된 신규 위원은 David Wheeler, Edco Wallet, Afroditi Loukidou입니다.\n\nDavid Wheeler는 Sqitch, PGXN 등 다수의 프로젝트에 기여해 온 ClickHouse의 Principal Engineer이며, 20년간 커뮤니티 활동을 통해 포용적이고 안전한 환경 조성을 위해 노력해 왔습니다. OptimaData의 공동 창업자인 Edco Wallet은 26년간의 인사 및 채용 경험과 PostgreSQL User Group NL 운영 등 풍부한 커뮤니티 활동 경력을 보유하고 있습니다. Afroditi Loukidou는 2ndQuadrant와 EDB에서 엔지니어 및 Senior Technical Lead로 활동해 온 PostgreSQL 전문가로, 커뮤니티 내 공정성과 포용성 증진에 큰 관심을 가지고 있습니다.\n\n이번 임기 교체와 함께 기존 위원이었던 Simon Pane과 Chris Travers는 위원직에서 물러나며, 남은 위원들은 Floor Drees를 포함하여 2027년에도 계속 활동을 이어갈 예정입니다. 위원회는 신규 위원들과의 첫 회의를 준비 중이며, 관련 문의는 coc@postgresql.org를 통해 접수할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/welcoming-new-members-to-the-postgresql-code-of-conduct-committee-3502/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T14:59:27.121Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_statviz-13-lock-wait-analysis-for-postgresql-19-in-time-for-the-holidays-3497/",
+    "title": "pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays\n",
+    "summary": "The holidays are almost here, and I'm excited to announce release 1.3 of pg_statviz as a small gift for everyone who looks after PostgreSQL servers. pg_statviz is a lightweight extension that keeps sn",
+    "aiSummary": "PostgreSQL 서버 관리 도구인 pg_statviz가 버전 1.3으로 업데이트되었습니다. 이번 업데이트의 핵심은 PostgreSQL 19 버전에 대한 지원을 확장한 것으로, 새롭게 추가된 pg_stat_lock 뷰를 활용하여 잠금 대기 상태를 분석하는 모듈이 포함되었습니다.\n\n새로운 모듈은 각 잠금 유형별로 대기 횟수와 총 대기 시간, 그리고 고속 경로 슬롯 초과 여부를 기록합니다. 특히 deadlock_timeout보다 긴 대기 시간만을 집계하여 유의미한 잠금 경합만을 효과적으로 모니터링합니다. AI 분석 기능 또한 강화되어 설정값을 바탕으로 행 수준 경합과 DDL 또는 명시적 테이블 잠금 여부를 구분하여 진단 정보를 제공합니다.\n\n버전 업그레이드 편의성도 향상되었습니다. 스냅샷 함수가 실행 중인 서버 버전에 맞춰 자동으로 쿼리를 선택하므로 메이저 버전 업그레이드 이후에도 중단 없이 통계 수집이 가능합니다. 이외에도 설정 스냅샷에 잠금, 입출력, SLRU, WAL 등 관련 설정을 추가로 기록하고 I/O 차트 단위 표시 최적화, 대기 서버 식별 기능 등이 개선되었습니다.\n\n이번 릴리스에서는 PostgreSQL 16 및 17 버전에서 발생하던 입출력 수치 표기 오류와 SLRU 통계 집계 문제 등 몇 가지 버그도 함께 수정되었습니다. pg_statviz는 서버 재시작 없이 SQL 명령어만으로 설치 및 관리가 가능하며, 라이트웨이트 확장 기능으로서 데이터베이스 부하를 최소화합니다. 업데이트된 패키지는 PGDG 저장소와 PyPI를 통해 이용할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_statviz-13-lock-wait-analysis-for-postgresql-19-in-time-for-the-holidays-3497/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T14:59:27.121Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
     "id": "https://www.djangoproject.com/weblog/2026/dec/22/2027-dsf-board-election-results/",
     "title": "2027 DSF Board Election Results",
     "summary": "We are pleased to share the results of the 2027 DSF Board election. Congratulations to the five candidates elected to the Board:\nJeff Triplett\nDaniele Procida\nAbigail Afi Gbadago\nWill Vincent\nPaolo Me",
@@ -2633,139 +2714,6 @@
     "tags": [
       "MySQL",
       "Database"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/blog/technical/atlas-extends-data-validation-customer-managed-keys",
-    "title": "MongoDB Atlas Extends Data Validation to Customer-Managed Keys",
-    "summary": "MongoDB Atlas continuously checks your clusters for data corruption, the rare cases where copies of your data stop matching because of a hardware fault. Today, MongoDB is extending the existing inter-",
-    "aiSummary": "MongoDB Atlas가 기존의 데이터 무결성 검사 기능을 고객 관리형 키를 사용하는 암호화 환경인 Encryption at Rest(EAR) 클러스터까지 확대 적용합니다. 하드웨어 결함 등으로 발생할 수 있는 잠재적 데이터 오염을 예방하기 위해, 데이터 복제본 간 해시값을 비교하는 검증 프로세스가 적용되었습니다.\n\n그동안 검증 노드가 고객의 암호화 키에 안전하게 접근하는 것이 기술적 과제였으나, MongoDB는 새롭게 도입한 KMIP 프록시를 통해 이를 해결했습니다. 이 기술은 검증 노드가 고객의 KMS 정책 범위 안에서 안전하게 복호화 권한을 획득하도록 지원합니다. 별도의 IP 허용 목록 설정이나 복잡한 구성 변경 없이도 검증이 가능하며, 현재 AWS 환경에서 먼저 서비스를 시작했습니다. 향후 Microsoft Azure와 Google Cloud 환경으로도 지원 범위를 확대할 예정입니다.\n\n검증 과정에서 복호화된 데이터는 일시적으로만 사용되며 별도로 저장되지 않습니다. 보안과 투명성을 위해 고객은 언제든지 Atlas 프로젝트 설정을 통해 데이터 검증 기능을 직접 제어하거나 비활성화할 수 있습니다. 이번 업데이트는 강력한 암호화 보안 수준을 유지하면서도 데이터 신뢰성과 무결성을 동시에 보장하려는 목적으로 추진되었습니다. 서비스 이용자는 KMS 요청 증가와 같은 운영상 고려 사항을 공식 문서를 통해 확인할 수 있습니다.",
-    "url": "https://www.mongodb.com/company/blog/technical/atlas-extends-data-validation-customer-managed-keys",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-12-16T15:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v12.7.2",
-    "title": "v12.7.2",
-    "summary": "v12.7.2 (2026-12-16)\nNotable changes\nRegression fix\nBehind an interceptor, including one bound with app.useGlobalInterceptors() or APP_INTERCEPTOR, the exception filters of a gateway get the message d",
-    "aiSummary": "NestJS v12.7.2 버전이 2026년 12월 16일에 릴리즈되었습니다.\n\n이번 업데이트의 핵심은 웹소켓 인터셉터 사용 시 발생하던 예외 처리 오류를 수정한 것입니다. 이전 12.7.0 버전에서는 app.useGlobalInterceptors나 APP_INTERCEPTOR를 통해 인터셉터가 적용된 경우, 예외 필터가 메시지 데이터를 제대로 수신하지 못하고 undefined로 처리되는 문제가 있었습니다. 이번 수정으로 핸들러나 파이프, 인터셉터에서 발생하는 오류 시 메시지 데이터를 다시 정상적으로 전달받을 수 있게 되었습니다. 다만 핸들러가 반환하는 스트림에서 발생하는 오류는 12.7.0과 동일하게 데이터가 포함되지 않습니다.\n\n추가로 Fastify 플랫폼의 의존성이 5.12.10 버전으로 업데이트되었습니다. 해당 패치와 관련된 상세 사항은 GitHub 이슈 #18934와 #18930을 통해 확인할 수 있습니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.2",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-12-16T14:30:43.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising/",
-    "title": "Hitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!",
-    "summary": "As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our sponsors and donors, we just c",
-    "aiSummary": "Django Software Foundation은 2026년 모금 목표액 500,000달러 중 현재 400,000달러를 달성하여 목표의 80%를 넘어섰다고 발표했습니다. 연말까지 남은 100,000달러를 추가로 확보하여 목표를 완수하고자 도움을 요청하고 있습니다.\n\n이번 모금액 상향 조정은 2025년 8월 세 번째 Django Fellow를 고용한 데 따른 운영 비용 증가와 관련이 있습니다. 세 명의 Django Fellow는 티켓 분류, 풀 리퀘스트 검토, 릴리스 배포 및 보안 보고서 처리 등의 핵심 업무를 수행하며, 이를 통해 재단은 보다 안정적이고 지속 가능한 운영 체계를 갖추게 되었습니다.\n\n또한 올해는 Paola Ferrario를 첫 Executive Director로 선임하여 재단의 리더십을 강화했습니다. 모금된 자금은 전 세계에서 개최된 DjangoCons, Django Days, PyCons 등 다양한 커뮤니티 행사를 지원하고, Djangonaut Space에 대한 3년 지원 및 Django 상표권 갱신 등에 활용되었습니다.\n\nDjango Software Foundation은 기업들을 대상으로 Diamond 및 Sponsored Fellow 등 새로운 후원 등급을 마련했으며, 연말 기부금 매칭 프로그램이나 GitHub Sponsors, 공식 굿즈 구매 등 다양한 방식을 통해 지속적인 지원을 당부하고 있습니다.",
-    "url": "https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising/",
-    "category": "백엔드",
-    "source": "Django Weblog",
-    "author": "Jeff Triplett and the Fundraising Working Group",
-    "pubDate": "2026-12-16T14:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "Django",
-      "Python"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-13-47-0",
-    "title": "Batched Job Assertions and Queue Fixes in Laravel PHP 13.47",
-    "summary": "Laravel PHP 13.47 adds Bus::assertBatchedJob() for testing batches, FailOnException middleware on queued notifications, and MariaDB JSON fixes.\nThe post Batched Job Assertions and Queue Fixes in Larav",
-    "aiSummary": "Laravel PHP 13.47 버전이 새롭게 출시되었습니다. 이번 업데이트에서는 배치 작업 테스트를 지원하는 Bus::assertBatchedJob() 기능이 추가되었으며 대기열 알림을 위한 FailOnException 미들웨어가 도입되었습니다. 또한 MariaDB 환경에서 발생하는 JSON 관련 버그들이 수정되었습니다.",
-    "url": "https://laravel-news.com/laravel-13-47-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Paul Redmond",
-    "pubDate": "2026-12-16T14:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v12.7.1",
-    "title": "v12.7.1",
-    "summary": "v12.7.1 (2026-12-16)\nNotable changes\nRegression fix\nBehind a middleware that replaces res.end(), such as express-session or compression, a complete response is no longer cut off when its request fails",
-    "aiSummary": "NestJS v12.7.1 버전이 2026년 12월 16일에 출시되었습니다. 이번 업데이트는 주로 회귀 오류 수정과 플랫폼별 안정성 개선에 집중하고 있습니다.\n\n핵심적인 변경 사항으로 express-session이나 compression과 같이 res.end()를 대체하는 미들웨어를 사용할 때, 요청 실패 시 응답이 즉시 중단되던 문제를 해결했습니다. 이제 응답이 종료될 때까지 최대 5초의 여유 시간을 두어 데이터 유실을 방지합니다.\n\nFastify 및 Node 플랫폼 공통으로 useStaticAssets()의 setHeaders 콜백에서 오류 발생 시 프로세스 전체가 종료되던 문제를 수정하여, 해당 응답만 파괴하고 오류를 기록하도록 개선되었습니다. 또한 Fastify에서는 NUL 문자가 포함된 파일 업로드 시 400 오류를 반환하도록 강화되었으며, 관련 의존성인 @fastify/middie와 light-my-request가 업데이트되었습니다.\n\nNode 플랫폼(@nestjs/platform-node)에서는 enableCors()의 비동기 옵션 처리 오류, StreamableFile의 비동기 오류 처리 방식이 Express와 동일하게 개선되었습니다. 또한 청크 단위가 아닌 응답에서 불필요한 Trailer 헤더가 포함되던 문제가 해결되었습니다. 안정적인 운영을 위해 @nestjs/core 및 관련 플랫폼 패키지를 함께 업데이트할 것을 권장합니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.1",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-12-16T07:38:38.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v11.2.14",
-    "title": "v11.2.14",
-    "summary": "What's changed\n@nestjs/core\n\nfix(core): mount paths starting with an optional group under the version — with URI versioning and a defaultVersion, middleware bound with forRoutes('{:tenant}/profile') n",
-    "aiSummary": "NestJS의 v11.2.14 업데이트가 배포되었습니다. 이번 업데이트는 @nestjs/core와 @nestjs/platform-express 패키지의 주요 오류를 수정하는 데 중점을 두었습니다.\n\n@nestjs/core에서는 URI 버저닝과 defaultVersion을 사용할 때 선택적 그룹으로 시작하는 경로 처리를 개선했습니다. 이 수정으로 forRoutes를 통해 바인딩된 미들웨어가 버전이 지정된 경로에서도 정상적으로 작동합니다. 특정 경로를 제외하려면 exclude 설정에 버전을 명시해야 합니다.\n\n@nestjs/platform-express에서는 비동기 CORS origin이 거부될 경우 500 오류를 반환하도록 변경하여 요청 실패 처리를 강화했습니다. 또한 static setHeaders에서 오류가 발생할 때 응답을 올바르게 종료하고, 비동기 스트림 에러 핸들러에서 발생하는 거부 상황을 적절히 처리하도록 개선했습니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v11.2.14",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-12-16T07:32:07.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace",
-    "title": "The Supabase plugin is in the Antigravity Marketplace",
-    "summary": "Install the Supabase plugin from the Antigravity Marketplace and your agent can build, query, and ship on your Supabase backend.",
-    "aiSummary": "Antigravity Marketplace에서 Supabase 플러그인을 설치할 수 있게 되었습니다. 이 플러그인을 통해 사용자의 AI 에이전트는 Supabase 백엔드 환경에서 직접 데이터를 구축하고 쿼리하며 서비스를 배포하는 작업이 가능해집니다.",
-    "url": "https://supabase.com/blog/supabase-plugin-antigravity-marketplace",
-    "category": "데이터베이스",
-    "source": "Supabase Blog",
-    "author": "Supabase Blog",
-    "pubDate": "2026-12-16T07:00:00.000Z",
-    "fetchedAt": "2026-12-16T07:24:19.174Z",
-    "tags": [
-      "Supabase",
-      "PostgreSQL",
-      "BaaS"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/1237979735/1.5.32",
-    "title": "1.5.32",
-    "summary": "Added support for enforcing agent, browser, MCP, and feature governance (agentControls, browserControls, mcpControls, and featureControls) from an MDM-deployed admin_settings.json file for organizatio",
-    "aiSummary": "이번 업데이트인 1.5.32 버전에서는 조직 내 제어 기능 강화, 세션 안정성 개선, 그리고 다방면의 버그 수정이 이루어졌습니다.\n\n조직 관리 측면에서는 Gemini Enterprise 클라우드 관리 권한이 없는 조직도 MDM을 통해 배포된 admin_settings.json 파일로 에이전트, 브라우저, MCP, 기능 제어를 설정할 수 있게 되었습니다.\n\n원격 제어 및 세션 관련하여 WebRTC 세션 연결 끊김 시 2분간의 유예 기간을 제공하여 일시적인 네트워크 환경 변화에 대응하도록 개선했습니다. 또한 Esc 키 처리 방식을 변경하여 셸 모드 종료나 항목 선택 해제를 우선시하고, 대화 요약 정보를 SQLite에서 불러오도록 하여 데이터 지속성을 높였습니다.\n\n미디어 및 파일 처리 면에서는 대용량 파일의 인라인 복사 방식을 아티팩트 저장 방식으로 변경하고, 경로 접근 제어를 강화하여 보안성을 높였습니다. 또한 subagent의 상태 표시와 승인 절차를 명확히 하여 오작동을 방지했습니다.\n\n기타 주요 수정 사항으로 원격 제어 브라우저 뷰의 이미지 압축 제한을 상향하고, Markdown 테이블 렌더링 시 발생하는 가로 떨림 현상을 해결했습니다. 또한 Windows 환경에서의 플러그인 설치 오류를 수정하고, tmux 내에서의 알림 표시 문제, 그리고 PDF 토큰 계산 정확도를 개선하여 대규모 문서 처리 시의 안정성을 확보했습니다.\n\n마지막으로 권한 설정, 인증 처리, 워크스페이스 규칙 파일의 경로 이탈 방지 등 전반적인 시스템의 보안과 권한 관리를 더욱 엄격하게 보강했습니다.",
-    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.32",
-    "category": "IDE & 개발 도구",
-    "source": "Antigravity CLI",
-    "author": "haofan",
-    "pubDate": "2026-12-16T06:48:49.000Z",
-    "fetchedAt": "2026-12-16T07:24:19.174Z",
-    "tags": [
-      "Antigravity",
-      "CLI",
-      "AI"
     ]
   }
 ]
