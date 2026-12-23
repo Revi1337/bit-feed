@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+    "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+    "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
+    "aiSummary": "GitHub의 Secret scanning 기능이 CrowdStrike와 GoDaddy에 대한 탐지 지원을 새롭게 추가하였습니다. 이번 업데이트를 통해 개발자가 사용하는 코드 내에 포함된 해당 서비스들의 인증 정보를 보다 효과적으로 식별하고 보안 사고를 방지할 수 있게 되었습니다. GitHub는 지속적으로 다양한 플랫폼의 탐지 범위를 확장하여 보안 수준을 강화하고 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-23T18:35:45.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "/blog/release/v27.0.0-alpha.0.5.0?1798042779644",
+    "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+    "summary": "Skip to content (https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0#main) (https://nodejs.org/en)Learn (https://nodejs.org/learn)About (https://nodejs.org/en/about)Download (https://nodejs.org/en/",
+    "aiSummary": "Node.js 27.0.0-alpha.0.5.0 버전이 릴리스되었습니다. 이번 업데이트는 주요 기능의 안정화와 더불어 다수의 기술적 개선 사항을 포함하고 있습니다.\n\n주요 변경 사항으로는 process.execve, util.getCallSites, util.diff가 안정화 버전으로 전환되었습니다. 또한 fs 모듈에 UTIME_NOW와 UTIME_OMIT 상수가 추가되었습니다. 문서화 측면에서는 async_hooks.createHook과 메시지 포트의 close 이벤트 등에 대한 지원 중단 예정 알림이 추가되었습니다.\n\n주요 라이브러리 및 의존성 업데이트도 진행되었습니다. zlib 라이브러리가 1.4 버전으로 업데이트되었으며, V8 엔진의 개선 사항이 반영되었습니다. 또한 googletest가 1.18.0 버전으로 업데이트되었습니다.\n\nQUIC 프로토콜 구현과 관련하여 다양한 수정 사항이 적용되었습니다. 서버 네임 충돌 방지, H3 클라이언트의 ORIGIN 버퍼링 제한, 자동 주소 검증 기능 추가, 연결 속도 제한 설정 개선 등이 포함되어 프로토콜의 안정성과 보안성이 강화되었습니다.\n\n이 외에도 crypto 모듈의 파라미터 유효성 검사 강화, 테스트 러너의 반복 기능 추가 및 성능 개선, HTTP 및 HTTP/2 관련 통신 오류 수정 등 전반적인 코드 품질 향상을 위한 작업이 다수 이루어졌습니다. 상세한 커밋 내역은 GitHub의 Node.js 저장소를 통해 확인할 수 있습니다.",
+    "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Antoine du Hamel",
+    "pubDate": "2026-12-23T16:19:39.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.6.3",
     "title": "1.6.3",
     "summary": "Added /diff to --remote-agent sessions, showing All Changes for remote Git repositories and Per Turn diffs without waking a stopped environment (Commit Tree is hidden). Custom status line scripts in -",
@@ -13,6 +45,40 @@
     "tags": [
       "Antigravity",
       "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "/blog/prisma-orm-8",
+    "title": "Prisma ORM 8 is here, and it's a big deal",
+    "summary": "Prisma ORM 8 is here, and it's ready for production on PostgreSQL. Meet the migration graph, a new query API, extensions, and built-in skills for your agent.",
+    "aiSummary": "Prisma ORM 8이 공식 출시되었으며 PostgreSQL 환경에서 즉시 운영 가능한 안정성을 확보했습니다.\n\n이번 업데이트의 핵심은 데이터베이스 마이그레이션 과정을 시각적으로 관리할 수 있는 Migration Graph 기능의 도입입니다. 또한 개발자의 생산성을 높이기 위한 새로운 Query API가 추가되었으며, 기능을 확장할 수 있는 Extensions 기능이 강화되었습니다.\n\n특히 AI 에이전트 개발을 지원하기 위해 에이전트용 Built-in Skills가 새롭게 포함되었습니다. 이를 통해 Prisma ORM 8은 최신 AI 기술과 데이터베이스 관리 기능을 결합하여 보다 효율적인 개발 환경을 제공합니다.",
+    "url": "https://www.prisma.io/blog/prisma-orm-8",
+    "category": "백엔드",
+    "source": "Prisma Blog",
+    "author": "Prisma Blog",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "Prisma",
+      "ORM",
+      "Database"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "aiSummary": "AI를 활용하여 완전히 편집 가능한 애니메이션을 제작하고 정교화하는 예술가들을 위한 기술적 프리뷰가 공개되었습니다. 해당 기술은 기존의 단순 생성 방식을 넘어 작업자가 애니메이션의 세부 요소를 직접 수정하고 제어할 수 있는 환경을 제공하는 데 중점을 둡니다. 아티스트들은 이 도구를 통해 AI가 생성한 결과물을 더욱 창의적이고 유연하게 다듬으며 고품질의 영상 세계를 구현할 수 있습니다.",
+    "url": "https://openai.com/index/animating-worlds",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
       "AI"
     ]
   },

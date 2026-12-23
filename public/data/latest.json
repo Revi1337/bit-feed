@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+    "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+    "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
+    "aiSummary": "GitHub의 Secret scanning 기능이 CrowdStrike와 GoDaddy에 대한 탐지 지원을 새롭게 추가하였습니다. 이번 업데이트를 통해 개발자가 사용하는 코드 내에 포함된 해당 서비스들의 인증 정보를 보다 효과적으로 식별하고 보안 사고를 방지할 수 있게 되었습니다. GitHub는 지속적으로 다양한 플랫폼의 탐지 범위를 확장하여 보안 수준을 강화하고 있습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-23T18:35:45.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
+    "id": "/blog/release/v27.0.0-alpha.0.5.0?1798042779644",
+    "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
+    "summary": "Skip to content (https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0#main) (https://nodejs.org/en)Learn (https://nodejs.org/learn)About (https://nodejs.org/en/about)Download (https://nodejs.org/en/",
+    "aiSummary": "Node.js 27.0.0-alpha.0.5.0 버전이 릴리스되었습니다. 이번 업데이트는 주요 기능의 안정화와 더불어 다수의 기술적 개선 사항을 포함하고 있습니다.\n\n주요 변경 사항으로는 process.execve, util.getCallSites, util.diff가 안정화 버전으로 전환되었습니다. 또한 fs 모듈에 UTIME_NOW와 UTIME_OMIT 상수가 추가되었습니다. 문서화 측면에서는 async_hooks.createHook과 메시지 포트의 close 이벤트 등에 대한 지원 중단 예정 알림이 추가되었습니다.\n\n주요 라이브러리 및 의존성 업데이트도 진행되었습니다. zlib 라이브러리가 1.4 버전으로 업데이트되었으며, V8 엔진의 개선 사항이 반영되었습니다. 또한 googletest가 1.18.0 버전으로 업데이트되었습니다.\n\nQUIC 프로토콜 구현과 관련하여 다양한 수정 사항이 적용되었습니다. 서버 네임 충돌 방지, H3 클라이언트의 ORIGIN 버퍼링 제한, 자동 주소 검증 기능 추가, 연결 속도 제한 설정 개선 등이 포함되어 프로토콜의 안정성과 보안성이 강화되었습니다.\n\n이 외에도 crypto 모듈의 파라미터 유효성 검사 강화, 테스트 러너의 반복 기능 추가 및 성능 개선, HTTP 및 HTTP/2 관련 통신 오류 수정 등 전반적인 코드 품질 향상을 위한 작업이 다수 이루어졌습니다. 상세한 커밋 내역은 GitHub의 Node.js 저장소를 통해 확인할 수 있습니다.",
+    "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Antoine du Hamel",
+    "pubDate": "2026-12-23T16:19:39.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "Node.js",
+      "JS"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.6.3",
     "title": "1.6.3",
     "summary": "Added /diff to --remote-agent sessions, showing All Changes for remote Git repositories and Per Turn diffs without waking a stopped environment (Commit Tree is hidden). Custom status line scripts in -",
@@ -13,6 +45,40 @@
     "tags": [
       "Antigravity",
       "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "/blog/prisma-orm-8",
+    "title": "Prisma ORM 8 is here, and it's a big deal",
+    "summary": "Prisma ORM 8 is here, and it's ready for production on PostgreSQL. Meet the migration graph, a new query API, extensions, and built-in skills for your agent.",
+    "aiSummary": "Prisma ORM 8이 공식 출시되었으며 PostgreSQL 환경에서 즉시 운영 가능한 안정성을 확보했습니다.\n\n이번 업데이트의 핵심은 데이터베이스 마이그레이션 과정을 시각적으로 관리할 수 있는 Migration Graph 기능의 도입입니다. 또한 개발자의 생산성을 높이기 위한 새로운 Query API가 추가되었으며, 기능을 확장할 수 있는 Extensions 기능이 강화되었습니다.\n\n특히 AI 에이전트 개발을 지원하기 위해 에이전트용 Built-in Skills가 새롭게 포함되었습니다. 이를 통해 Prisma ORM 8은 최신 AI 기술과 데이터베이스 관리 기능을 결합하여 보다 효율적인 개발 환경을 제공합니다.",
+    "url": "https://www.prisma.io/blog/prisma-orm-8",
+    "category": "백엔드",
+    "source": "Prisma Blog",
+    "author": "Prisma Blog",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "Prisma",
+      "ORM",
+      "Database"
+    ]
+  },
+  {
+    "id": "https://openai.com/index/animating-worlds",
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "aiSummary": "AI를 활용하여 완전히 편집 가능한 애니메이션을 제작하고 정교화하는 예술가들을 위한 기술적 프리뷰가 공개되었습니다. 해당 기술은 기존의 단순 생성 방식을 넘어 작업자가 애니메이션의 세부 요소를 직접 수정하고 제어할 수 있는 환경을 제공하는 데 중점을 둡니다. 아티스트들은 이 도구를 통해 AI가 생성한 결과물을 더욱 창의적이고 유연하게 다듬으며 고품질의 영상 세계를 구현할 수 있습니다.",
+    "url": "https://openai.com/index/animating-worlds",
+    "category": "인공지능",
+    "source": "OpenAI News",
+    "author": "OpenAI News",
+    "pubDate": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-23T20:47:15.368Z",
+    "tags": [
+      "OpenAI",
+      "LLM",
       "AI"
     ]
   },
@@ -2327,393 +2393,6 @@
     "tags": [
       "GitHub",
       "DevOps"
-    ]
-  },
-  {
-    "id": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "summary": "Dec 16, 2026\n                \n                \n                  |\n                \n              \n\n\n            \n            \n              \n                Today, we’re announcing Gemini Live 1 and ",
-    "aiSummary": "Google은 실시간 오디오 및 비디오 대화의 새로운 기준을 제시하는 Gemini Live 1과 Gemini Live Duplex 1을 공개했습니다. 두 모델은 Gemini 4 Live를 기반으로 하여 더욱 자연스러운 음성과 실시간 화면 이해 능력을 갖추었으며, Google AI Studio와 Live Interactions API를 통해 개발자가 직접 활용할 수 있습니다.\n\nGemini Live Duplex 1은 보고 듣고 말하는 것을 동시에 수행하는 풀 듀플렉스 모델입니다. 단순히 순서를 기다려 대화하는 방식에서 벗어나, 사용자가 대화 중에 끼어들거나 말을 끊어도 자연스럽게 반응하며 능동적인 청취 피드백을 제공합니다. 특히 대화 도중에도 카메라를 통해 실시간으로 시각 정보를 분석할 수 있어, 시각적 요소를 포함한 상호작용이 가능합니다. 성능 면에서도 Artificial Analysis의 Speech-to-Speech Index에서 1위를 차지하며 대화 품질과 작업 완료도 측면에서 최고 수준을 입증했습니다.\n\nGemini Live 1은 글로벌 규모의 음성 에이전트 구축에 최적화된 모델입니다. 70개 이상의 언어와 2000개 이상의 음성을 지원하며, 다국어 작업 수행 능력이 대폭 향상되었습니다. 복잡한 도구 호출을 수행하는 동안에도 끊김 없는 자연스러운 대화를 유지하도록 설계되었으며, 모바일의 Gemini 앱 업데이트를 통해 일반 사용자에게도 제공됩니다.\n\n개발자를 위한 지원도 강화되었습니다. 두 모델 모두 컨텍스트 캐싱 기능을 지원하여 비용 효율성을 높였으며, 실시간 오디오-비디오 모델의 성능을 측정하는 새로운 벤치마크인 LiveAV-Bench를 도입하였습니다. 또한 모든 생성 음성에는 SynthID 워터마크를 적용하여 보안성을 확보했습니다. 개발자는 Agora, LiveKit, Vercel 등 주요 플랫폼을 통해 실시간 미디어 스트리밍 인프라와 연동하여 서비스를 구축할 수 있습니다.",
-    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "category": "인공지능",
-    "source": "Google DeepMind",
-    "author": "Google DeepMind",
-    "pubDate": "2026-12-16T20:03:38.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "DeepMind",
-      "Gemini",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-    "aiSummary": "Google은 자연스럽고 실시간으로 이루어지는 오디오 및 비디오 대화의 기술적 한계를 확장하기 위해 Gemini Live 1과 Gemini Live Duplex 1을 새롭게 발표하였습니다. 이번 신규 모델들은 이전보다 더욱 정교하고 즉각적인 반응을 바탕으로 한층 향상된 사용자 경험을 제공하는 것을 목표로 합니다.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-    "category": "인공지능",
-    "source": "Google Gemini Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Slav Petrov"
-      ],
-      "title": [
-        "Vice President"
-      ],
-      "department": [
-        "Research at Google DeepMind"
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-16T20:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "Google",
-      "Gemini",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/blog/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
-    "title": "Move Your Emergent App From Vibe-Coded Prototype to Your Own MongoDB Atlas Cluster",
-    "summary": "With Emergent, you can now move a published app to a dedicated MongoDB Atlas cluster in your own Atlas organization without rewriting its data layer, and Emergent copies the data, creates the database",
-    "aiSummary": "Emergent 플랫폼에서 개발한 애플리케이션을 데이터 레이어 수정 없이 사용자가 직접 관리하는 MongoDB Atlas 클러스터로 이전하는 방법과 그 이점을 설명합니다. 초기 MVP 단계에서는 Emergent에서 제공하는 관리형 데이터베이스가 효율적이지만, 엔터프라이즈 고객 확보 후 데이터 레지던시, 보안 규정 준수, 감사 요구사항 등이 발생할 때 전용 클러스터로의 전환이 필요합니다.\n\n이전 과정은 Emergent의 게시 화면에서 데이터베이스 탭을 통해 수행됩니다. OAuth 2.0 방식을 통해 Atlas 조직에 대한 권한을 부여하고, 대상 클러스터를 선택하면 플랫폼이 자동으로 데이터를 복사하고 연결 설정을 완료합니다. 이 과정에서 애플리케이션 코드를 수정할 필요가 없으며, 이전이 완료되면 데이터 소유권, 지역 선택, 암호화 키 관리, 보안 정책 수립 등 모든 권한을 사용자가 직접 통제할 수 있습니다.\n\n전용 클러스터로 이전한 후에는 기업 요구사항에 맞춘 보안 강화가 가능합니다. 여기에는 고객 관리형 키 암호화, 데이터베이스 감사 활성화, 연속 백업 설정 등이 포함됩니다. 또한, 전용 환경에서는 MongoDB Vector Search를 활용할 수 있어, 단순히 키워드를 매칭하는 수준을 넘어 문맥을 이해하는 시맨틱 검색 기능을 구현할 수 있습니다.\n\nMongoDB Vector Search의 자동 임베딩 기능을 사용하면 별도의 파이프라인 구축 없이도 트랜잭션 설명을 벡터화하고 자연어 검색을 지원할 수 있습니다. 단, 자동 임베딩 시 데이터가 외부 인퍼런스 엔드포인트를 거칠 수 있으므로 엄격한 데이터 보안이 필요한 개인정보는 주의가 필요합니다. 이전 이후에도 개발자는 Emergent 플랫폼에서 기존과 동일한 방식으로 프롬프트를 사용하여 앱을 수정하고 배포할 수 있으며, 실제 데이터베이스 연결만 사용자가 구축한 안전한 인프라로 연결된 상태를 유지합니다.",
-    "url": "https://www.mongodb.com/company/blog/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-12-16T19:57:33.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-    "title": "Assign code scanning alerts to agentic autofix via REST API",
-    "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…\n",
-    "aiSummary": "GitHub는 REST API를 통해 동일한 리포지토리에 존재하는 최대 25개의 code scanning alert를 하나의 agentic autofix 세션에 할당할 수 있는 기능을 새롭게 제공합니다.\n\n이번 업데이트를 통해 사용자는 웹 인터페이스에서 수동으로 선택하던 방식과 동일한 워크플로우를 자동화할 수 있게 되었습니다. 이를 통해 개발자는 보안 취약점 수정 과정을 더욱 효율적으로 관리하고 생산성을 높일 수 있습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-16T19:42:21.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://www.php.net/archive/2026.php#2026-12-16-1",
-    "title": "Upcoming Critical PHP Security Release",
-    "summary": "The PHP security team announces upcoming security releases\n        \n      scheduled for Thursday, 17 December 2026, between 14:00 and\n        14:30 UTC.\n\n        These releases are part of PHP’s regul",
-    "aiSummary": "PHP 보안 팀은 현지 시각 기준으로 2026년 12월 17일 14시부터 14시 30분 사이에 정기 보안 업데이트를 실시할 예정입니다. 이번 업데이트는 현재 지원 중인 모든 PHP 버전에 적용되며, 이 중에는 가장 높은 심각도인 CRITICAL 등급의 취약점이 포함되어 있습니다.\n\n해당 CRITICAL 등급의 문제는 비표준 설정이나 흔하지 않은 구성 환경에서 주로 발생합니다. 상세한 기술 정보와 수정된 버전 번호는 업데이트 배포와 동시에 공개될 예정입니다. 보안 유지를 위해 사용자들은 업데이트가 공개되는 즉시 신속하게 업그레이드를 준비할 것을 권장합니다.",
-    "url": "https://www.php.net/index.php#2026-12-16-1",
-    "category": "프로그래밍 언어",
-    "source": "PHP News",
-    "author": "PHP News",
-    "pubDate": "2026-12-16T18:30:14.000Z",
-    "fetchedAt": "2026-12-17T03:20:40.185Z",
-    "tags": [
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
-    "title": "Closing the loop from AI insights to action with one semantic model",
-    "summary": "Many enterprises are ready to move beyond having AI answer questions to actually helping run the business. Yet the hardest part is still unsolved: taking an insight from an AI agent and using it to sa",
-    "aiSummary": "현재 기업용 AI는 데이터에서 인사이트를 도출하는 수준을 넘어 실제 비즈니스 시스템을 직접 운용하는 단계로 나아가고 있습니다. 하지만 AI가 도출한 통찰을 실제 시스템에 안전하게 적용하는 과정에서는 여전히 기술적, 운영적 한계가 존재합니다. 특히 AI가 비즈니스 용어와 기술적 명령어 사이의 의미 차이를 이해하지 못하거나, 특정 동작이 시스템 전체에 미칠 잠재적 영향을 미리 예측하지 못하는 문제가 신뢰성 있는 자동화를 저해하고 있습니다.\n\n구글 클라우드는 이러한 문제를 해결하기 위해 인사이트와 행동을 하나로 연결하는 의미론적 모델을 제안합니다. 이 모델은 AI가 단순히 API를 호출하는 것이 아니라 비즈니스 컨텍스트를 이해하도록 돕습니다. 구체적으로는 근거 있는 입력값을 바탕으로 작동하고, 변경 사항의 영향을 사전에 정의하며, 확정적인 규칙을 통해 위험한 작업을 차단하고, 필요 시 변경 사항을 되돌릴 수 있는 기능을 포함합니다. 이러한 구조는 AI 에이전트가 비즈니스 목표에 부합하는 안전한 결정을 내리게 하며, 그 결과가 다시 다음 인사이트에 반영되는 연속적인 피드백 루프를 형성합니다.\n\n이러한 체계를 실현하기 위해 업계는 Apache Ossie를 중심으로 오픈 표준을 마련하고 있습니다. Apache Ossie는 비즈니스 로직과 데이터 간의 일관된 정의를 공유함으로써, 특정 플랫폼에 종속되지 않고 다양한 도구와 에이전트가 동일한 의미론적 모델을 사용할 수 있도록 지원합니다. 구글 클라우드는 이러한 오픈 표준을 Agentic Data Cloud에 통합하여 기업이 AI 에이전트를 통해 신뢰할 수 있는 자동화 시스템을 구축할 수 있도록 지원하고 있으며, 모든 산업군이 Apache Ossie 커뮤니티에 참여하여 표준화 작업에 동참할 것을 권장합니다.",
-    "url": "https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Bei Li"
-      ],
-      "title": [
-        "Principal Engineer"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-16T18:30:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
-    "title": "Deprecating webpack support as Next.js moves to Turbopack",
-    "summary": "Next.js 17 will remove webpack support in early 2027, making Turbopack the sole bundler in Next.js. Next.js 16 LTS is extended through late 2028.",
-    "aiSummary": "Next.js는 2027년 초에 출시될 Next.js 17부터 webpack 지원을 완전히 중단합니다. 이에 따라 Turbopack이 Next.js의 유일한 번들러로 자리 잡게 됩니다. 또한 Next.js 16 LTS 버전의 지원 기간은 2028년 하반기까지 연장될 예정입니다.",
-    "url": "https://nextjs.org/blog/deprecating-webpack-support-as-nextjs-moves-to-turbopack",
-    "category": "프론트엔드",
-    "source": "Next.js Blog",
-    "author": "Next.js Blog",
-    "pubDate": "2026-12-16T18:00:00.000Z",
-    "fetchedAt": "2026-12-17T14:29:21.992Z",
-    "tags": [
-      "Next.js",
-      "React"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-rust-go-0-4-0",
-    "title": "Laravel Rust and Go v0.4: Unique Jobs, Precognition",
-    "summary": "Laravel Rust and Laravel Go 0.4.0 add unique queue jobs, live form validation with Precognition, filtered eager loads, and authentication events.\nThe post Laravel Rust and Go v0.4: Unique Jobs, Precog",
-    "aiSummary": "Laravel Rust 및 Laravel Go 버전 0.4.0이 새롭게 공개되었습니다. 이번 업데이트를 통해 특정 작업이 중복으로 처리되지 않도록 방지하는 Unique Queue Jobs 기능이 추가되었습니다.\n\n또한 실시간 폼 검증을 지원하는 Precognition 기능과 데이터를 효율적으로 불러오기 위한 필터링 된 Eager Loads 기능이 포함되었습니다. 이외에도 인증 관련 프로세스를 관리할 수 있는 Authentication Events 기능이 도입되어 개발자의 편의성을 높였습니다.",
-    "url": "https://laravel-news.com/laravel-rust-go-0-4-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Paul Redmond",
-    "pubDate": "2026-12-16T17:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-    "title": "Connect Gemini agents to any Oracle database with ADK, MCP, and A2UI",
-    "summary": "Most AI demos assume your data sits neatly in one modern database behind one modern API. Anyone running production systems knows better. Enterprise records often span Oracle Autonomous AI Database, Ex",
-    "aiSummary": "기업 내 산재한 다양한 Oracle 데이터베이스 환경에서 Gemini를 효율적으로 활용하기 위한 에이전트 아키텍처가 공개되었습니다. 해당 솔루션은 ADK를 사용하여 중앙 제어 에이전트를 구축하고, 이를 통해 4개의 하위 에이전트와 A2A 프로토콜 및 5가지 MCP 옵션을 연동하는 방식을 채택합니다. 이를 통해 복잡한 데이터 복제나 별도의 ETL 과정 없이 실시간으로 운영 중인 Oracle 데이터베이스에 접근할 수 있습니다.\n\n시스템은 인터페이스 및 AI 경험 계층, 다중 에이전트 제어 평면, 데이터 실행 계층의 3단계 구조로 설계되었습니다. 비즈니스 분석가는 단일 채팅 창에서 자연어로 질문하여 데이터 조회는 물론 차트 시각화, KPI 카드 확인, 승인 기반의 데이터 업데이트까지 수행할 수 있습니다. 특히 A2UI와 MCP Apps를 활용하여 결과값을 단순히 텍스트로 출력하는 것이 아니라 대화창 내에서 직접 상호작용 가능한 대시보드와 양식으로 구현합니다.\n\n네트워크 보안과 데이터 거버넌스 측면에서는 각 데이터베이스의 환경에 최적화된 5가지 MCP 백엔드를 지원합니다. 데이터 관리자는 기존의 데이터베이스 보안 정책과 VPC 경계를 유지하면서도, 최소 권한 원칙에 따라 에이전트의 읽기 및 쓰기 작업을 제어할 수 있습니다. 모든 쓰기 작업은 인간의 승인을 거치며 JSON 스냅샷 형태의 감사 로그가 생성되어 데이터 무결성을 보장합니다.\n\n이 아키텍처는 Oracle AI Database@Google Cloud를 포함하여 Compute Engine의 Oracle Database 19c와 같은 레거시 시스템까지 통합적으로 관리할 수 있게 합니다. 기업들은 이 구성을 통해 기존 데이터 인프라를 그대로 활용하면서도 최신 AI 기술을 도입하여 운영 효율성을 높이고 데이터 활용의 진입 장벽을 낮출 수 있습니다.",
-    "url": "https://cloud.google.com/blog/topics/developers-practitioners/connect-agents-to-any-oracle-database-with-adk-mcp-and-a2ui/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Anwar Belayachi"
-      ],
-      "title": [
-        "Partner AI Engineer"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-16T17:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-    "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
-    "summary": "Processing more than one trillion programmatic ad bid requests and six billion events every day forces hard engineering trade-offs between query speed, pipeline stability, and storage bills. When your",
-    "aiSummary": "Moloco는 매일 1조 건 이상의 광고 입찰 요청과 60억 건의 이벤트를 처리하는 대규모 데이터를 효율적으로 관리하기 위해 Google Cloud의 borderless Lakehouse와 Apache Iceberg를 결합한 새로운 데이터 파이프라인 아키텍처를 도입했습니다. 기존에는 BigQuery를 중심으로 데이터를 처리했으나 대용량 로그 스트림의 비용과 메모리 과부하 문제로 인해 스토리지와 컴퓨팅을 분리하는 방식으로 전환했습니다.\n\n이 과정에서 Moloco는 Managed Service for Apache Spark를 도입하여 대규모 데이터 처리 효율을 극대화했습니다. 특히 파이프라인 런타임을 평균 65퍼센트 단축하고 일부 작업에서는 80퍼센트까지 성능을 개선했으며 OOM 오류를 제거하여 시스템 안정성을 크게 높였습니다. 또한 파이프라인의 멱등성을 보장하기 위해 시간 단위의 Iceberg 파티셔닝 전략을 적용하고 재실행 시 데이터 중복 없이 파티션 스냅샷을 교체하는 방식을 설계했습니다.\n\n기술적인 세부 최적화 전략도 돋보입니다. 계산 집약적인 Python 로직을 Java UDF로 대체하여 실행 병목을 해소하고 메모리 부족 시 데이터를 디스크로 넘기는 방식을 채택했습니다. 대규모 테이블 조인 시에는 공통 키를 기준으로 테이블을 버킷팅하고 Spark의 Storage Partitioned Join을 활용하여 네트워크 셔플을 방지함으로써 컴퓨팅 비용을 대폭 절감했습니다.\n\n현재 Moloco는 개방형 Iceberg 표준을 기반으로 데이터 접근성을 높여 데이터 분석가와 ML 엔지니어는 물론 AI 에이전트까지 협업할 수 있는 환경을 구축하고 있습니다. 향후에는 Gemini 등을 활용하여 파이프라인 개발 지원과 인프라 모니터링 및 동적 튜닝 작업을 더욱 고도화할 계획입니다. 이번 사례는 고성능 데이터 플랫폼을 구축하려는 기업들에게 스토리지와 컴퓨팅의 분리, 적절한 파티셔닝 설계, 셔플 없는 조인 처리, 언어별 강점을 조합한 최적화 전략이 효과적임을 보여줍니다.",
-    "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Praveen Akunuru"
-      ],
-      "title": [
-        "Customer Engineer"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-16T17:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-    "title": "Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming",
-    "summary": "Black Friday and Cyber Monday just wrapped up. If your streaming pipelines hit scaling lag during the surge (or stayed over-provisioned all week to play it safe), there is a better way to handle your ",
-    "aiSummary": "Google Cloud는 Dataflow Streaming Engine에서 데이터 처리 효율과 비용 최적화를 동시에 달성할 수 있도록 스케줄 기반 자동 확장과 유연한 지연 시간 계층 기능을 정식 출시했습니다. 기존의 반응형 자동 확장은 트래픽 급증 이후에 대응하는 구조라 지연 시간이 발생하거나, 이를 방지하기 위해 불필요한 유휴 자원을 유지해야 하는 비효율이 있었습니다. 이번 업데이트를 통해 사용자는 의도에 기반한 선제적 대응이 가능해졌습니다.\n\n새롭게 도입된 지연 시간 계층 기능은 처리 우선순위에 따라 low, medium, high 중 하나를 선택할 수 있게 합니다. 실시간성이 중요한 작업은 low 계층을, 운영 대시보드 등은 medium을, 지연 허용도가 높은 로그 수집 등은 high 계층을 설정하여 작업의 긴급도와 리소스 효율 간의 균형을 맞출 수 있습니다. 각 계층은 백로그 임계값에 따라 확장 및 축소 기준이 달라지며, 이를 통해 처리 성능과 비용을 정밀하게 제어할 수 있습니다.\n\n스케줄 기반 자동 확장은 예정된 트래픽 급증을 미리 대비할 수 있는 도구입니다. 사용자는 cron 형식으로 스케줄을 설정하여 특정 시간에 워커 수, CPU 타겟, 지연 시간 계층을 자동으로 조정할 수 있습니다. 이를 통해 외부 스크립트 없이도 이벤트나 피크 타임에 맞춰 선제적인 자원 할당이 가능하며, 다중 스케줄 설정 시 우선순위 기능을 통해 복잡한 부하 패턴에도 유연하게 대처할 수 있습니다.\n\n이러한 기능들은 별도의 추가 비용 없이 기존 Dataflow 리소스 요금 체계 내에서 제공됩니다. 관리형 서비스로서 운영 복잡성을 제거하고, 고정적인 피크 타임 관리나 예측 가능한 트래픽 변화에 효율적으로 대응함으로써 인프라 비용 절감과 운영 생산성 향상을 동시에 지원합니다.",
-    "url": "https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Naireen Hussain"
-      ],
-      "title": [
-        "Software Engineer"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-16T17:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
-    "title": "Run Swarm and Orchestrator in Google Antigravity as a team",
-    "summary": "When you catch wind of a new multi-agentic workflow to try, or a new frontier model like Gemini 4 Neon launches, there’s real pressure (and excitement) to test it on your own work. These models and wo",
-    "aiSummary": "Google Cloud는 기업용 환경에서 개발 생산성을 높이기 위해 Google Antigravity 플랫폼에 Swarm과 Orchestrator 기능을 새롭게 도입했습니다. 이 도구들은 보안 및 비용 제약 내에서 최신 모델인 Gemini 4 Neon 등을 효율적으로 활용할 수 있도록 지원합니다.\n\nSwarm은 대규모 작업을 개별적인 소규모 작업으로 분할하여 병렬 처리하는 기술입니다. 단일 에이전트 작업 시 발생하는 문맥 오염이나 지연 문제를 해결하며, 여러 에이전트가 독립적으로 코드를 수정하고 테스트를 수행하여 복잡한 프로젝트의 처리 시간을 획기적으로 단축합니다. 사용자는 Swarm UI를 통해 전체 진행 상황을 모니터링하고 조정할 수 있습니다.\n\nOrchestrator는 단일 스레드 작업의 효율성을 개선하기 위한 기능으로, 다단계 추론에 최적화된 Gemini 4 Carbon과 빠른 처리를 담당하는 Gemini 4 Hydrogen을 하나의 대화 흐름 속에서 결합합니다. 이를 통해 심층적인 추론 능력을 유지하면서도 연산 쿼터 사용량을 약 24% 줄이고 완료 속도를 약 19% 향상하는 결과를 얻었습니다.\n\n두 도구는 개별적으로 사용하거나 조합하여 사용할 수 있습니다. 복잡한 다중 패키지 마이그레이션과 같이 규모가 큰 작업에서는 Orchestrator와 Swarm을 함께 적용하여 병렬 처리의 속도와 모델의 추론 효율성을 극대화할 수 있습니다.\n\n기업을 위한 거버넌스 기능도 함께 제공됩니다. 클라우드 관리자는 팀별로 Swarm 사용 권한을 제어할 수 있으며, 통합된 쿼터 관리 시스템을 통해 개별 개발자의 과도한 자원 사용을 방지하고 비용을 예측 가능하게 관리할 수 있습니다. 또한 모든 세션은 Google Cloud의 기업용 데이터 보호 정책이 적용되어 코드나 프롬프트를 AI 학습에 활용하지 않습니다.",
-    "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Kevin Flores"
-      ],
-      "title": [
-        "Outbound Product Manager"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-16T17:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-    "title": "MCP Apps in the GitHub Copilot app",
-    "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.\nThe post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog.",
-    "aiSummary": "GitHub Copilot 앱에서 대화형 MCP(Model Context Protocol) Apps를 퍼블릭 프리뷰 형태로 사용할 수 있게 되었습니다. 이제 개발자는 MCP를 활용하여 Copilot 환경 내에서 외부 데이터나 도구와 더욱 원활하게 상호작용할 수 있습니다. 이번 업데이트를 통해 GitHub Copilot의 활용 범위와 확장성이 한층 강화될 것으로 기대됩니다.",
-    "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-16T16:50:08.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
-    "title": "New IP ranges for GitHub Enterprise Importer",
-    "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:\nThe post New IP ranges for GitHub En",
-    "aiSummary": "GitHub Enterprise Cloud로의 마이그레이션을 위해 허용 목록을 설정한 사용자는 인프라 전환의 일환으로 6개의 새로운 아웃바운드 IP 범위를 추가해야 합니다. 이번 조치는 GitHub Enterprise Importer 서비스의 변경 사항에 따른 필수적인 업데이트입니다. 해당 IP 범위를 미리 확인하여 구성 환경에 적용해야 서비스 이용에 차질이 없습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-16T16:11:41.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "summary": "Dec 16, 2026\n                \n                \n                  |\n                \n              \n\n\n            \n            \n              \n                Gemini Titanium is our frontier cybersecur",
-    "aiSummary": "Google DeepMind는 사이버 보안 방어에 특화된 최신 AI 모델인 Gemini Titanium을 공개했습니다. 이 모델은 취약점 탐지, 악성코드 역공학, 침투 테스트, 패치 생성 등 7가지 핵심 사이버 보안 분야에서 최상의 성능을 발휘하도록 설계되었습니다.\n\nGemini Titanium은 기존 범용 모델을 뛰어넘는 보안 성능을 제공하며, 특히 Chromium 코드베이스에서 기존 모델 대비 5배 많은 취약점을 발견하고 97% 이상의 정확도로 고품질 패치를 생성하는 성과를 보였습니다. 또한 Wiz의 Red Agent와 같은 도구에 통합되어 복잡한 클라우드 환경의 공격 경로를 신속하게 식별하는 등 실제 보안 검증 작업에서도 탁월한 능력을 입증했습니다.\n\n보안 강화를 위해 Google은 새로운 운영 체계인 Fairwind Beacon을 도입했습니다. 이 계층은 매우 엄격한 심사를 통과한 파트너와 주요 인프라 운영자, 정부 기관 등에만 제공됩니다. 이를 통해 고도로 통제된 환경에서 Gemini Titanium의 기술을 활용해 실질적인 방어 체계를 구축하고 기업의 보안 위협을 선제적으로 차단하는 것을 목표로 합니다.\n\n현재 이 모델은 Armadin, Chainguard, CrowdStrike, Palo Alto Networks, Snowflake 등 주요 기업들과 협력하여 실제 보안 파이프라인에 적용되고 있습니다. 외부 보안 연구원들을 대상으로 진행된 초기 테스트에서는 48시간 만에 100개 이상의 제로데이 취약점이 보고되는 등 그 잠재력이 확인되었으며, Google은 이러한 연구 결과를 바탕으로 책임 있는 공개와 지속적인 방어 기술 고도화를 추진할 계획입니다.",
-    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "category": "인공지능",
-    "source": "Google DeepMind",
-    "author": "Google DeepMind",
-    "pubDate": "2026-12-16T16:00:35.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "DeepMind",
-      "Gemini",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-    "aiSummary": "Gemini Titanium은 사이버 방어 분야에서 최첨단 성능을 발휘하도록 설계된 Google의 최신 사이버 보안 특화 모델입니다. 이 모델은 고도화되는 사이버 위협에 대응하여 방어 체계를 강화하고 보안 운영의 효율성을 높이는 역할을 수행합니다. Google은 Gemini Titanium을 통해 최전선 사이버 방어 역량을 한층 더 발전시키고자 합니다.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "category": "인공지능",
-    "source": "Google Gemini Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Raluca Ada Popa"
-      ],
-      "title": [
-        "Distinguished Research Scientist, Google DeepMind"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-16T16:00:00.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "Google",
-      "Gemini",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://www.percona.com/?p=57724",
-    "title": "Percona Operator for MongoDB 1.24.0: Storage Shrinking, VPA Vertical Scaling, ClusterSync High Availability, and More",
-    "summary": "Percona Operator for MongoDB 1.24.0 helps you spend less on your database and sleep better at night. It fixes three problems that used to need manual work: Storage that never shrinks: you remove old c",
-    "aiSummary": "Percona Operator for MongoDB 1.24.0 버전은 데이터베이스 운영 효율성을 높이고 관리자의 수동 작업을 줄이는 데 중점을 두고 출시되었습니다.\n\n가장 먼저 스토리지 축소 기능을 통해 사용하지 않는 컬렉션을 삭제하거나 데이터 용량이 예상보다 적을 때 불필요하게 차지하던 볼륨 크기를 자동으로 줄여 비용을 최적화합니다.\n\n또한 VPA(Vertical Pod Autoscaler) 지원이 추가되어 리소스 요구량을 수동으로 예측할 필요 없이 워크로드 상황에 따라 Pod 크기를 지능적으로 확장할 수 있습니다.\n\n데이터 복제와 관련해서는 ClusterSync 기능을 통해 고가용성을 강화하였으며 이를 통해 시스템의 안정성을 높이고 운영 부담을 크게 개선하였습니다.",
-    "url": "https://www.percona.com/blog/percona-operator-for-mongodb-1-24-0-storage-shrinking-vpa-vertical-scaling-clustersync-high-availability/",
-    "category": "데이터베이스",
-    "source": "MySQL Blog (Percona)",
-    "author": "Slava Sarzhan",
-    "pubDate": "2026-12-16T15:11:14.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "MySQL",
-      "Database"
     ]
   }
 ]
