@@ -16,6 +16,22 @@
     ]
   },
   {
+    "id": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+    "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their\nown process ID (PID) limits. This builds on the node-level PID limiting that\nhas been available since Kubernetes 1.14, ",
+    "aiSummary": "Kubernetes v1.38 버전에서 파드별 프로세스 ID(PID) 제한을 설정할 수 있는 새로운 알파 기능이 도입되었습니다. 기존의 노드 레벨 PID 제한은 노드 전체의 안전을 보장하지만, 신뢰할 수 없는 워크로드와 인프라용 파드가 섞여 있는 환경에서 유연성이 부족하다는 한계가 있었습니다. 이를 해결하기 위해 사용자는 파드 사양의 spec.resources.limits.pids 항목을 통해 특정 파드에 독립적인 PID 제한을 적용할 수 있게 되었습니다.\n\n해당 기능은 cgroup v2를 사용하는 리눅스 노드에서만 지원되며, kube-apiserver와 kubelet에서 PerPodPIDLimit 기능 게이트를 활성화해야 사용 가능합니다. 설정된 PID 제한은 노드의 기존 설정인 podPidsLimit를 초과할 수 없으며, 만약 지정된 값이 노드 제한보다 크다면 노드 설정값으로 자동으로 제한됩니다.\n\n이 기능은 AI 에이전트 샌드박스나 CI 러너와 같이 보안이 중요한 워크로드의 격리 수준을 높이는 데 효과적입니다. 반면 인프라용 파드에는 별도의 제한을 두지 않음으로써 중요한 프로세스가 중단되는 일을 방지할 수 있습니다. \n\n현재는 알파 단계로 몇 가지 제한 사항이 존재합니다. LimitRange를 통한 기본값 설정이 지원되지 않으며, 기능 게이트를 비활성화할 경우 해당 설정이 포함된 실행 중인 파드가 실패 처리될 수 있습니다. 향후 베타 버전에서는 기본 활성화와 함께 LimitRange 지원, 상태 리포팅 기능 등이 추가될 예정입니다.",
+    "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-23T18:30:00.000Z",
+    "fetchedAt": "2026-12-24T03:30:03.559Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
     "id": "/blog/release/v27.0.0-alpha.0.5.0?1798042779644",
     "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
     "summary": "Skip to content (https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0#main) (https://nodejs.org/en)Learn (https://nodejs.org/learn)About (https://nodejs.org/en/about)Download (https://nodejs.org/en/",
@@ -2154,245 +2170,6 @@
       "Supabase",
       "PostgreSQL",
       "BaaS"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-    "title": "GitHub Copilot is now generally available in Xcode",
-    "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…",
-    "aiSummary": "Xcode 16.2 버전부터 GitHub Copilot을 별도의 베타 버전 설치 없이 Xcode 내장 코딩 어시스턴트에서 정식으로 사용할 수 있게 되었습니다. 이번 정식 출시를 통해 개발자들은 Xcode 환경 안에서 GitHub Copilot이 제공하는 에이전트 기반의 코딩 지원 기능을 원활하게 활용할 수 있게 되었습니다. 이는 애플 플랫폼 개발 과정에서 코드 자동 완성 및 생산성 향상을 위한 강력한 도구가 될 것으로 전망됩니다.",
-    "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-17T01:09:56.000Z",
-    "fetchedAt": "2026-12-17T03:20:40.185Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a",
-    "title": "Spring AI Agent meets A2A: calling and exposing agents across the network",
-    "summary": "In the recent Spring AI Agent announcement post (https://spring.io/blog/2026/12/03/spring-ai-agent-announcement), we promised a closer look at A2A support.\nLast week, Inside ModelGraphAgent (https://s",
-    "aiSummary": "Spring AI Agent는 A2A라는 오픈 프로토콜을 도입하여 네트워크를 통해 서로 다른 프레임워크나 언어로 작성된 에이전트 간의 상호 운용성을 지원합니다. 이를 통해 로컬 에이전트가 원격 에이전트를 마치 자신의 일부처럼 호출하거나, 반대로 로컬 에이전트를 외부에서 호출할 수 있는 서버로 노출하는 것이 가능해졌습니다.\n\nA2A 프로토콜은 에이전트 카드라는 JSON 문서를 통해 이름, 기술, 인터페이스 정보를 정의하며, JSON-RPC, HTTP+JSON, gRPC 등 다양한 전송 계층을 지원합니다. Spring AI Agent는 A2A Java SDK를 기반으로 클라이언트와 서버 양방향을 모두 지원하며, 별도의 복잡한 설정 없이도 도메인 객체를 A2A 데이터 형식으로 자동 변환해 줍니다.\n\n특히 중요한 특징은 네트워크를 넘나드는 인간의 개입인 휴먼 인 더 루프 기능입니다. A2A를 사용하면 에이전트가 작업 중 인간의 승인을 기다려야 하는 상태에서 로컬과 원격 에이전트 모두 중단 지점을 저장하고, 나중에 인간이 응답하면 작업을 재개할 수 있습니다. 이 과정에서 에이전트는 상태를 유지하며 애플리케이션 재시작 등에도 작업 내용을 보존할 수 있습니다.\n\n클라이언트 측에서는 A2ARemoteAgent를 통해 원격 에이전트를 그래프의 한 노드로 쉽게 통합할 수 있고, 서버 측에서는 AdvertisedAgent 빈을 등록하여 특정 에이전트를 외부로 공개할 수 있습니다. 현재 이러한 기능은 Spring AI Agent 깃허브 저장소에서 인큐베이팅 프로젝트로 제공되고 있습니다.",
-    "url": "https://spring.io/blog/2026/12/17/spring-ai-agent-meets-a2a",
-    "category": "백엔드",
-    "source": "Spring Engineering",
-    "author": "ilayaperumalg",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
-    "title": "Spring Data 2026.1.1, 2026.0.4 and 2025.1.10 released",
-    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
-    "aiSummary": "Broadcom은 Spring Data 프로젝트의 유지보수 업데이트 버전인 2026.1.1, 2026.0.4, 2025.1.10을 새롭게 발표하였습니다.\n\n이번 릴리스는 기존 Spring Data 프레임워크의 안정성을 강화하고 버그를 수정하는 데 중점을 두었습니다. 개발자들은 프로젝트의 안정적인 운영을 위해 각 버전에 맞는 최신 업데이트를 적용할 것을 권장합니다.",
-    "url": "https://spring.io/blog/2026/12/17/spring-data-2026-1-1-and-2026-0-4-and-2025-1-10-released",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "christophstrobl",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
-    "title": "Spring Web Services 5.1.1 and 5.0.5 available now",
-    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
-    "aiSummary": "Broadcom이 Spring Web Services의 새로운 버전인 5.1.1과 5.0.5를 공식 출시했습니다. 이번 업데이트는 기존 소프트웨어의 안정성과 유지보수를 위한 정기적인 릴리스입니다. 사용자는 해당 버전들을 통해 향상된 안정성을 확보할 수 있습니다.",
-    "url": "https://spring.io/blog/2026/12/17/spring-ws-5-1-1-and-5-0-5-available-now",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "snicoll",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "tag:blog.golang.org,2013:blog.golang.org/go-256ecc-pqc",
-    "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
-    "summary": "The Go Blog\nGo, 256-bit ECC, and Post-Quantum Cryptography\nOn December 2, 2026, the U.S. National Security Agency issued an advisory\nurging an immediate transition to post-quantum cryptography followi",
-    "aiSummary": "미국 국가안보국이 최근 양자 암호 관련 위협에 대응하여 즉각적인 전환을 권고함에 따라 Go 프로젝트 팀은 최신 버전인 Go 1.27.5 및 Go 1.26.12를 통해 보안 업데이트를 발표했습니다. 이번 업데이트의 핵심은 양자 컴퓨터의 공격으로부터 데이터를 보호하기 위한 포스트 양자 암호 체계의 도입입니다.\n\nGo 체크섬 데이터베이스는 기존의 Ed25519 서명 외에 새로운 ML-DSA-44 서명을 추가하여 공급망 보안을 강화했습니다. 또한 crypto/tls 패키지는 양자 내성 하이브리드 키 교환 방식인 X25519MLKEM768을 기본으로 설정하며 TLS 1.3 통신에서 보안성을 높였습니다. 다만 이러한 변화는 핸드셰이크 과정에서 더 많은 CPU 자원을 소모하며, 일부 레거시 서버와의 연결 시 지연 시간이 발생할 수 있습니다. 개발자는 GODEBUG 설정을 통해 특정 정책을 강제하거나 기존 동작 방식을 조정할 수 있습니다.\n\nTLS 인증 부문에서는 아직 포스트 양자 암호화가 완전히 대중화되지 않았으나, Go 팀은 향후 공개 신뢰 인증서의 P-256 사용이 중단될 것에 대비해 점진적인 변화를 준비 중입니다. 현재는 비공개 루트를 사용하는 경우 ML-DSA 인증서를 활용할 수 있습니다.\n\nSSH 패키지 역시 golang.org/x/crypto v0.38.0 이상에서 mlkem768x25519-sha256 키 교환을 지원하며 보안이 강화되었습니다. OpenSSH와의 호환성을 고려한 다양한 설정 옵션이 제공되며, 호스트 키 인증 방식 또한 점진적으로 개선되고 있습니다.\n\n마지막으로 이번 업데이트에는 FIPS 140-3 규정을 준수하는 Go Cryptographic Module v1.26.0이 포함되었습니다. 이 모듈은 ML-DSA를 공식 지원하며, GOFIPS140=v1.26.0 설정을 통해 사용할 수 있습니다. Go 프로젝트 팀은 앞으로도 양자 암호 전환 과정에서 사용자들이 겪는 불편을 최소화하고 기술적 변화를 지속적으로 모니터링할 예정입니다.",
-    "url": "https://go.dev/blog/go-256ecc-pqc",
-    "category": "프로그래밍 언어",
-    "source": "The Go Blog",
-    "author": "Filippo Valsorda (Geomys) and Neal Patel (Google)",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "Go"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/17/spring-batch-6",
-    "title": "Spring Batch 6.1.1 and 6.0.7 available now!",
-    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
-    "aiSummary": "Spring Batch 6.1.1 버전과 6.0.7 버전이 새롭게 출시되었습니다. 이번 업데이트는 안정성 향상과 보안 강화를 목적으로 하며, 해당 프레임워크를 사용하는 개발자들은 최신 버전으로의 전환을 권장합니다. 각 버전별 구체적인 변경 사항과 개선점은 공식 Spring 공식 홈페이지를 통해 확인할 수 있습니다.",
-    "url": "https://spring.io/blog/2026/12/17/spring-batch-6",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "fmbenhassine",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
-    "title": "On Rails — David Sojevic & Josef Strzibny: One Search Model, 160 Engines",
-    "summary": "David Sojevic is an engineering director and Josef Strzibny is a Ruby developer advocate at SerpApi, which turns search results and other public web pages into structured data from a Rails app it has ",
-    "aiSummary": "SerpApi의 Engineering Director인 David Sojevic과 Ruby Developer Advocate인 Josef Strzibny가 On Rails 팟캐스트에 출연하여 서비스 운영 경험을 공유하였습니다.\n\nSerpApi는 2017년부터 Ruby on Rails 기반의 애플리케이션을 운영하며 검색 결과 및 공공 웹 페이지 데이터를 구조화된 정보로 변환하는 서비스를 제공하고 있습니다. 이들은 약 160여 개의 검색 엔진을 단일 검색 모델로 통합하여 관리하는 기술적 노하우를 설명하였습니다.\n\n또한, 기존의 Nokogiri를 대체하여 더 빠른 성능을 구현하기 위해 직접 개발한 Nokolexbor 프로젝트에 대해 다루었습니다. 더불어 엔지니어들이 Customer Success 팀부터 법무 담당자에 이르기까지 사내 전 부서와 정기적으로 협업하는 페어링 세션 문화를 소개하며 기술과 조직 운영 전반에 걸친 통찰을 제시하였습니다.",
-    "url": "https://rubyonrails.org/2026/12/17/on-rails-david-sojevic-josef-strzibny-serpapi",
-    "category": "백엔드",
-    "source": "Ruby on Rails",
-    "author": "Rails Foundation",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "Rails",
-      "Ruby"
-    ]
-  },
-  {
-    "id": "https://firebase.blog/posts/2026/12/mongodb-workloads-to-firestore",
-    "title": "Bringing your MongoDB workloads to Firestore",
-    "summary": "Migrate your MongoDB collections and MQL code to Firestore Enterprise edition with zero rewrites, and use Firebase Client SDKs and Security Rules on the same database.",
-    "aiSummary": "Google은 MongoDB 워크로드를 Firestore Enterprise edition으로 손쉽게 이전할 수 있는 기능을 제공합니다. 사용자는 MongoDB 컬렉션과 MQL 코드를 별도의 재작성 과정 없이 그대로 Firestore로 마이그레이션할 수 있습니다. 이를 통해 개발자는 동일한 데이터베이스 환경 내에서 Firebase Client SDK와 Security Rules를 그대로 활용하여 애플리케이션을 운영할 수 있습니다.",
-    "url": "https://firebase.blog/posts/2026/12/mongodb-workloads-to-firestore",
-    "category": "데이터베이스",
-    "source": "Firebase Blog",
-    "author": "Firebase Blog",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "Firebase",
-      "NoSQL",
-      "BaaS"
-    ]
-  },
-  {
-    "id": "/blog/vulnerability/december-2026-json-parse-vulnerability?1797465600000",
-    "title": "Node.js 26.15.1 fixes a critical vulnerability in JSON.parse",
-    "summary": "The Node.js ProjectSummary (https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability#summary)\nNode.js 26.15.1 fixes a critical memory corruption vulnerability in\nJSON.parse() th",
-    "aiSummary": "Node.js 26.15.1 버전이 JSON.parse() 함수 내에서 발견된 치명적인 메모리 손상 취약점인 CVE-2026-143945를 해결하기 위해 출시되었습니다. 이번 취약점은 Node.js 26 버전의 V8 14.6 엔진에서 특정 형식을 갖춘 잘못된 JSON 데이터를 처리할 때 발생하며, 원격 공격자가 프로세스를 강제로 종료하거나 서버에서 임의 코드를 실행할 수 있게 만듭니다.\n\n이 문제는 Node.js 26.x 라인의 모든 이전 버전과 Node.js 27 alpha의 초기 버전에 영향을 미칩니다. 반면, Node.js 24와 22 버전은 영향을 받는 V8 코드를 포함하고 있지 않아 안전합니다. try/catch 문으로 오류를 예외 처리하더라도 메모리 손상 상태는 해결되지 않으므로 반드시 버전 업그레이드가 필요합니다.\n\nNode.js 프로젝트 측은 이 취약점이 원격 코드 실행으로 이어질 수 있는 심각한 위험을 내포하고 있어, 정기 보안 릴리스 일정을 기다리지 않고 즉시 패치를 발표했습니다. Node.js 26 버전을 사용 중인 환경에서는 26.15.1 버전 이상으로 즉시 업그레이드하고, 서비스 및 컨테이너의 프로세스를 재시작할 것을 강력히 권장합니다. 현재 사용 중인 버전은 node --version 명령어를 통해 확인할 수 있습니다.",
-    "url": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
-    "category": "백엔드",
-    "source": "Node.js Blog",
-    "author": "Node.js Blog",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T19:49:03.649Z",
-    "tags": [
-      "Node.js",
-      "JS"
-    ]
-  },
-  {
-    "id": "https://www.elastic.co/blog/elastic-aws-reinvent-2026",
-    "title": "Elastic and AWS accelerate the agentic AI era",
-    "summary": "From enterprise search and data federation to agentic AI, security, and intelligent operations, Elastic and AWS are advancing a shared vision for the next generation of enterprise technology as eviden",
-    "aiSummary": "Elastic과 AWS는 AWS re:Invent를 통해 엔터프라이즈 검색, 데이터 연합, Agentic AI, 보안 및 지능형 운영 전반에 걸쳐 차세대 엔터프라이즈 기술을 구현하기 위한 공동의 비전을 가속화하고 있습니다. 양사는 기업이 인공지능 기술을 업무 현장에 효과적으로 통합하고 운영할 수 있도록 인프라와 플랫폼 측면에서 긴밀하게 협력하며 기술 혁신을 주도하고자 합니다. 이러한 협력을 바탕으로 기업들은 데이터 활용 능력을 높이고 복잡한 IT 환경을 더욱 지능적으로 관리할 수 있는 토대를 마련하게 됩니다.",
-    "url": "https://www.elastic.co/blog/elastic-aws-reinvent-2026",
-    "category": "데이터베이스",
-    "source": "Elastic Blog",
-    "author": "Udayasimha Theepireddy,Jennifer Michel,Brian Bergholm,Cory Engwicht",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T19:49:03.649Z",
-    "tags": [
-      "ElasticSearch",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
-    "title": "Announcing rustup 1.29.4",
-    "summary": "The rustup team has published a new point release of rustup, 1.29.4.\nRustup is the recommended tool to install Rust, a\nprogramming language that empowers everyone to build reliable and efficient\nsoftw",
-    "aiSummary": "Rustup 팀은 Rust 프로그래밍 언어의 설치 도구인 Rustup의 새로운 포인트 릴리스인 1.29.4 버전을 발표했습니다. 이번 업데이트는 주로 보안 및 설치 환경 개선에 초점을 맞추고 있습니다.\n\n기술적인 변경 사항으로, rustls와 OpenSSL이 업데이트되어 가능한 모든 경우에 양자 내성 암호화 키 교환 알고리즘을 사용하도록 개선되었습니다. 또한 Windows 환경에서 rustup-init의 MSVC 자동 설치 기능이 기본적으로 Visual Studio 2026을 사용하도록 변경되었으며, ARM64 호스트에 대한 지원도 추가되었습니다.\n\n업데이트 방법은 기존 사용자의 경우 rustup self update 또는 rustup update 명령어를 통해 진행할 수 있습니다. 만약 자동 업데이트 과정에서 문제가 발생할 경우, 공식 웹사이트에서 rustup-init 바이너리를 직접 다운로드하여 기존 실행 파일을 교체하는 수동 업데이트 방식을 권장합니다.\n\n주의 사항으로, 새로운 릴리스 직후에는 일부 안티 멀웨어 소프트웨어가 rustup 관련 파일을 차단하는 경우가 발생할 수 있습니다. 이러한 문제는 백신 프로그램의 업데이트가 이루어지면 통상 몇 주 내에 자연스럽게 해결됩니다.",
-    "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
-    "category": "프로그래밍 언어",
-    "source": "Rust Blog",
-    "author": "The Rustup Team",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T14:29:21.992Z",
-    "tags": [
-      "Rust"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
-    "title": "Spring Tools for coding agents: Ten things to ask your agent",
-    "summary": "The recently released Spring Tools 5.5 (https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released) includes a significantly improved plugin for coding agents like Claude Code, Codex, GitHub Copilo",
-    "aiSummary": "Spring Tools 5.5가 공개되면서 Claude Code, GitHub Copilot CLI, Codex, OpenCode 2와 같은 코딩 에이전트를 위한 지원 기능이 크게 향상되었습니다. 이번 업데이트의 핵심은 IDE 내부의 MCP 서버를 활용하여 Spring 애플리케이션의 구조적 메타데이터를 에이전트에게 명확히 전달하는 것입니다.\n\n이제 코딩 에이전트는 단순한 파일 읽기를 넘어 Spring Boot 애플리케이션의 빈 정의, 요청 매핑, 설정 메타데이터 등을 직접 이해할 수 있게 되었습니다. 이는 IDE를 실행하지 않은 터미널 환경에서도 에이전트가 Spring Boot 언어 서버를 구동하여 Maven이나 Gradle의 클래스패스를 분석하고, Jandex를 통해 메타데이터를 색인함으로써 가능해졌습니다.\n\nSpring Tools 5.5가 제공하는 주요 기능을 통해 개발자는 다음과 같은 작업을 에이전트에게 효과적으로 질의할 수 있습니다.\n\n첫째, 프로젝트 설정의 유효성을 검증할 수 있습니다. application.properties의 속성 타입 불일치나 설정 키 오류를 실시간으로 탐지하고, Spring Tools가 제공하는 수정 플레이북을 통해 에이전트가 직접 문제를 해결하도록 유도할 수 있습니다.\n\n둘째, 마이그레이션 및 코드 분석을 수행합니다. Spring Boot 4.2와 같은 최신 버전으로 전환할 때 발생하는 호환성 문제나 오타, 잘못된 Cron 표현식 등을 에이전트가 Spring Tools의 진단 결과를 바탕으로 정확히 식별하도록 돕습니다.\n\n셋째, 애플리케이션 구조를 파악하고 변경 사항을 추적합니다. 특정 엔드포인트가 어떤 컨트롤러 메서드에 매핑되는지 확인하거나, 리팩토링 전후의 Spring 논리 구조 변화를 비교하여 아키텍처 관점에서의 변경 사항을 명확히 파악할 수 있습니다.\n\n이처럼 향상된 Spring Tools 에이전트 플러그인은 코딩 에이전트가 Spring의 맥락을 깊이 있게 이해하도록 지원함으로써, 개발 생산성을 높이고 오류 발생 가능성을 줄이는 강력한 도구로 활용됩니다.",
-    "url": "https://spring.io/blog/2026/12/17/spring-tools-for-all-your-agents",
-    "category": "백엔드",
-    "source": "Spring Engineering",
-    "author": "martinlippert",
-    "pubDate": "2026-12-17T00:00:00.000Z",
-    "fetchedAt": "2026-12-17T14:29:21.992Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/research/distributed-systems-research-group/leaseguard-raft-leases-done-right",
-    "title": "LeaseGuard: Raft Leases Done Right!",
-    "summary": "Many distributed systems have a leader-based consensus protocol at their heart. The protocol elects one server as the “leader” who receives all writes. The other servers are “followers,” hot standbys ",
-    "aiSummary": "분산 시스템에서 Raft 합의 알고리즘의 리더는 읽기 일관성을 유지하기 위해 추가적인 통신이 필요하거나 복잡한 리스 프로토콜을 사용해야 하는 문제를 안고 있습니다. MongoDB Distributed Systems Research Group은 이를 해결하기 위해 로그를 리스 자체로 활용하는 단순하고 효율적인 LeaseGuard 프로토콜을 설계하였습니다.\n\nLeaseGuard는 Raft의 Leader Completeness 속성을 활용하여 별도의 메시지나 복잡한 투표 간섭 없이 리더의 상태를 관리합니다. 리더가 로그 항목을 커밋하는 행위 자체가 리스 시간을 연장하는 방식이며, 이를 통해 시스템은 리더의 정상적인 작업 진행 상황을 리스 유지의 기준으로 삼을 수 있습니다.\n\n또한 LeaseGuard는 리더 장애 발생 시 복구 속도를 높이기 위해 두 가지 핵심 최적화를 도입하였습니다. 첫 번째는 지연 커밋 쓰기로서, 새로운 리더가 선출된 직후 이전 리더의 리스 만료 전까지 쓰기 작업을 미리 처리하고 대기했다가 만료 시점에 즉시 커밋하여 시스템 가용성을 높입니다. 두 번째는 상속된 리스 읽기로서, 새로운 리더가 이전 리더의 로그 정보를 기반으로 읽기 요청의 충돌 여부를 판단하여 리스 만료 대기 없이도 일관성 있는 읽기 작업을 수행할 수 있게 합니다.\n\n연구진은 TLA+를 사용하여 LeaseGuard의 설계와 정확성을 검증하였으며, LogCabin 구현을 통해 기존 방식 대비 처리량 증가와 복구 시간 단축을 확인하였습니다. 이 프로토콜은 분산 시스템에서 강한 일관성과 고성능 읽기 작업을 효율적으로 달성하고자 하는 Raft 기반 시스템들에게 새로운 표준을 제시합니다.",
-    "url": "https://www.mongodb.com/company/research/distributed-systems-research-group/leaseguard-raft-leases-done-right",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-12-16T22:36:42.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-    "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
-    "summary": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y…",
-    "aiSummary": "GitHub CLI 버전 2.108부터는 gh auth login 명령어를 사용하여 브라우저에서 OAuth 장치 흐름으로 로그인할 때 기본적으로 단기 유효 기간을 가진 OAuth 액세스 토큰이 요청됩니다.\n\n이는 보안 강화를 위한 조치로 기존의 장기 토큰 대신 유효 기간이 만료되는 토큰을 사용하여 잠재적인 보안 위험을 줄이기 위한 목적입니다.\n\n사용자는 이번 업데이트를 통해 보다 안전한 인증 방식을 기본값으로 이용할 수 있게 되었습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-16T21:58:26.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-    "title": "Enterprise teams now support up to 15,000 members",
-    "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…",
-    "aiSummary": "GitHub Enterprise Cloud의 엔터프라이즈 팀당 구성원 수 제한이 기존 대비 3배인 최대 15,000명까지 확대되었습니다. 이번 업데이트를 통해 관리자들은 여러 팀으로 조직을 나눌 필요 없이 대규모 그룹 단위로 GitHub Copilot 라이선스를 할당하고 접근 권한을 관리할 수 있게 되었습니다. 이를 통해 복잡한 조직 구조를 간소화하고 대규모 엔터프라이즈 환경에서의 관리 효율성을 높일 수 있습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-16T21:24:56.000Z",
-    "fetchedAt": "2026-12-16T22:41:28.365Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
     ]
   }
 ]
