@@ -1,5 +1,85 @@
 [
   {
+    "id": "https://laravel-news.com/laravel-13-49-0",
+    "title": "Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49",
+    "summary": "Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.\nThe post Stray Sleep Prevention and Faster Tests in",
+    "aiSummary": "Laravel PHP 13.49 버전은 테스트 과정에서 발생할 수 있는 여러 문제를 해결하고 성능을 개선하는 업데이트를 포함하고 있습니다.\n\n이번 업데이트에서는 페이크 처리를 하지 않은 상태에서 sleep 함수를 호출하는 테스트를 실패하도록 처리하여 코드의 신뢰성을 높였습니다. 또한 테스트 환경에서 이벤트와 명령어 탐색 기능을 캐싱하도록 변경하여 전체적인 테스트 속도를 단축했습니다.\n\n이와 더불어 Blade 템플릿의 이스케이프 처리 방식에 대한 수정 사항이 반영되었으며 전반적인 실행 속도 향상을 위한 최적화 작업이 이루어졌습니다.",
+    "url": "https://laravel-news.com/laravel-13-49-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Paul Redmond",
+    "pubDate": "2026-12-24T14:00:00.000Z",
+    "fetchedAt": "2026-12-24T14:57:05.852Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://laravel-news.com/picophp-package-manager",
+    "title": "Pico, a Composer-Compatible PHP Package Manager",
+    "summary": "Pico is a PHP package manager that uses your existing Composer files. See how it compares on Laravel installs and try it with your own project.\nThe post Pico, a Composer-Compatible PHP Package Manager",
+    "aiSummary": "Pico는 기존에 사용하던 Composer 파일을 그대로 활용할 수 있는 새로운 PHP 패키지 매니저입니다. 이 도구는 Laravel 설치 환경에서 기존 방식과 비교해 효율성을 검증할 수 있으며 사용자가 직접 자신의 프로젝트에 적용해 보는 것이 가능합니다. 현재 Laravel News를 통해 관련 상세 정보와 사용법을 확인할 수 있습니다.",
+    "url": "https://laravel-news.com/picophp-package-manager?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
+    "category": "백엔드",
+    "source": "Laravel News",
+    "author": "Yannick Lyn Fatt",
+    "pubDate": "2026-12-24T14:00:00.000Z",
+    "fetchedAt": "2026-12-24T14:57:05.852Z",
+    "tags": [
+      "Laravel",
+      "PHP"
+    ]
+  },
+  {
+    "id": "https://www.percona.com/?p=58528",
+    "title": "Delayed Replicas and PITR in PostgreSQL",
+    "summary": "Unfortunately, the orders table got deleted as autocomplete suggested the orders table instead of orders_backup. High availability won’t help here: streaming replicas dropped the table too, within mil",
+    "aiSummary": "PostgreSQL 운영 환경에서 실수로 테이블을 삭제하는 것과 같은 데이터 유실 사고 발생 시, 단순한 고가용성 구성만으로는 즉각적인 데이터 복구가 불가능합니다. 이는 실시간 복제본(streaming replica)이 주 서버의 삭제 명령을 즉시 반영하여 동일하게 데이터를 삭제하기 때문입니다.\n\n이를 해결하기 위해 PostgreSQL은 크게 두 가지 방안을 제공합니다. 첫 번째는 지연 복제본(delayed replica)을 구축하여 물리적인 삭제 명령이 반영되기 전까지 특정 시간 동안 과거의 상태를 유지하는 방법입니다. 두 번째는 PITR(Point-in-Time Recovery)을 활용하여 적절한 백업 도구와 함께 데이터를 원하는 특정 시점으로 되돌리는 방법입니다. 데이터 무결성과 사고 대응을 위해서는 이러한 시점 복구 전략을 미리 수립하는 것이 필수적입니다.",
+    "url": "https://www.percona.com/blog/delayed-replicas-and-pitr-in-postgresql/",
+    "category": "데이터베이스",
+    "source": "MySQL Blog (Percona)",
+    "author": "Sonia Valeja",
+    "pubDate": "2026-12-24T12:42:00.000Z",
+    "fetchedAt": "2026-12-24T14:57:05.852Z",
+    "tags": [
+      "MySQL",
+      "Database"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/1237979735/1.6.4",
+    "title": "1.6.4",
+    "summary": "Added an opt-in Terminal Title setting in /config (terminalTitle in settings.json, off by default) to show Agent status, Session name, and Project (or the workspace folder name for the default project",
+    "aiSummary": "이번 1.6.4 업데이트는 터미널 사용성 개선, CLI 세션 관리 강화, 보안성 향상 및 다양한 버그 수정을 포함합니다. 주요 변경 사항은 다음과 같습니다.\n\n터미널 및 세션 관리\n설정 파일을 통해 터미널 탭 제목에 에이전트 상태와 세션 정보를 표시할 수 있는 기능을 추가했습니다. headless CLI 세션의 표시 여부를 설정할 수 있으며, 관련 세션은 대화 요약이나 검색에서 기본적으로 제외되도록 변경되었습니다. 또한 전체 화면 모드에서 마우스 클릭을 지원하여 옵션 선택이나 질문 제출이 더욱 편리해졌습니다.\n\n보안 및 설정 최적화\n플러그인 설치 및 활성화 과정에서 의도치 않은 승인을 방지하기 위해 키 입력 확인 단계를 강화했습니다. MCP 서버와 관련된 HTTP 및 OAuth 통신 보안을 개선하여 잘못된 URL 형식이나 보안 위험이 있는 리다이렉트를 차단합니다. 또한 작업 공간 외부로의 경로 접근을 제한하는 등 플러그인과 규칙 실행 시 보안을 강화했습니다.\n\n기능 및 성능 개선\n기존 10단계였던 서브 에이전트 중첩 깊이 제한을 5단계로 조정하였습니다. 커스텀 설정 토큰 예산 관리 로직을 개선하여 중요한 데이터가 우선 보존되도록 하였으며, 사용량 정보 표시 및 업그레이드 경로 안내를 더욱 직관적으로 수정했습니다. \n\n버그 수정 및 안정화\nVim 모드에서의 키 바인딩 충돌과 입력 방식 오류를 수정하였으며, 복사 및 붙여넣기 시 줄 바꿈 문제와 이력 탐색 오류를 해결했습니다. 미디어 파일 처리 시 토큰 사용량 계산 방식을 개선하여 오디오 파일의 과도한 토큰 소모를 방지하고, 특정 환경에서 터미널 화면이 깨지거나 출력 내용이 반복되는 문제를 해결했습니다. 또한 MCP 서버 통신 시 헤더 처리 방식과 연결 상태 관리 기능을 보완하여 전반적인 시스템 안정성을 높였습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-24T04:25:55.000Z",
+    "fetchedAt": "2026-12-24T14:57:05.852Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "title": "Announcing Rust 1.101.0",
+    "summary": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.\nIf you have a previous version of Rust i",
+    "aiSummary": "Rust 1.101.0 버전이 공식 발표되었습니다. 이번 업데이트는 Cargo의 설정 기능 강화와 컴파일러 최적화 제어, 그리고 새로운 라이브러리 기능 추가를 중심으로 이루어졌습니다.\n\n주요 변경 사항은 다음과 같습니다.\n\nCargo의 build.profile 설정을 통해 대부분의 빌드 명령에 대한 기본 프로필을 지정할 수 있게 되었으며, 빌드 결과물에서 절대 경로를 제거하여 개인정보 보호와 재현 가능한 빌드를 돕는 trim-paths 기능이 안정화되었습니다. 또한 git 종속성을 가져올 때 시스템에 설치된 git CLI를 기본으로 사용하도록 변경되어 SSH 인증 등을 더 원활하게 지원합니다.\n\n컴파일러 측면에서는 함수 단위의 최적화 전략을 제어할 수 있는 #[optimize(size)], #[optimize(speed)], #[optimize(none)] 속성이 안정화되었습니다. 이를 통해 특정 함수에 대해 크기나 속도 최적화, 혹은 최적화 제외를 직접 지정할 수 있습니다.\n\n데이터 동기화와 관련해서는 새로운 SyncView 래퍼가 추가되었습니다. SyncView는 컴파일 타임에 고유 접근을 보장하여 런타임 비용 없이 스레드 간에 데이터를 안전하게 공유할 수 있는 추상화를 제공합니다.\n\n이외에도 String::into_chars, <[T]>::split_once, 다양한 NonNull 및 포인터 관련 API 등 다수의 표준 라이브러리 기능이 안정화되었으며, 각종 컬렉션 타입의 len과 is_empty 메서드가 const 환경에서 사용 가능해졌습니다. 상세한 내용은 Rust 공식 릴리스 노트를 통해 확인할 수 있습니다.",
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "category": "프로그래밍 언어",
+    "source": "Rust Blog",
+    "author": "The Rust Release Team",
+    "pubDate": "2026-12-24T00:00:00.000Z",
+    "fetchedAt": "2026-12-24T14:57:05.852Z",
+    "tags": [
+      "Rust"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
     "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
     "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
