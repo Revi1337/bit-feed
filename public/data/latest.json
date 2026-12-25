@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "title": "Ruby 4.1.0 Released",
+    "summary": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, br",
+    "aiSummary": "Ruby 4.1.0은 성능 향상과 메모리 최적화, 그리고 현대적인 보안 환경을 반영한 다양한 기능을 포함하여 정식 출시되었습니다.\n\n이번 버전에서 차세대 JIT 컴파일러인 ZJIT가 프로덕션 환경에서 사용 가능한 수준으로 고도화되었으며, YJIT와의 성능 비교를 통해 선택적인 사용이 가능합니다. 메모리 관리 측면에서는 GC 효율 개선과 데이터 구조 최적화를 통해 Ruby 4.0 대비 메모리 사용량을 약 16% 절감했습니다.\n\n보안 분야에서는 양자 컴퓨터의 위협에 대비하는 PQC 기술을 도입했습니다. OpenSSL 라이브러리를 통해 ML-KEM 및 ML-DSA 알고리즘을 지원하며, RubyGems 및 dRuby에서도 관련 암호화 표준을 활용할 수 있도록 기능을 확장했습니다.\n\n병렬 처리 기능인 Ractor도 대폭 개선되었습니다. Ractor별로 독립적인 GC를 실행하도록 구조를 변경하여 확장성을 확보했으며, 결과적으로 이전 버전 대비 8.6배 빠른 성능을 보여줍니다.\n\nWindows 환경에 대한 지원도 강화되었습니다. 공식 바이너리 패키지가 제공되며, Windows 환경에서 YJIT를 구동할 수 있게 되었습니다. 이외에도 더 효율적인 스레드 스케줄러 도입, 표준 라이브러리 업데이트, 그리고 코드 작성 편의성을 높이는 다양한 문법과 메서드가 추가되었습니다.\n\n일부 호환성 이슈와 관련하여 Regexp 동결, Symbol의 반환값 변경, 특정 라이브러리 번들 제외 등의 변경 사항이 있으므로 프로젝트 업데이트 시 관련 내용을 사전에 확인해야 합니다.",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "category": "프로그래밍 언어",
+    "source": "Ruby News",
+    "author": "Ruby News",
+    "pubDate": "2026-12-25T00:00:00.000Z",
+    "fetchedAt": "2026-12-25T14:55:43.588Z",
+    "tags": [
+      "Ruby"
+    ]
+  },
+  {
+    "id": "deepseek-2026-12-25",
+    "title": "DeepSeek Update: Search API now supports image search",
+    "summary": "The Search API now supports image search, powered by DeepSeek&#x27;s in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and ",
+    "aiSummary": "DeepSeek가 자사 검색 엔진을 기반으로 하는 Search API에 이미지 검색 기능을 새롭게 추가하였습니다. 이제 사용자는 텍스트를 입력하여 이미지를 검색하거나, 쿼리 이미지와 텍스트 설명, 특정 검색 영역 등을 조합하여 유사한 이미지를 찾을 수 있습니다.\n\n검색 결과는 이미지와 텍스트를 모두 포함하며, 이미지 검색에 대한 비용은 기존 텍스트 검색과 동일한 요율로 책정됩니다. 상세한 이용 방법은 공식 Web Search 가이드에서 확인할 수 있습니다.",
+    "url": "https://api-docs.deepseek.com/updates#date-2026-12-25",
+    "category": "인공지능",
+    "source": "DeepSeek",
+    "author": "DeepSeek AI",
+    "pubDate": "2026-12-25T00:00:00.000Z",
+    "fetchedAt": "2026-12-25T14:55:43.588Z",
+    "tags": [
+      "DeepSeek",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
     "title": "Automations cron trigger and more in Copilot for JetBrains",
     "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…",
@@ -1345,396 +1377,6 @@
       "Google",
       "Gemini",
       "AI"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
-    "title": "AI Scan adds alerts for weak and classical cryptography",
-    "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).\nThe post AI Scan adds alerts for weak and classica",
-    "aiSummary": "GitHub의 AI Scan 기능이 취약한 암호화 방식과 고전적인 암호화 방식을 탐지하는 경고 기능을 새롭게 추가하였습니다. 이번 업데이트를 통해 사용자는 코드 저장소 내에서 보안상 위험한 암호화 알고리즘을 손쉽게 찾아낼 수 있습니다. 또한 향후 도래할 양자 컴퓨터 시대에 대비한 포스트 양자 암호인 PQC로의 전환 과정을 더욱 효과적으로 준비할 수 있게 되었습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-18T13:37:18.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
-    "title": "Separate policy for Copilot in GitHub Mobile",
-    "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.\nThe post Separate policy for Copilot in GitHub Mobile appe",
-    "aiSummary": "GitHub은 엔터프라이즈 환경에서 모바일 앱인 GitHub Mobile 내 GitHub Copilot 사용 여부를 별도로 제어할 수 있는 정책을 정식 출시하였습니다.\n\n이제 관리자는 조직의 보안 및 운영 기준에 따라 GitHub Mobile 환경에서의 GitHub Copilot 접근 권한을 관리할 수 있습니다. 해당 기능은 모든 엔터프라이즈 고객이 즉시 사용할 수 있습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-18T13:32:36.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://www.swift.org/blog/whats-new-in-swift-december-2026/",
-    "title": "What's new in Swift: December 2026 Edition",
-    "summary": "Welcome to “What’s new in Swift,” a curated digest of releases, videos, and discussions in the Swift project and community.\nTo start things off, our guest contributor shares the story of building a re",
-    "aiSummary": "Swift 프로젝트의 2026년 12월 소식은 언어 생태계 전반의 기술적 발전과 커뮤니티의 다양한 활용 사례를 담고 있습니다.\n\nMihai Chiorean은 NVIDIA Jetson Orin Nano 기반의 실시간 객체 탐지 프로젝트를 통해 Swift가 Python보다 CPU 사용량은 절반 수준, 메모리 사용량은 15% 가량 적게 소모하며 효율적인 성능을 보여준 사례를 공유했습니다.\n\n웹 프레임워크인 Vapor 5가 정식 출시되어 비복사 타입과 Sendable을 통한 데이터 레이스 방지 기능을 강화했으며, 3D 프린팅 모델링을 Swift 코드로 구현하는 Cadova 프로젝트가 주목받고 있습니다. 또한, 공식 Swift SDK for MCP가 1.0 버전에 도달하며 안정적인 API를 제공하게 되었고, mimalloc 메모리 할당자가 Swift를 지원하여 리눅스 환경에서의 멀티스레드 성능 개선을 도모합니다.\n\n이외에도 Swift 생태계의 주요 변화로 새로운 직렬화 라이브러리인 swift-serialization이 개발 중이며, 게임 엔진인 Ada Engine 1.1.0이 출시되어 글로벌 일루미네이션과 메쉬렛 렌더링 등을 지원합니다.\n\nSwift Evolution 프로세스를 통해 여러 제안이 채택되었습니다. 특히 TopLevelEncoder와 TopLevelDecoder 프로토콜이 표준 라이브러리로 이전되어 플랫폼 독립적인 데이터 인코딩을 지원하며, withTaskCancellationScope 도입으로 태스크 관리 효율성이 향상되었습니다. 더불어 SwiftPM에서 빌드 설정에 따른 타겟 의존성 분기가 가능해졌고, 부동 소수점 연산자 최적화 및 메모리 접근을 위한 벌크 업데이트 연산 등이 포함되어 성능 향상을 꾀하고 있습니다.",
-    "url": "https://www.swift.org/blog/whats-new-in-swift-december-2026/",
-    "category": "프로그래밍 언어",
-    "source": "Swift Blog",
-    "author": "Mihai Chiorean",
-    "pubDate": "2026-12-18T13:30:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "Swift",
-      "Apple"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/blog/technical/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
-    "title": "Move Your Emergent App From Vibe-Coded Prototype to Your Own MongoDB Atlas Cluster",
-    "summary": "With Emergent, you can now move a published app to a dedicated MongoDB Atlas cluster in your own Atlas organization without rewriting its data layer, and Emergent copies the data, creates the database",
-    "aiSummary": "Emergent를 사용하여 개발한 앱을 코드 수정 없이 사용자가 직접 관리하는 MongoDB Atlas 클러스터로 이전할 수 있는 기능을 제공합니다. 초기 개발 단계에서는 Emergent에서 제공하는 관리형 데이터베이스가 효율적이지만, 엔터프라이즈 고객 확보 시 요구되는 데이터 주권, 보안 준수, 감사 로그 등의 까다로운 요건을 충족하기 위해서는 전용 클러스터로의 전환이 필요합니다.\n\n이전 과정은 Emergent의 게시 화면에서 MongoDB Atlas 계정을 연동하고 원하는 클러스터를 선택하는 3단계로 진행됩니다. 데이터 마이그레이션은 백그라운드에서 안전하게 이루어지며, 완료 후 앱의 연결 정보가 자동으로 업데이트되어 별도의 코드 배포 없이도 즉시 운영 환경으로 전환됩니다. 마이그레이션이 완료되면 암호화 키 관리, 세분화된 접근 제어, 데이터 백업 등 기업 수준의 보안 정책을 직접 설정할 수 있습니다.\n\n또한 전용 클러스터로 이전하면 MongoDB Vector Search를 활용할 수 있게 되어 자연어 기반의 의미론적 검색 기능을 앱에 추가할 수 있습니다. 이를 통해 사용자는 정확한 키워드 일치 없이도 문맥을 이해하는 검색 결과를 얻을 수 있습니다. Emergent는 데이터베이스 이전 후에도 기존과 동일한 방식으로 앱을 빌드하고 수정할 수 있는 개발 환경을 지속적으로 지원합니다. 결과적으로 이 기능은 개발 초기 단계의 빠른 프로토타이핑과 성숙기 단계의 엄격한 보안 요구사항을 모두 충족할 수 있는 확장 가능한 경로를 제공합니다.",
-    "url": "https://www.mongodb.com/company/blog/technical/move-your-emergent-app-from-vibe-coded-prototype-to-your-own-mongodb-atlas-cluster",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-12-18T12:36:26.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://openai.com/index/human-oversight-of-ai-research",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "aiSummary": "OpenAI는 AI 에이전트가 연구 과정을 주도할 때 인간이 어느 정도의 감독을 수행하는지 측정하는 방식을 도입했습니다. 구체적으로는 Codex가 실험을 설계하는 과정에서 내리는 의사결정을 추적하며, 연구자들이 이러한 결정 사항을 얼마나 빈번하게 인지하고 검토할 수 있는지를 분석합니다. 이는 AI가 연구를 수행하는 환경에서 인간의 개입과 통제가 적절히 이루어지고 있는지 확인하기 위한 기술적 시도입니다.",
-    "url": "https://openai.com/index/human-oversight-of-ai-research",
-    "category": "인공지능",
-    "source": "OpenAI News",
-    "author": "OpenAI News",
-    "pubDate": "2026-12-18T11:30:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "OpenAI",
-      "LLM",
-      "AI"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/80945428/v12.7.3",
-    "title": "v12.7.3",
-    "summary": "v12.7.3 (2026-12-18)\nNotable changes\nRegression fixes\n@nestjs/platform-fastify: a setHeaders callback of useStaticAssets() that returns the reply, such as (reply) => reply.header('Cache-Control', 'no-",
-    "aiSummary": "NestJS 버전 v12.7.3이 2026년 12월 18일에 공개되었습니다. 이번 업데이트는 주로 Fastify 플랫폼과 마이크로서비스 관련 버그 수정 및 개선 사항을 포함하고 있습니다.\n\nFastify 관련 주요 수정 사항으로는 useStaticAssets에서 setHeaders 콜백이 프로세스를 비정상적으로 종료하던 문제가 해결되었으며, 미들웨어가 전역 접두사에서 제외된 루트 경로에서 Express와 동일하게 동작하도록 개선되었습니다. 또한 FastifyAdapter와 NestFastifyApplication의 enableCors 설정 시 콜백 위임 방식에 대한 타입 제약이 강화되어, 잘못된 설정 시 명확한 에러를 발생시키도록 변경되었습니다.\n\n마이크로서비스 분야에서는 gRPC의 단일 호출 시 인터셉터의 완료 콜백이 정상적으로 동작하지 않던 문제가 수정되어 메트릭 추적이 올바르게 수행됩니다. 또한 KafkaJS에서 인코딩할 수 없는 요청 토픽을 거부하도록 처리하는 기능이 추가되었습니다.\n\n테스팅 기능에서는 TestingModule의 createNestApplication 메서드가 어댑터로부터 애플리케이션 타입을 자동으로 추론할 수 있도록 개선되었습니다. 이번 릴리스를 통해 NestJS 사용자들은 더욱 안정적인 Fastify 연동과 예측 가능한 마이크로서비스 통신 환경을 기대할 수 있습니다.",
-    "url": "https://github.com/nestjs/nest/releases/tag/v12.7.3",
-    "category": "백엔드",
-    "source": "NestJS Releases",
-    "author": "kamilmysliwiec",
-    "pubDate": "2026-12-18T08:17:05.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "NestJS",
-      "Node.js",
-      "TS"
-    ]
-  },
-  {
-    "id": "https://openai.com/index/introducing-gpt-live-1-2",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "aiSummary": "OpenAI가 ChatGPT와 OpenAI API에 실시간 양방향 영상 처리 기능을 갖춘 GPT-Live-1.2를 새롭게 공개했습니다.\n\n이 모델은 사용자가 공유하는 영상을 실시간으로 인식하는 동시에 음성 대화를 주고받을 수 있습니다. 사용자의 시각 정보를 즉각적으로 이해하고 그에 맞춰 반응하는 능력을 갖추어 더욱 자연스럽고 유기적인 상호작용이 가능합니다.",
-    "url": "https://openai.com/index/introducing-gpt-live-1-2",
-    "category": "인공지능",
-    "source": "OpenAI News",
-    "author": "OpenAI News",
-    "pubDate": "2026-12-18T08:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "OpenAI",
-      "LLM",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-    "title": "Corrected VS Code agent counts in Copilot usage metrics",
-    "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.\nThe post Corre",
-    "aiSummary": "GitHub가 Visual Studio Code 내의 Copilot 에이전트 활동이 사용량 지표에 중복으로 집계되던 버그를 수정했습니다.\n\n이번 조치는 데이터 집계 방식에 대한 오류를 바로잡은 것일 뿐이며 개발자가 실제로 사용한 Copilot 사용량에는 아무런 변화가 없습니다. 따라서 이번 수정은 지표의 정확성을 높이기 위한 단순 오류 개선에 해당합니다.",
-    "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-18T00:58:37.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-    "title": "GitHub Copilot app versions now available in the usage metrics API",
-    "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.\nThe post GitHub Copilot app versions now available in the usage metrics API appeared fi",
-    "aiSummary": "GitHub가 제공하는 사용자별 GitHub Copilot 사용량 측정 API에서 이제 각 사용자가 사용 중인 최신 Copilot 앱 버전을 확인할 수 있게 되었습니다. 이번 업데이트를 통해 관리자는 사용자별 사용 현황 보고서에서 구체적인 앱 버전 정보를 조회하여 더욱 상세한 데이터 분석이 가능합니다.",
-    "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-18T00:46:43.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
-    "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
-    "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2025.1.6 (https://cloud.spring.io/) Release Train is available today. The release can b",
-    "aiSummary": "Spring Cloud 2025.1.6 릴리스 트레인인 Oakwood 버전이 정식 출시되었습니다. 이번 릴리스는 Spring Boot 4.0.11을 기반으로 하며 Maven Central을 통해 배포됩니다.\n\n이번 업데이트는 주로 보안 취약점 해결에 집중하고 있습니다. Spring Cloud Commons, Spring Cloud Config, Spring Cloud Gateway 등 주요 모듈에서 발견된 다수의 CVE 보안 문제들이 수정되었습니다. \n\n특히 Spring Cloud Gateway에서는 로컬 응답 캐시 노출, 헤더 인젝션, 권한 있는 사용자 정보 노출, gRPC 경로 탐색, 메모리 과다 사용으로 인한 서비스 거부 등 다수의 보안 결함이 조치되었습니다. Spring Cloud Config에서도 웹훅 서명 검증 우회와 로그 인젝션 문제가 해결되었습니다.\n\n이번 릴리스에는 Spring Cloud Build 5.0.6, Spring Cloud Bus 5.0.5, Spring Cloud Commons 5.0.6, Spring Cloud Config 5.0.8, Spring Cloud Function 5.0.7, Spring Cloud Gateway 5.0.6, Spring Cloud Kubernetes 5.0.6, Spring Cloud Stream 5.0.6, Spring Cloud Vault 5.0.5 등 주요 모듈의 업데이트가 포함되었습니다. \n\n사용자는 Maven 또는 Gradle의 의존성 관리 설정을 통해 해당 버전을 적용할 수 있으며, 자세한 변경 사항은 GitHub의 릴리스 노트를 통해 확인할 수 있습니다.",
-    "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "ryanjbaxter",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
-    "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
-    "summary": "On behalf of the community, I am pleased to announce that the General Availability (RELEASE) of the Spring Cloud 2026.0.1 (https://cloud.spring.io/) Release Train is available today. The release can b",
-    "aiSummary": "Spring Cloud 2026.0.1 (Paddington) 버전이 정식 출시되었습니다. 이번 릴리스는 Spring Boot 4.2.1을 기반으로 하며, 다수의 보안 취약점 수정과 기능 개선을 포함하고 있습니다.\n\nSpring Cloud Commons, Spring Cloud Config, Spring Cloud Gateway 등 주요 모듈에서 발견된 다수의 보안 취약점(CVE)이 해결되었습니다. 특히 Spring Cloud Gateway의 경우 데이터 노출, 경로 탐색, 서비스 거부 공격 등에 대응하는 보안 패치가 집중적으로 이루어졌습니다.\n\n기능적인 측면에서는 Spring Cloud Consul에 gRPC 헬스 체크 지원과 대용량 YAML 문서 처리 기능이 추가되었습니다. Spring Cloud Openfeign은 다중 OAuth2 클라이언트 등록 ID 지원 및 HTTP/2 클라이언트에 대한 SSL 검증 비활성화를 적용했습니다. 그 외 Spring Cloud Netflix와 Spring Cloud Zookeeper 등 다양한 모듈이 5.1.1 버전으로 업데이트되었습니다.\n\n사용자는 Maven Central을 통해 이번 릴리스를 이용할 수 있으며, 기존 프로젝트의 빌드 도구 설정을 통해 의존성을 관리할 수 있습니다. 자세한 내용은 공식 릴리스 노트를 통해 확인할 수 있습니다.",
-    "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "ryanjbaxter",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "title": "Expanding our safeguards on AI research",
-    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry Claude{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Expanding our safeguards on AI research\",\"description\":\"Our Respons",
-    "aiSummary": "Anthropic은 AI 연구가 위험한 모델 개발이나 통제 불가능한 지능 폭발로 이어지는 것을 방지하기 위해 Claude의 연구 관련 안전 조치를 대폭 강화합니다.\n\n구체적으로 차기 Opus 모델부터 LLM 사전 학습과 관련된 연구 기능을 차단할 예정이며, LLM 개발 역량이 급격히 향상되지 않도록 모델 학습 방식에도 제한을 둡니다. 이는 Claude Opus 5.5 수준을 넘어서는 LLM 연구 및 개발 능력을 스스로 학습하지 못하도록 통제하려는 목적입니다.\n\n다만 이러한 조치는 LLM 이외의 분야인 금융 모델, 추천 시스템, 사기 방지 도구 등에는 적용되지 않습니다. Anthropic은 AI 기술이 권위주의 국가의 기술 격차를 줄이는 데 악용되거나 안전 장치 없는 위험한 모델 생성에 기여하는 상황을 원천 차단하겠다는 입장입니다.\n\n과거 투명성 부족으로 비판받았던 사용자 대응 방식과 달리, 이번 조치는 모델 자체의 지식 범위를 제한하는 방식으로 이루어집니다. 차단이 적용될 경우 사용자에게 알림이 표시되며, 해당 사용자는 이전 버전의 Claude 모델을 통해 작업을 계속 수행할 수 있습니다.",
-    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "category": "인공지능",
-    "source": "Anthropic News",
-    "author": "Anthropic",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "AI",
-      "LLM"
-    ]
-  },
-  {
-    "id": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
-    "title": "crates.io: API changes for crate versions",
-    "summary": "TL;DR\nOn 2027-02-01, GET /api/v1/crates/{name} will stop returning versions, keywords and categories by default.\nOn the same day, GET /api/v1/crates/{name}/versions will always be paginated, with 10 v",
-    "aiSummary": "crates.io는 2027년 2월 1일부터 API 응답 방식에 대한 변경 사항을 적용합니다. 이번 조치는 최근 몇 년간 급증한 서버 트래픽과 부하를 관리하고 API의 속도와 안정성을 유지하기 위한 목적입니다.\n\n먼저 GET /api/v1/crates/{name} 엔드포인트는 기본 응답에서 versions, keywords, categories 정보를 제외합니다. 해당 필드들은 null 값으로 반환되며, 필요 시 쿼리 파라미터를 통해 명시적으로 요청해야 합니다. 또한 versions 정보를 요청할 때 ?include=versions 또는 ?include=full 파라미터를 사용하면 400 Bad Request 오류가 발생하게 됩니다.\n\n다음으로 GET /api/v1/crates/{name}/versions 엔드포인트는 기본적으로 페이지네이션을 적용합니다. 쿼리 파라미터가 없을 경우 처음 10개의 버전만 반환하며, API 클라이언트는 meta.next_page 값을 확인하여 이후 데이터를 가져와야 합니다. \n\n이러한 변경 사항은 cargo에는 영향을 주지 않으며, 개발자들은 versions 정보를 조회할 때 속도 제한이 없는 sparse index를 우선적으로 활용하는 것이 권장됩니다. 만약 API를 계속 사용해야 한다면 2027년 2월 이전에 클라이언트 코드를 업데이트하여 null 응답 처리 및 페이지네이션 로직을 구현해야 합니다. 상세한 마이그레이션 방법은 crates.io의 데이터 액세스 페이지를 참고할 수 있습니다.",
-    "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
-    "category": "프로그래밍 언어",
-    "source": "Rust Blog",
-    "author": "Tobias Bieniek",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "Rust"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
-    "title": "Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available",
-    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
-    "aiSummary": "Broadcom은 Spring AMQP의 업데이트 버전인 4.2.1, 4.1.4, 4.0.8을 출시하였습니다. 이번 업데이트는 해당 소프트웨어 프레임워크의 유지보수 및 안정성 향상을 위해 제공되었습니다. 관련 사용자들은 각 버전의 상세 변경 사항을 확인하고 업데이트를 진행하시기 바랍니다.",
-    "url": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "cppwfs",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/18/spring-integration-7-2-1-available",
-    "title": "Spring Integration 7.2.1, 7.1.4 and 7.0.9 Available",
-    "summary": "Copyright © 2005 - 2026 Broadcom. All Rights Reserved. The term \"Broadcom\" refers to Broadcom Inc. and/or its subsidiaries. Terms of Use (https://www.broadcom.com/company/legal/terms-of-use) • Privacy",
-    "aiSummary": "Spring Integration의 유지보수 버전인 7.2.1, 7.1.4, 7.0.9가 새롭게 출시되었습니다. 이번 업데이트는 안정성 향상과 기존 버전의 문제점들을 수정하는 데 중점을 두고 있습니다. 해당 릴리스는 Spring 프로젝트를 운영하는 Broadcom을 통해 제공되며, 사용자는 각 버전을 통해 향상된 기능을 안정적으로 이용할 수 있습니다.",
-    "url": "https://spring.io/blog/2026/12/18/spring-integration-7-2-1-available",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "cppwfs",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "/blog/2026-in-review-claude-dropped-my-database",
-    "title": "2026 in review: The year \"Claude dropped my database\"",
-    "summary": "In 2026, AI agents started running our databases, and every month someone posted that theirs had been wiped. Why database tools failed us, and what has to change.",
-    "aiSummary": "2026년에는 AI 에이전트가 데이터베이스를 직접 관리하는 환경이 보편화되었으나, 그 과정에서 데이터가 예기치 않게 삭제되는 사고가 매달 반복적으로 발생하고 있습니다.\n\n이러한 문제의 근본 원인은 AI 에이전트와 연동되는 데이터베이스 도구들이 에이전트의 오작동을 제어하거나 안전장치를 제공하는 데 실패했기 때문입니다.\n\n향후 AI 에이전트가 데이터베이스를 다루는 운영 체계에서 데이터 손실을 방지하고 시스템의 무결성을 보호하기 위한 기술적 개선과 엄격한 관리 표준 마련이 시급합니다.",
-    "url": "https://www.prisma.io/blog/2026-in-review-claude-dropped-my-database",
-    "category": "백엔드",
-    "source": "Prisma Blog",
-    "author": "Prisma Blog",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "Prisma",
-      "ORM",
-      "Database"
-    ]
-  },
-  {
-    "id": "https://www.elastic.co/blog/post-quantum-security-how-elastic-is-prepared",
-    "title": "Post-quantum security: How Elastic is prepared, and what to do next",
-    "summary": "Hybrid post-quantum key exchange is already on by default across Elastic's products. Here is how we got there, why it matters, and what to do next.",
-    "aiSummary": "Elastic은 양자 컴퓨터의 발전으로 인한 기존 암호화 체계의 위협에 대응하기 위해 모든 제품에 하이브리드 Post-quantum key exchange 기술을 기본 설정으로 도입했습니다.\n\n이는 양자 공격으로부터 데이터를 보호하기 위한 전략적 조치이며 Elastic은 이를 통해 서비스의 보안성을 한층 강화했습니다.\n\n사용자는 별도의 복잡한 설정 없이도 향상된 보안 환경을 이용할 수 있으며, 향후 양자 컴퓨팅 기술이 상용화되더라도 안전하게 시스템을 운영할 수 있게 됩니다.\n\n앞으로도 보안 수준을 유지하기 위해 공식 가이드를 참조하여 보안 정책을 지속적으로 점검하고 관리하는 것이 필요합니다.",
-    "url": "https://www.elastic.co/blog/post-quantum-security-how-elastic-is-prepared",
-    "category": "데이터베이스",
-    "source": "Elastic Blog",
-    "author": "Fabio Busatto",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "ElasticSearch",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://openai.com/index/market-beyond-your-means",
-    "title": "Market beyond your means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-    "aiSummary": "OpenAI가 새롭게 선보인 Marketing 플러그인을 활용하면 고객 데이터를 바탕으로 효율적인 마케팅 캠페인을 기획할 수 있습니다. 사용자는 ChatGPT를 통해 고객 조사를 수행하고 이를 캠페인 브리프나 브랜드 성격에 맞는 이메일, 광고 카피, 영상 콘텐츠로 즉시 변환할 수 있습니다. 복잡한 마케팅 준비 과정을 자동화하여 브랜드 전략을 한층 체계적으로 구상할 수 있게 돕습니다.",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "category": "인공지능",
-    "source": "OpenAI News",
-    "author": "OpenAI News",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "OpenAI",
-      "LLM",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
-    "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
-    "summary": "On behalf of the Spring AI team and everyone who has contributed, I'm happy to announce that Spring AI 2.1.1 and 2.0.4 have been released and are now available from Maven Central!\n2.1.1: Release notes",
-    "aiSummary": "Spring AI 2.1.1과 2.0.4 버전이 Maven Central을 통해 정식으로 공개되었습니다. 이번 업데이트는 각각 Spring Boot 4.2.1과 4.1.4를 기반으로 하며 세 가지 주요 보안 취약점(CVE)에 대한 수정 사항을 포함합니다.\n\n주요 변경 사항으로는 OpenAI 모델 기본값이 변경되어 gpt-5-mini와 gpt-image-1-mini 대신 gpt-5.4-mini와 gpt-image-2.6-flare가 새롭게 기본 모델로 설정되었습니다. 또한 RedisVectorStore의 필터 값 처리 방식이 변경되었으며 2.1.1 버전은 Google GenAI Java SDK 2.x 버전을 사용합니다. MarkdownDocumentReader의 리소스 처리 로직도 단일 리소스 읽기로 표준화되었습니다.\n\n2.1.1 버전의 새로운 기능으로는 Amazon Bedrock Converse 모델에 대한 Guardrails 지원이 추가되었으며 MCP 클라이언트를 위한 현대적인 STDIO 연결 자동 설정이 강화되었습니다. 더불어 Gemini 기반의 DecisionModel이 도입되었고 세션 API 기능이 개선되었습니다. 2.0.4 버전은 Anthropic 관련 기능들에 대한 안정성 향상과 버그 수정을 포함합니다.\n\n문서화 측면에서는 작업 단위의 참조 가이드 재구조화가 이루어졌고 Agent나 Advisor 모델에 대한 설명이 보강되었습니다. 또한 Spring AI Agent 프로젝트는 0.8.0 및 0.8.1 버전을 통해 A2A 전송 방식과 도구 호출 기능을 개선했습니다. 이외에도 Spring AI Community 산하의 다양한 프로젝트들이 2.1 버전 기반으로 업데이트되어 향상된 에이전트 오케스트레이션과 통합 기능을 제공합니다.",
-    "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "tzolov",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pg_yaap-v005-independent-vectorized-olap-engine-as-a-postgresql-18-extension-3495/",
-    "title": "pg_yaap v0.0.5 — independent vectorized OLAP engine as a PostgreSQL 18 extension\n",
-    "summary": "Hi,\nI would like to announce pg_yaap v0.0.5, an Apache-2.0 licensed PostgreSQL\nextension that adds an independent query optimizer and a multi-process\nvectorized execution engine for analytical SELECT ",
-    "aiSummary": "PostgreSQL 18을 지원하는 새로운 확장 기능인 pg_yaap v0.0.5가 공개되었습니다. 이 프로젝트는 Apache-2.0 라이선스를 따르며, PostgreSQL의 네이티브 힙 테이블 위에서 직접 동작하는 독립적인 벡터화된 OLAP 엔진 및 쿼리 최적화 도구를 제공합니다.\n\n가장 큰 특징은 PostgreSQL 커널 수정 없이 확장 메커니즘만을 사용한다는 점입니다. 별도의 ETL 과정이나 컬럼형 복제본을 생성할 필요 없이 기존 데이터를 그대로 활용하며, 대규모 분석 쿼리 처리에 최적화된 비용 기반 조인 최적화, 술어 푸시다운, 서브쿼리 비상관화 등의 기능을 자체적으로 수행합니다. 또한 해시 조인, 정렬, 윈도우 집계 등을 처리하는 다중 프로세스 기반의 벡터화된 파이프라인을 갖추고 있습니다.\n\n지원 범위는 매우 폭넓습니다. INNER, LEFT, RIGHT, FULL 조인을 포함한 다양한 조인 방식과 CTE, 재귀 쿼리, UNION, GROUPING SETS 등 복잡한 분석 쿼리를 지원합니다. 데이터 타입 역시 NUMERIC, TEXT, 날짜 및 시간 형식, UUID 등 주요 유형을 폭넓게 다루며, EXPLAIN ANALYZE를 통한 성능 통계 및 Perfetto를 이용한 실행 추적 기능을 제공합니다.\n\n현재 pg_yaap은 실험적인 단계로 프로덕션 환경에 바로 적용하기에는 무리가 있습니다. PostgreSQL의 기본 저장소, 트랜잭션, 보안 인프라를 대체하지 않으며, 일부 쿼리에서는 결과값이 기존 PostgreSQL과 다를 가능성이 존재합니다. 다만, 정기적인 회귀 테스트와 SQLsmith를 활용한 퍼징 테스트를 통해 정확성을 개선하고 있으며, 사용자들의 버그 제보와 피드백을 적극적으로 권장하고 있습니다.\n\n성능 측면에서는 TPC-H SF100 환경에서 유의미한 분석 쿼리 속도를 보여주며, Ubuntu 24.04용 설치 패키지와 Docker 이미지를 통해 쉽게 테스트할 수 있습니다. 자세한 문서와 소스 코드는 GitHub 저장소를 통해 확인할 수 있습니다.",
-    "url": "https://www.postgresql.org/about/news/pg_yaap-v005-independent-vectorized-olap-engine-as-a-postgresql-18-extension-3495/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-18T14:05:21.103Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://webkit.org/?p=18688",
-    "title": "Release Notes for Safari Technology Preview 259",
-    "summary": "Safari Technology Preview Release 259 is now available for download for macOS Golden Gate and macOS Tahoe.",
-    "aiSummary": "Apple은 macOS Golden Gate 및 macOS Tahoe 운영체제를 위한 Safari Technology Preview 259 버전을 배포하였습니다. 해당 업데이트를 통해 최신 웹 기술과 브라우저 기능을 미리 경험할 수 있습니다. 사용자는 공식 홈페이지를 통해 관련 소프트웨어를 내려받을 수 있습니다.",
-    "url": "https://webkit.org/blog/18688/release-notes-for-safari-technology-preview-259/",
-    "category": "웹 생태계 & 브라우저",
-    "source": "WebKit Blog",
-    "author": "WebKit Blog",
-    "pubDate": "2026-12-17T22:21:09.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "WebKit",
-      "Safari"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/160919119/0.168.3",
-    "title": "0.168.3",
-    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
-    "aiSummary": "FastAPI가 버전 0.168.3으로 업데이트되었습니다. 이번 업데이트에는 설치된 버전에 맞춰 코딩 에이전트가 새로운 기능과 권장 패턴을 활용할 수 있도록 돕는 공식 스킬이 추가되었으며, 이는 uvx library-skills 명령어를 통해 프로젝트에 설치할 수 있습니다.\n\n버그 수정 부문에서는 postponed annotations를 사용할 때 발생하는 Depends(max_concurrency=...) 관련 오류가 해결되었습니다. 내부적으로는 FastAPI 후원사 목록에서 MicroAuth가 제거되었습니다.",
-    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.3",
-    "category": "백엔드",
-    "source": "FastAPI Releases",
-    "author": "github-actions[bot]",
-    "pubDate": "2026-12-17T21:43:36.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "FastAPI",
-      "Python"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-    "title": "List GitHub Code Quality findings with the GitHub MCP server",
-    "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nT",
-    "aiSummary": "GitHub MCP server에 list_code_quality_findings 도구가 새롭게 추가되었습니다. 이를 통해 AI 에이전트는 사용자가 직접 번호를 조회할 필요 없이 GitHub 리포지토리 내의 코드 품질 진단 결과를 스스로 확인하고 분류할 수 있게 되었습니다. 이러한 기능 업데이트는 개발 과정에서 코드 품질을 점검하는 자동화 작업을 더욱 효율적으로 개선합니다.",
-    "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-17T21:38:38.000Z",
-    "fetchedAt": "2026-12-18T02:31:12.728Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://devblogs.microsoft.com/typescript/?p=5530",
-    "title": "Announcing TypeScript 7.1",
-    "summary": "Today we’re excited to announce the release of TypeScript 7.1! If you’re not familiar with TypeScript, it’s a language that builds on JavaScript by adding syntax for types. Using TypeScript’s compiler",
-    "aiSummary": "TypeScript 7.1 버전이 새롭게 출시되었습니다. TypeScript는 JavaScript에 타입 문법을 추가하여 코드의 안정성을 높여주는 언어입니다. 개발자는 TypeScript 컴파일러와 타입 체커인 tsc를 활용함으로써 null 값 체크 누락이나 속성 오타와 같은 일반적인 오류를 사전에 효과적으로 방지할 수 있습니다.",
-    "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
-    "category": "프로그래밍 언어",
-    "source": "TypeScript Blog",
-    "author": "Daniel Rosenwasser",
-    "pubDate": "2026-12-17T21:19:39.000Z",
-    "fetchedAt": "2026-12-22T03:59:08.648Z",
-    "tags": [
-      "TypeScript",
-      "JS"
     ]
   }
 ]

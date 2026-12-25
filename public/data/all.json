@@ -1,5 +1,37 @@
 [
   {
+    "id": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "title": "Ruby 4.1.0 Released",
+    "summary": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, br",
+    "aiSummary": "Ruby 4.1.0은 성능 향상과 메모리 최적화, 그리고 현대적인 보안 환경을 반영한 다양한 기능을 포함하여 정식 출시되었습니다.\n\n이번 버전에서 차세대 JIT 컴파일러인 ZJIT가 프로덕션 환경에서 사용 가능한 수준으로 고도화되었으며, YJIT와의 성능 비교를 통해 선택적인 사용이 가능합니다. 메모리 관리 측면에서는 GC 효율 개선과 데이터 구조 최적화를 통해 Ruby 4.0 대비 메모리 사용량을 약 16% 절감했습니다.\n\n보안 분야에서는 양자 컴퓨터의 위협에 대비하는 PQC 기술을 도입했습니다. OpenSSL 라이브러리를 통해 ML-KEM 및 ML-DSA 알고리즘을 지원하며, RubyGems 및 dRuby에서도 관련 암호화 표준을 활용할 수 있도록 기능을 확장했습니다.\n\n병렬 처리 기능인 Ractor도 대폭 개선되었습니다. Ractor별로 독립적인 GC를 실행하도록 구조를 변경하여 확장성을 확보했으며, 결과적으로 이전 버전 대비 8.6배 빠른 성능을 보여줍니다.\n\nWindows 환경에 대한 지원도 강화되었습니다. 공식 바이너리 패키지가 제공되며, Windows 환경에서 YJIT를 구동할 수 있게 되었습니다. 이외에도 더 효율적인 스레드 스케줄러 도입, 표준 라이브러리 업데이트, 그리고 코드 작성 편의성을 높이는 다양한 문법과 메서드가 추가되었습니다.\n\n일부 호환성 이슈와 관련하여 Regexp 동결, Symbol의 반환값 변경, 특정 라이브러리 번들 제외 등의 변경 사항이 있으므로 프로젝트 업데이트 시 관련 내용을 사전에 확인해야 합니다.",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "category": "프로그래밍 언어",
+    "source": "Ruby News",
+    "author": "Ruby News",
+    "pubDate": "2026-12-25T00:00:00.000Z",
+    "fetchedAt": "2026-12-25T14:55:43.588Z",
+    "tags": [
+      "Ruby"
+    ]
+  },
+  {
+    "id": "deepseek-2026-12-25",
+    "title": "DeepSeek Update: Search API now supports image search",
+    "summary": "The Search API now supports image search, powered by DeepSeek&#x27;s in-house search engine: search images with text, or find similar images with a query image, optionally with a text description and ",
+    "aiSummary": "DeepSeek가 자사 검색 엔진을 기반으로 하는 Search API에 이미지 검색 기능을 새롭게 추가하였습니다. 이제 사용자는 텍스트를 입력하여 이미지를 검색하거나, 쿼리 이미지와 텍스트 설명, 특정 검색 영역 등을 조합하여 유사한 이미지를 찾을 수 있습니다.\n\n검색 결과는 이미지와 텍스트를 모두 포함하며, 이미지 검색에 대한 비용은 기존 텍스트 검색과 동일한 요율로 책정됩니다. 상세한 이용 방법은 공식 Web Search 가이드에서 확인할 수 있습니다.",
+    "url": "https://api-docs.deepseek.com/updates#date-2026-12-25",
+    "category": "인공지능",
+    "source": "DeepSeek",
+    "author": "DeepSeek AI",
+    "pubDate": "2026-12-25T00:00:00.000Z",
+    "fetchedAt": "2026-12-25T14:55:43.588Z",
+    "tags": [
+      "DeepSeek",
+      "LLM",
+      "AI"
+    ]
+  },
+  {
     "id": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
     "title": "Automations cron trigger and more in Copilot for JetBrains",
     "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y…",
