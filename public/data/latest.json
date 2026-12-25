@@ -1,5 +1,37 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.168.5",
+    "title": "0.168.5",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI 0.168.5 버전이 출시되었습니다. 이번 업데이트는 특히 다수의 경로를 포함하는 애플리케이션의 성능 향상에 초점을 맞추었습니다.\n\n로컬 벤치마크 결과에 따르면, 경로 구성 방식에 따라 이전 버전 대비 2배에서 9배까지 빠른 응답 속도를 보였으며, 애플리케이션 생성 직후 첫 번째 요청 시에는 최대 100배까지 성능이 개선되었습니다. 이러한 성능 향상은 코드 변경 없이도 즉시 적용됩니다.\n\n주요 리팩토링 사항으로는 라우트 캐시 무효화 속도 개선, 포함된 라우트 핸들러의 온디맨드 빌드, 그리고 불필요한 라우터 및 경로 매칭 과정을 건너뛰는 최적화 작업이 포함되었습니다. 이와 함께 문서 내 유료 링크에 대한 태그 추가와 내부적인 라우팅 벤치마크 환경 고도화도 이루어졌습니다.\n\n또한 FastAPI는 코딩 에이전트가 설치된 버전의 권장 패턴과 새로운 기능을 활용하도록 돕는 공식 스킬을 제공하며, 이는 uvx library-skills 명령어를 통해 설치할 수 있습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.5",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-25T15:26:02.000Z",
+    "fetchedAt": "2026-12-25T20:41:43.355Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/25/this-week-in-rails",
+    "title": "Merry Ruby Christmas",
+    "summary": "Hi, it’s Claudio Baccigalupo. Happy holidays from the entire This Week In Rails team.\nRuby 4.1.0 released\nThe Rails Foundation’s wrap-up\nAnd now the main changes in the 505 PRs that were merged into r",
+    "aiSummary": "Ruby 4.1.0 버전이 공식 출시되었으며, Rails 프레임워크에는 505개의 풀 리퀘스트가 병합되었습니다. 이번 업데이트는 개발자 경험 향상과 성능 개선을 중심으로 다양한 기능이 추가되었습니다.\n\n주요 변경 사항으로 rails new 명령어에 패키지 매니저 옵션이 추가되어 Bun, npm, pnpm 환경을 더욱 유연하게 지원합니다. Active Record에는 limits_per_record 옵션이 도입되어 연관 관계를 불러올 때 limit과 offset이 각 레코드별로 정확하게 적용되도록 개선되었습니다. 또한, Action Text 에디터에서 파일 미리보기가 가능해졌으며, Active Job에서는 달력 날짜를 고려하여 한 달 주기의 작업을 정확하게 예약할 수 있도록 개선되었습니다.\n\n개발 편의성을 위한 업데이트도 포함되었습니다. 컨트롤러의 시간대 설정 기능이 추가되었고, encrypts로 선언된 속성을 재선언해도 암호화가 유지되도록 보호 장치가 마련되었습니다. store 접근자에 대해 normalizes 설정을 적용할 수 있게 되었으며, MySQL 트랜잭션 롤백 시 TransactionAborted 오류를 발생시켜 예기치 않은 자동 커밋을 방지합니다.\n\n이외에도 접근성 가이드가 새롭게 추가되었으며, Active Storage 컨트롤러의 로드 훅 지원, Action Cable 브로드캐스팅 지연 시간 감소 등 전반적인 성능 개선이 이루어졌습니다. 특히 find_each, 복합 기본키가 포함된 연관 관계 로딩, where.associated 및 where.missing 관련 버그들이 수정되어 프레임워크의 안정성이 한층 강화되었습니다. 이번 업데이트에는 지난 2주간 총 101명의 기여자가 참여하였습니다.",
+    "url": "https://rubyonrails.org/2026/12/25/this-week-in-rails",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Claudio Baccigalupo",
+    "pubDate": "2026-12-25T00:00:00.000Z",
+    "fetchedAt": "2026-12-25T20:41:43.355Z",
+    "tags": [
+      "Rails",
+      "Ruby"
+    ]
+  },
+  {
     "id": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
     "title": "Ruby 4.1.0 Released",
     "summary": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, br",
@@ -1056,327 +1088,6 @@
     "tags": [
       "GCP",
       "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
-    "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
-    "summary": "In modern business, speed is the ultimate differentiator. Across every sector, organizations are rapidly adopting agents, workflows, and dynamic cloud architectures to outpace competition.\nHowever, in",
-    "aiSummary": "현대 기업 환경에서 에이전트와 클라우드 아키텍처의 도입으로 혁신 속도가 빨라짐에 따라, 기존의 보안 방식으로는 기계적 속도로 진행되는 공격을 방어하기 어려워졌습니다. 이에 Google Cloud는 혁신을 가속화하고 클라우드 보안의 미래를 구축하기 위해 10개의 이스라엘 보안 스타트업과 함께 Cyber Motion 프로그램을 시작하였습니다.\n\n에이전트 공급망과 권한 관리 영역에서는 AIR Security가 에이전트와 관련 플러그인, MCP 서버의 지속적인 검증과 위험 평가를 수행하며, Act Security는 사용하지 않는 권한을 제거하여 클라우드 노출을 근본적으로 차단합니다. 또한 Onyx Security는 기업 내 분산된 에이전트를 식별하고 실시간 보호 정책을 적용하는 자율 제어 플랫폼을 제공합니다.\n\n지속적인 인프라 변화와 코드 배포로 인한 보안 공백을 메우기 위해 Zafran Security는 실질적인 공격 경로를 파악하여 위험을 예방하며, Tenzai는 기존의 정기적인 펜테스팅을 대체하는 자율적이고 지속적인 공격 검증 서비스를 제공합니다. Gambit은 클라우드 구성 변경 시에도 복구 계획이 유효하도록 비즈니스 애플리케이션의 의존성을 상시 검증합니다.\n\n지능형 공격에 대응하는 보안 강화 솔루션도 강조됩니다. Frame Security는 Gemini 모델을 활용해 AI 기반의 피싱이나 딥페이크 공격으로부터 사용자를 보호하며, Pi Security는 AI가 코드를 작성하는 단계에서부터 취약점을 차단합니다. Legion Security는 SOC 업무를 학습한 에이전트 인력을 통해 반복적인 보안 사고 대응을 자동화하고, Above Security는 인간과 AI 에이전트의 행동을 분석하여 내부 위협을 실시간으로 감시합니다.\n\n결과적으로 이러한 10개의 보안 혁신 기업은 사이버 보안이 더 이상 혁신의 걸림돌이 아닌 성장의 핵심 동력이 되어야 함을 강조합니다. 기업이 에이전트 중심의 보안 체계와 경로 인식, 그리고 신뢰 기반의 권한 관리를 구축할 때 비로소 더 빠르고 안전한 디지털 혁신이 가능해집니다.",
-    "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Boaz Maoz"
-      ],
-      "title": [
-        "Managing Director, Google Cloud Israel"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-18T20:30:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-    "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-    "summary": "Deploying a conversational agent is only part of preparing it for production. Once real users interact with a multi-step system, models can drift from brand guidelines, pass incorrect parameters to ex",
-    "aiSummary": "Google Cloud Consulting 팀은 대화형 에이전트의 운영 품질을 확보하기 위해 실시간 평가 파이프라인을 구축했습니다. 이 시스템은 사용자의 응답 경험에 영향을 주지 않도록 대화가 종료된 후 백그라운드에서 LLM-as-a-judge 방식을 활용해 안전성, 근거성, 도구 사용의 정확도를 평가합니다. 평가 결과는 BigQuery에 저장되어 실시간으로 디버깅과 성능 개선에 활용됩니다.\n\n초기 파이프라인은 소규모 테스트에서는 원활하게 작동했으나 대규모 부하 테스트 과정에서 서버 과부하, 자동 재시도 루프, 중복 데이터 기록 등의 문제를 겪었습니다. 이를 해결하기 위해 팀은 Cloud Run의 리소스 프로파일링을 최적화하고 스레드 풀을 확장하여 평가 작업을 병렬화했습니다. 또한 Pub/Sub의 트래픽 조절과 지수 백오프 전략을 도입하고, BigQuery 쓰기 시 중복 방지 로직을 추가하여 데이터 무결성을 확보했습니다.\n\n성공적인 운영을 위해 팀은 평가 파이프라인 자체에도 애플리케이션 수준의 내결함성이 필수적임을 강조합니다. 현재는 커스텀 파이프라인 외에도 Gemini 플랫폼의 관리형 온라인 모니터링, 자동화된 실패 클러스터링, IDE 통합 평가 도구와 같은 내장 기능을 병행하여 유지 관리 비용을 절감하고 있습니다. 결론적으로 Google Cloud에서 AgentOps를 구축할 때는 Gen AI 평가 서비스를 활용하여 실제 운영 환경과 유사한 부하 테스트를 사전에 수행하는 것이 중요합니다.",
-    "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Ankul Jain"
-      ],
-      "title": [
-        "Forward Deployed Engineer, AI, Google Cloud Consulting"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-18T20:00:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
-    "title": "Build in the cloud, ship behind the air gap: Cloud-speed DevX with GDC Sandbox",
-    "summary": "Stop waiting months for physical test racks or debugging broken mocks behind the air gap. Spin up a full-stack, GPU-backed Google Distributed Cloud (GDC) environment from your browser in roughly 45 mi",
-    "aiSummary": "Google Distributed Cloud GDC는 물리적 하드웨어 없이도 브라우저를 통해 약 45분 만에 GDC 환경을 구축할 수 있는 GDC Sandbox를 출시합니다. 그동안 국방이나 공공 분야와 같은 보안이 중요한 영역에서는 공용 인터넷과 분리된 에어갭 환경 때문에 소프트웨어 개발 및 테스트에 많은 시간과 물리적 자원이 소모되었습니다.\n\nGDC Sandbox는 실제 에어갭 환경과 동일한 제어 평면, 클러스터 컴퓨팅, 스토리지, GPU 가속 기능을 제공하여 개발팀이 생산 환경과 일치하는 성능과 구성을 미리 검증할 수 있게 합니다. 이를 통해 개발자는 물리적 랙 확보를 위한 대기 시간 없이 병렬로 개발과 테스트를 수행할 수 있습니다.\n\n특히 Sovereign AI 개발 측면에서 큰 효율성을 제공합니다. 개발자는 GDC Sandbox에서 Gemma나 Mistral과 같은 오픈 웨이트 모델을 활용하여 애플리케이션을 구축하고 테스트한 뒤, 동일한 인터페이스를 통해 실제 운영 환경의 Gemini 모델로 큰 수정 없이 전환할 수 있습니다. 이는 AI 추론 게이트웨이 및 RAG 파이프라인 검증 과정을 크게 단축합니다.\n\n결과적으로 GDC Sandbox는 보안이 엄격한 에어갭 시스템으로의 배포 과정을 간소화하고, 물리적 하드웨어는 실제 미션 수행에 집중하도록 최적화합니다. 팀은 신뢰할 수 있는 방식으로 코드를 작성하고 패키징하여 에어갭 경계를 넘어 배포까지의 CI/CD 파이프라인을 자동화할 수 있게 됩니다.",
-    "url": "https://cloud.google.com/blog/topics/hybrid-cloud/develop-for-behind-the-air-gap-with-gdc-sandbox/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": "Google Cloud Blog",
-    "pubDate": "2026-12-18T19:52:02.401Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
-    "title": "Code behind the air gap, ship at cloud speed: High-side DevX with Google Antigravity on Google Distributed Cloud",
-    "summary": "When zero-day vulnerabilities move faster than cross-domain transfers, your teams need frontier AI where the mission runs — designed so not a single byte leaves the perimeter.\nImagine the unthinkable ",
-    "aiSummary": "Google은 에어갭 환경에서 운영되는 중요한 시스템의 보안 취약점 대응 속도를 획기적으로 개선하기 위해 GDC, Gemini on GDC, 그리고 새롭게 발표한 Google Antigravity를 결합한 통합 솔루션을 제시합니다.\n\n보통 보안이 격리된 에어갭 환경에서는 외부 연결 차단으로 인해 최신 개발 도구와 AI 지원을 활용하기 어려워 긴급 취약점 발생 시 패치 및 복구에 수주에서 수개월이 소요됩니다. Google은 이러한 문제를 해결하고자 보안 경계 내부에서 직접 작동하는 에이전트 기반 개발 환경을 구축하여 인간 엔지니어의 통제하에 실시간으로 취약점을 분석하고 수정하는 체계를 제공합니다.\n\n전체적인 개발 수명 주기는 GDC Sandbox를 활용한 비기밀 영역인 로우 사이드와, Google Antigravity 및 Gemini on GDC가 탑재된 보안 영역인 하이 사이드로 구분됩니다. 로우 사이드에서 서비스와 에이전트 로직을 개발하고 검증한 뒤, 이를 안전하게 하이 사이드로 이전하여 실제 미션 데이터를 바탕으로 운영 업무를 수행하는 방식입니다.\n\n이 솔루션을 도입하면 취약점 발생 시 영향 범위 분석부터 패치 작성, 내부 검토, 테스트 및 검증까지의 과정을 외부 데이터 유출 없이 단 몇 시간 만에 완료할 수 있습니다. 이는 제한된 보안 엔지니어 자원을 효율적으로 활용하게 하며, 기밀 유지가 필수적인 국방, 정보, 규제 산업 분야에서 보안성과 개발 민첩성을 동시에 확보할 수 있도록 돕습니다.\n\n현재 GDC air-gapped, Gemini on GDC, GDC Sandbox 등은 즉시 사용이 가능하며, 향후 Google Antigravity가 추가되어 통합된 주권형 에이전트 플랫폼으로서의 기능이 더욱 강화될 예정입니다. 이를 통해 기업과 기관은 보안 통제를 준수하면서도 클라우드 환경에 준하는 빠른 개발 속도를 구현할 수 있게 됩니다.",
-    "url": "https://cloud.google.com/blog/topics/hybrid-cloud/high-side-devx-with-antigravity-on-google-distributed-cloud/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": "Google Cloud Blog",
-    "pubDate": "2026-12-18T19:52:02.401Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-    "title": "GitHub Apps now trust Actions workflows as credentials",
-    "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\n",
-    "aiSummary": "GitHub이 보안 강화를 위해 GitHub Actions 워크플로우에 대한 GitHub Apps의 워크로드 연동 지원을 공개 프리뷰 형태로 도입합니다.\n\n이번 업데이트를 통해 GitHub Apps는 특정 GitHub Actions 워크플로우를 신뢰할 수 있는 주체로 인식할 수 있게 되었습니다. 따라서 개발자는 장기적인 액세스 토큰이나 비밀 값을 직접 관리할 필요 없이 워크플로우 실행 시 자동으로 인증 정보를 획득하는 방식을 사용할 수 있습니다.\n\n이러한 방식은 자격 증명 누출 위험을 줄이고 보안 관리를 간소화하는 데 기여합니다. 신뢰할 수 있는 워크플로우는 OIDC를 기반으로 인증을 수행하며 기존의 정적 비밀 방식보다 높은 수준의 보안성을 제공합니다.",
-    "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-18T19:13:01.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
-    "title": "Gemini Helium in GitHub Copilot",
-    "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…",
-    "aiSummary": "Google의 Gemini Helium 모델이 GitHub Copilot에서 정식으로 제공되기 시작했습니다. 이번 업데이트를 통해 사용자는 AI가 일련의 도구 호출을 수행하며 복잡한 작업을 스스로 해결하는 에이전트 기반 코딩 기능을 활용할 수 있습니다. Gemini Helium은 도구 활용 능력이 강화된 멀티스텝 작업 처리에 최적화되어 있어 더욱 정교한 개발 지원이 가능합니다.",
-    "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-18T18:58:43.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-    "title": "Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files",
-    "summary": "With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap, secret, downwardAPI\nand projected volumes were promoted to beta.\nThis feature is enabled by default via the At",
-    "aiSummary": "Kubernetes v1.38 버전에서 configMap, secret, downwardAPI, projected 볼륨의 파일 소유자 UID를 설정하는 기능이 베타 단계로 격상되었습니다. 이 기능은 AtomicWriteVolumeUserFields 기능 게이트를 통해 기본적으로 활성화되어 있습니다.\n\n기존 Kubernetes 환경에서는 볼륨 내 파일의 소유자가 root로 고정되어 MongoDB 레플리카 세트 키 파일이나 SSHD 호스트 키와 같이 엄격한 권한을 요구하는 소프트웨어 실행에 어려움이 있었습니다. 이를 해결하기 위해 initContainers에서 chown 명령을 수행하는 방식이 사용되기도 했으나, 보안 강화 정책인 restricted Pod Security Standard를 준수하는 클러스터에서는 root 권한 사용이 제한되어 해당 방식을 적용하기 어려웠습니다.\n\n새롭게 추가된 기능을 활용하면 볼륨 수준에서 defaultUser를 지정하여 생성 시점에 데이터 파일의 소유자 UID를 설정할 수 있습니다. 또한 개별 파일 단위로 user 필드를 정의하여 특정 파일의 소유자를 상세히 제어할 수 있으며, 이 설정은 볼륨 수준의 defaultUser보다 우선순위를 가집니다. 이를 통해 보안 표준을 준수하면서도 파일 권한 문제를 효율적으로 해결할 수 있게 되었습니다.\n\n상세한 내용은 공식 문서의 User ownership 섹션이나 KEP-5936 문서를 통해 확인할 수 있습니다.",
-    "url": "https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/",
-    "category": "클라우드 & 인프라",
-    "source": "Kubernetes Blog",
-    "author": "Kubernetes Blog",
-    "pubDate": "2026-12-18T18:30:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "Kubernetes",
-      "Infra"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-news-community",
-    "title": "Laravel News Community: Share Laravel Packages and Tips",
-    "summary": "Share packages, tutorials, and videos on Laravel News Community. Your votes and comments help choose the 20 links we feature in our weekly newsletter.\nThe post Laravel News Community: Share Laravel Pa",
-    "aiSummary": "Laravel News Community는 사용자들이 직접 Laravel 관련 패키지, 튜토리얼, 그리고 동영상 콘텐츠를 공유할 수 있는 플랫폼입니다.\n\n사용자들이 공유한 콘텐츠에 투표하거나 댓글을 남기는 활동을 통해 매주 발행되는 뉴스레터에 포함될 20개의 핵심 링크가 선정됩니다.\n\n관심 있는 사용자는 Laravel Newsletter를 구독하여 관련 정보를 이메일로 빠르게 받아볼 수 있습니다.",
-    "url": "https://laravel-news.com/laravel-news-community?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Eric L. Barnes",
-    "pubDate": "2026-12-18T18:30:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-    "title": "The year in Google Cloud - 2026",
-    "summary": "In a year that moved as fast as 2026, it is easy to forget what shipped last quarter, let alone back in January. To help you catch up, we’re recapping the top product launches, technical deep dives, t",
-    "aiSummary": "2026년 Google Cloud는 인프라 확장과 더불어 에이전트 기반의 AI 기술 고도화에 집중한 한 해를 보냈습니다. 1월 방콕 리전 신설을 시작으로 2월에는 Gemini 3.1 Pro와 Claude Opus 4.6을 도입하며 모델 라인업을 강화했고, 3월에는 Wiz 인수를 통해 AI 시대에 필수적인 클라우드 보안 역량을 대폭 보강했습니다.\n\n4월 개최된 Next 26에서는 데이터 클라우드 전략인 Data Studio와 Gemma 4, 8세대 TPU 등을 공개하며 풀스택 접근 방식을 강조했습니다. 이후 5월부터 7월 사이에는 Google I/O를 통해 Google AI Threat Defense와 Agent Executor 등을 선보이며 생산 환경에서의 AI 안정성과 운영 효율성을 확보하는 데 주력했습니다. 특히 Confidential AI 기술을 Apple과 협력하여 고도화하고, Open Knowledge Format과 같은 표준화를 통해 에이전트 간의 데이터 공유 환경을 개선했습니다.\n\n하반기에는 산업별 특화 AI 서비스가 본격화되었습니다. 8월에는 Gemini Enterprise for Legal 출시 및 대륙 간 연결을 위한 신규 해저 케이블 구축 소식이 이어졌으며, 9월에는 Gemini 3.8 Live와 AlloyDB를 통해 에이전트 운영을 위한 인프라 완성도를 높였습니다. 10월에는 비즈니스를 위한 통합 환경인 Gemini at Work 2026과 Gemini 4 Argon 모델을 공개하며 기업 고객의 AI 도입을 가속화했습니다. 이러한 흐름 속에서 Nokia, Reddit, BMW Group 등 다양한 기업들이 Google Cloud의 AI와 인프라 기술을 활용해 실제 비즈니스 혁신 사례를 만들어냈습니다.",
-    "url": "https://cloud.google.com/blog/products/gcp/the-year-in-google-cloud-2026/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Stephanie Buscemi"
-      ],
-      "title": [
-        "CMO, Google Cloud"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-18T17:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-    "title": "88+ top gen AI how-to guides for enterprise",
-    "summary": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out th",
-    "aiSummary": "Google Cloud 환경에서 생성형 AI를 활용하려는 기업 개발자를 위해 88개 이상의 실무 가이드를 제공합니다. 이 리소스는 크게 6가지 핵심 영역으로 분류되어 있으며, 실질적인 모델 배포부터 복잡한 에이전트 시스템 구축까지 전 과정을 다룹니다.\n\n첫째, 생성형 미디어 영역에서는 Nano Banana 3와 Veo 3.1을 활용한 고품질 이미지 및 비디오 생성 프롬프팅 기법과 Gemini Omni 1.2 Flash, Lyria 3 Pro, Gemini 3.1 Flash TTS를 이용한 워크플로우 최적화 방법을 안내합니다.\n\n둘째, AI 에이전트 및 MCP와 A2A 관련 기술입니다. ADK를 활용한 멀티 에이전트 시스템 설계, 런타임 환경 선택, 상태 관리, 그리고 MCP 서버를 사용하여 에이전트와 외부 데이터를 효율적으로 연결하는 생산 패턴을 포함합니다.\n\n셋째, 모델 추론 및 인프라 최적화 분야입니다. vLLM 튜닝, Gemma 4 MTP 모델 서빙, TPU를 활용한 고성능 학습 및 추론, GKE 환경에서의 효율적인 자원 관리와 KV 캐시 오프로딩 등 대규모 인프라 운영 전략을 상세히 다룹니다.\n\n넷째, 개발자 워크플로우를 위해 Gemini CLI 및 Antigravity SDK 활용법, 코드 자동 수정 도구인 CodeMender와 Mantis 사용법, 그리고 효율적인 API 키 관리와 토큰 최적화 방안을 제시합니다.\n\n다섯째, 데이터 및 RAG 구축을 지원합니다. Text-to-SQL 구현, AlloyDB와 BigQuery를 활용한 데이터 에이전트 최적화, Iceberg 연동 및 벡터 검색 최적화를 통해 데이터 기반 AI 앱의 정확도를 높이는 방법을 설명합니다.\n\n마지막으로 보안, 관측 가능성 및 FinOps 분야에서는 클라우드 보안 강화, OAuth 2.0 및 PKCE를 통한 MCP 인증, GKE 인프라 진단, 그리고 비용 효율적인 자원 운용을 위한 가이드를 제공합니다. 모든 자료는 실무적인 코드 예제와 아키텍처 청사진을 포함하여 실제 환경에 바로 적용할 수 있도록 구성되어 있습니다.",
-    "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Andrea Morange"
-      ],
-      "title": [
-        "Editor, Google Cloud"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-18T17:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-    "title": "Looker brings governed business metrics to the Data agent in ChatGPT Work",
-    "summary": "Today, we’re introducing the Looker plugin for the Data agent in ChatGPT Work. The plugin connects ChatGPT Work directly to the Looker semantic layer, so your teams can ask business questions in plain",
-    "aiSummary": "Google은 ChatGPT Work의 Data agent에서 Looker의 시맨틱 계층을 직접 활용할 수 있는 새로운 플러그인을 공개하였습니다. 이 통합을 통해 사용자는 자연어로 비즈니스 관련 질문을 던지고, LookML을 기반으로 정밀하게 계산된 신뢰할 수 있는 데이터 결과와 대화형 차트를 즉시 얻을 수 있습니다.\n\nLooker 플러그인은 MCP 서버를 통해 질문을 처리하며, 원본 데이터베이스 테이블에 직접 SQL 쿼리를 생성하는 대신 Looker에서 정의된 차원과 측정 항목을 활용합니다. 이를 통해 기업은 매출이나 이탈률 등 핵심 비즈니스 지표의 일관성을 유지하면서 데이터 분석의 속도를 높일 수 있습니다.\n\n또한 이 솔루션은 Spanner, AlloyDB for PostgreSQL, BigQuery 등 다양한 데이터 소스와 연동이 가능합니다. 모든 쿼리는 기존 Looker의 사용자 권한 및 행 수준 액세스 제어 정책을 그대로 상속받으므로, 보안을 유지하면서도 조직 내 적절한 권한을 가진 사용자만이 데이터에 접근하고 대시보드를 생성할 수 있습니다. \n\n해당 기능은 OpenAI 조직 관리자가 설정을 통해 활성화할 수 있으며, 사용자는 ChatGPT Work 내의 비즈니스 인텔리전스 플러그인 항목에서 이를 이용할 수 있습니다.",
-    "url": "https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Mike DeAngelo"
-      ],
-      "title": [
-        "Developer Relations Engineer"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-18T17:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "GCP",
-      "Cloud"
-    ]
-  },
-  {
-    "id": "https://www.docker.com/?p=96883",
-    "title": "What we shipped on Docker Hub in 2026",
-    "summary": "Docker Hub is the world's largest container registry, serving more than 20 billion pulls a month. It is the default upstream source for teams building with containers, including those running producti",
-    "aiSummary": "Docker Hub는 매달 200억 건 이상의 다운로드를 처리하는 세계 최대 규모의 컨테이너 레지스트리로 자리 잡고 있습니다. 2026년에는 코딩 에이전트가 소프트웨어 개발 과정에서 능동적인 의사결정을 내리고 직접 빌드를 수행하는 등 개발 생산성 향상에 크게 기여하고 있습니다.\n\n이러한 변화에 발맞춰 Docker Hub는 개발자가 컨테이너 이미지를 더욱 안전하고 효율적으로 관리할 수 있도록 다양한 기능을 강화했습니다. 특히 자동화된 에이전트 환경에서 레지스트리를 더욱 원활하게 활용할 수 있도록 연동성을 높이고 운영 최적화를 지원합니다.\n\n앞으로도 Docker Hub는 개발자와 인공지능 에이전트 모두가 신뢰할 수 있는 업스트림 소스로서의 역할을 수행할 예정입니다. 보안 중심의 아키텍처와 성능 개선을 통해 전 세계 개발 팀이 프로덕션 환경에서 안정적인 컨테이너 배포를 이어갈 수 있도록 기술적 지원을 지속할 계획입니다.",
-    "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
-    "category": "클라우드 & 인프라",
-    "source": "Docker Blog",
-    "author": "Dan Berezin Stelzer",
-    "pubDate": "2026-12-18T17:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "Docker",
-      "Infra"
-    ]
-  },
-  {
-    "id": "https://www.apollographql.com/blog/beyond-tool-sprawl-why-agents-should-write-their-own-tools",
-    "title": "Beyond Tool Sprawl: Why Agents Should Write Their Own Tools",
-    "summary": "If you’ve connected an AI agent to a few systems with MCP, you’ve seen how quickly it starts to feel useful. You publish some tools, the agent searches for the right ones, and it gets to work. That ap",
-    "aiSummary": "기업에서 AI 에이전트 도입이 늘어남에 따라 수많은 도구를 관리해야 하는 도구 확산 문제가 발생하고 있습니다. 기존 방식은 도구 카탈로그에서 에이전트가 적절한 도구를 검색해 사용하는 형태인데 이는 시스템 규모가 커질수록 정보의 불완전성, 효율성 저하, 보안 통제 어려움 등의 한계를 드러냅니다. 또한 특정 작업을 위해 맞춤형 도구를 계속 만드는 방식 역시 유지보수와 관리 부담을 가중시키는 또 다른 원인이 됩니다.\n\nApollo는 이러한 문제를 해결하기 위해 에이전트가 직접 필요한 도구를 작성하고 인프라가 규칙을 강제하는 새로운 접근 방식을 제안합니다. 이 방식은 다중 프로토콜 지원, 데이터의 의미를 정의하는 시맨틱 모델, 중앙 집중식 정책 기반의 인프라 통제, 모든 작업의 감사 기록을 핵심으로 합니다. 특히 GraphQL의 스키마와 쿼리 언어를 활용하여 에이전트가 데이터 간의 관계를 파악하고 필요한 정보만을 정밀하게 요청하도록 합니다.\n\n이 구조에서는 도구 대신 데이터 모델을 중심으로 에이전트가 쿼리를 생성하며 인프라 계층이 해당 계획을 검토하고 정책을 적용합니다. 이를 통해 에이전트가 민감한 개인정보에 직접 노출되는 것을 방지하고 여러 시스템의 데이터를 안전하게 통합하여 처리할 수 있습니다. 현재 Intuit와 같은 기업들이 GraphOS Agent Services를 통해 이 방식을 도입하여 복잡한 시스템 간 작업을 자동화하고 있으며 이는 도구의 수를 늘리지 않고도 확장 가능한 AI 운영 환경을 구축하는 실질적인 대안이 되고 있습니다.",
-    "url": "https://www.apollographql.com/blog/beyond-tool-sprawl-why-agents-should-write-their-own-tools",
-    "category": "데이터베이스",
-    "source": "Apollo GraphQL",
-    "author": "Keith Halsall",
-    "pubDate": "2026-12-18T16:43:07.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "GraphQL",
-      "Apollo"
-    ]
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "title": "Introducing Gemini Helium",
-    "summary": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-    "aiSummary": "Gemini Helium은 대규모 작업과 병렬 서브 에이전트, 그리고 일상적인 업무를 위해 최상의 지능과 속도, 효율성을 제공하도록 설계되었습니다. 해당 모델은 높은 처리량이 요구되는 환경에서 최적화된 성능을 발휘하며, 복잡한 업무를 신속하게 해결하는 데 특화되어 있습니다.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "category": "인공지능",
-    "source": "Google Gemini Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Koray Kavukcuoglu"
-      ],
-      "title": [
-        "SVP, Google DeepMind and Chief AI Architect, Google"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-18T16:00:00.000Z",
-    "fetchedAt": "2026-12-18T19:52:02.401Z",
-    "tags": [
-      "Google",
-      "Gemini",
-      "AI"
     ]
   }
 ]

@@ -1,5 +1,37 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.168.5",
+    "title": "0.168.5",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI 0.168.5 버전이 출시되었습니다. 이번 업데이트는 특히 다수의 경로를 포함하는 애플리케이션의 성능 향상에 초점을 맞추었습니다.\n\n로컬 벤치마크 결과에 따르면, 경로 구성 방식에 따라 이전 버전 대비 2배에서 9배까지 빠른 응답 속도를 보였으며, 애플리케이션 생성 직후 첫 번째 요청 시에는 최대 100배까지 성능이 개선되었습니다. 이러한 성능 향상은 코드 변경 없이도 즉시 적용됩니다.\n\n주요 리팩토링 사항으로는 라우트 캐시 무효화 속도 개선, 포함된 라우트 핸들러의 온디맨드 빌드, 그리고 불필요한 라우터 및 경로 매칭 과정을 건너뛰는 최적화 작업이 포함되었습니다. 이와 함께 문서 내 유료 링크에 대한 태그 추가와 내부적인 라우팅 벤치마크 환경 고도화도 이루어졌습니다.\n\n또한 FastAPI는 코딩 에이전트가 설치된 버전의 권장 패턴과 새로운 기능을 활용하도록 돕는 공식 스킬을 제공하며, 이는 uvx library-skills 명령어를 통해 설치할 수 있습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.168.5",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-25T15:26:02.000Z",
+    "fetchedAt": "2026-12-25T20:41:43.355Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/25/this-week-in-rails",
+    "title": "Merry Ruby Christmas",
+    "summary": "Hi, it’s Claudio Baccigalupo. Happy holidays from the entire This Week In Rails team.\nRuby 4.1.0 released\nThe Rails Foundation’s wrap-up\nAnd now the main changes in the 505 PRs that were merged into r",
+    "aiSummary": "Ruby 4.1.0 버전이 공식 출시되었으며, Rails 프레임워크에는 505개의 풀 리퀘스트가 병합되었습니다. 이번 업데이트는 개발자 경험 향상과 성능 개선을 중심으로 다양한 기능이 추가되었습니다.\n\n주요 변경 사항으로 rails new 명령어에 패키지 매니저 옵션이 추가되어 Bun, npm, pnpm 환경을 더욱 유연하게 지원합니다. Active Record에는 limits_per_record 옵션이 도입되어 연관 관계를 불러올 때 limit과 offset이 각 레코드별로 정확하게 적용되도록 개선되었습니다. 또한, Action Text 에디터에서 파일 미리보기가 가능해졌으며, Active Job에서는 달력 날짜를 고려하여 한 달 주기의 작업을 정확하게 예약할 수 있도록 개선되었습니다.\n\n개발 편의성을 위한 업데이트도 포함되었습니다. 컨트롤러의 시간대 설정 기능이 추가되었고, encrypts로 선언된 속성을 재선언해도 암호화가 유지되도록 보호 장치가 마련되었습니다. store 접근자에 대해 normalizes 설정을 적용할 수 있게 되었으며, MySQL 트랜잭션 롤백 시 TransactionAborted 오류를 발생시켜 예기치 않은 자동 커밋을 방지합니다.\n\n이외에도 접근성 가이드가 새롭게 추가되었으며, Active Storage 컨트롤러의 로드 훅 지원, Action Cable 브로드캐스팅 지연 시간 감소 등 전반적인 성능 개선이 이루어졌습니다. 특히 find_each, 복합 기본키가 포함된 연관 관계 로딩, where.associated 및 where.missing 관련 버그들이 수정되어 프레임워크의 안정성이 한층 강화되었습니다. 이번 업데이트에는 지난 2주간 총 101명의 기여자가 참여하였습니다.",
+    "url": "https://rubyonrails.org/2026/12/25/this-week-in-rails",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Claudio Baccigalupo",
+    "pubDate": "2026-12-25T00:00:00.000Z",
+    "fetchedAt": "2026-12-25T20:41:43.355Z",
+    "tags": [
+      "Rails",
+      "Ruby"
+    ]
+  },
+  {
     "id": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
     "title": "Ruby 4.1.0 Released",
     "summary": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyGems, runs garbage collection per Ractor, br",
