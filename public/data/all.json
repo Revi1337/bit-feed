@@ -1,5 +1,20 @@
 [
   {
+    "id": "https://inside.java/2026/12/26/project-amber-whats-happening/",
+    "title": "What’s happening with Project Amber?",
+    "summary": "(Recorded at Devoxx Belgium 2026 (https://www.devoxx.com/event/devoxx-belgium-2026) - for more, check our Devoxx Belgium 2026 playlist (https://www.youtube.com/playlist?list=PLDH5XPPpzxzc).)\n\t\t\tProjec",
+    "aiSummary": "Project Amber는 데이터 지향 프로그래밍을 지원하기 위해 Java 언어에 다양한 기능을 도입해 왔으며, 그 핵심은 값을 안전하고 자연스럽게 분해하는 구성적 패턴 매칭입니다.\n\n이번 Devoxx Belgium 2026 발표에서 Gavin은 Project Amber의 향후 방향성을 제시하며 다섯 가지 실험적 언어 기능을 소개했습니다. 첫째는 일반 클래스와 인터페이스를 위한 사용자 정의 디컨스트럭션 기능입니다. 둘째는 더 간결하고 표현력이 풍부한 매칭을 가능하게 하는 중첩 상수 패턴입니다. 셋째는 포괄적인 패턴 매칭 문법의 도입입니다. 넷째는 패턴 매칭 중 원시 타입 간의 더 안전한 변환을 보장하는 기능입니다. 마지막으로 다섯째는 레코드 인스턴스를 분해하고 다시 구축하는 과정을 의미하는 리컨스트럭션을 위한 간결한 구문입니다.\n\nGavin은 이러한 제안된 설계들이 실현할 수 있는 가능성을 보여주며, 각 기능이 언어 설계 측면에서 마주하는 도전 과제들에 대해 심도 있게 논의합니다.",
+    "url": "https://inside.java/2026/12/26/project-amber-whats-happening/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Gavin Bierman",
+    "pubDate": "2026-12-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-26T14:18:39.295Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.168.5",
     "title": "0.168.5",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",

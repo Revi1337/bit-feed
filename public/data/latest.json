@@ -1,5 +1,20 @@
 [
   {
+    "id": "https://inside.java/2026/12/26/project-amber-whats-happening/",
+    "title": "What’s happening with Project Amber?",
+    "summary": "(Recorded at Devoxx Belgium 2026 (https://www.devoxx.com/event/devoxx-belgium-2026) - for more, check our Devoxx Belgium 2026 playlist (https://www.youtube.com/playlist?list=PLDH5XPPpzxzc).)\n\t\t\tProjec",
+    "aiSummary": "Project Amber는 데이터 지향 프로그래밍을 지원하기 위해 Java 언어에 다양한 기능을 도입해 왔으며, 그 핵심은 값을 안전하고 자연스럽게 분해하는 구성적 패턴 매칭입니다.\n\n이번 Devoxx Belgium 2026 발표에서 Gavin은 Project Amber의 향후 방향성을 제시하며 다섯 가지 실험적 언어 기능을 소개했습니다. 첫째는 일반 클래스와 인터페이스를 위한 사용자 정의 디컨스트럭션 기능입니다. 둘째는 더 간결하고 표현력이 풍부한 매칭을 가능하게 하는 중첩 상수 패턴입니다. 셋째는 포괄적인 패턴 매칭 문법의 도입입니다. 넷째는 패턴 매칭 중 원시 타입 간의 더 안전한 변환을 보장하는 기능입니다. 마지막으로 다섯째는 레코드 인스턴스를 분해하고 다시 구축하는 과정을 의미하는 리컨스트럭션을 위한 간결한 구문입니다.\n\nGavin은 이러한 제안된 설계들이 실현할 수 있는 가능성을 보여주며, 각 기능이 언어 설계 측면에서 마주하는 도전 과제들에 대해 심도 있게 논의합니다.",
+    "url": "https://inside.java/2026/12/26/project-amber-whats-happening/",
+    "category": "프로그래밍 언어",
+    "source": "Inside Java",
+    "author": "Gavin Bierman",
+    "pubDate": "2026-12-26T00:00:00.000Z",
+    "fetchedAt": "2026-12-26T14:18:39.295Z",
+    "tags": [
+      "Java"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.168.5",
     "title": "0.168.5",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
@@ -1022,72 +1037,6 @@
     "tags": [
       "Rails",
       "Ruby"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/1237979735/1.6.1",
-    "title": "1.6.1",
-    "summary": "Added support for loading Agent Plugins 1.1.0 plugins and their portable hooks.json files (previously rejected as an unsupported version), running SessionStart, PreToolUse, PostToolUse, and Stop hooks",
-    "aiSummary": "버전 1.6.1 업데이트를 통해 Agent Plugins 1.1.0 지원이 추가되었으며, 로컬 세션에서 SessionStart와 같은 다양한 훅 실행 및 미디어 전용 프롬프트 제출과 렌더링 기능이 개선되었습니다. 프롬프트 에디터에는 Shift+Backspace 기능을 통한 후방 삭제가 추가되었고, read_file 도구의 출력 형식 개선과 터미널 환경에서의 진행률 표시기 및 상태 보고 기능이 고도화되었습니다.\n\n파일 처리 측면에서는 Linux, macOS, Windows 환경에서 Office 문서, 스프레드시트, 오디오, 비디오 등 다양한 멀티미디어 파일 읽기를 기본 지원하며, Gemini 기반의 윈도잉 및 미디어 슬라이싱 최적화를 포함했습니다. CLI 및 플러그인과 관련해서는 구동 속도 향상을 위한 최적화가 이루어졌으며, 명령 권한 승인 방식의 보안 강화와 플러그인 디렉터리 접근 제한 등 보안성이 대폭 보강되었습니다.\n\n사용자 편의성 측면에서는 플랜 관리 및 업그레이드 경로가 간소화되었고, Agent View의 즉시 활성화와 대화 목록 로딩 성능 개선으로 응답성을 높였습니다. 또한, macOS의 Keychain 인증 충돌 문제와 Windows 환경에서의 경로 처리 오류, 터미널 UI의 스크롤 및 오디오 캡처 관련 버그들이 다수 수정되었습니다. 기타 환경 설정에서 발생하던 인증 루프 문제와 네트워크 연결 유지 보수성 등을 개선하여 전반적인 시스템 안정성을 확보했습니다.",
-    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.1",
-    "category": "IDE & 개발 도구",
-    "source": "Antigravity CLI",
-    "author": "haofan",
-    "pubDate": "2026-12-18T21:59:19.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "Antigravity",
-      "CLI",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://bun.sh/blog/bun-v1.5",
-    "title": "Bun 1.5",
-    "summary": "Bun is the complete toolkit for building and testing full-stack JavaScript and TypeScript applications. If you're new to Bun, you can learn more from the Bun 1.0 blog post.curlBun 1.5 compiles TypeScr",
-    "aiSummary": "Bun 1.5 버전이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 TypeScript와 JavaScript를 기계어로 사전 컴파일하는 AOT 컴파일러 기능인 bun compile의 도입입니다. 이를 통해 기존의 JIT 방식보다 시작 속도가 최대 4.7배 빨라지고 메모리 사용량은 크게 감소하는 효과를 얻을 수 있습니다. 실제로 Claude Code에 적용한 결과 메모리와 CPU 사용량이 40% 이상 개선되는 성과를 확인했습니다.\n\n또한 도구 세트로서의 완성도를 높이기 위해 별도의 설치 없이 바로 사용할 수 있는 내장 타입 체커와 린터, 포맷터가 추가되었습니다. 테스트 환경에서도 Vitest와 호환되는 bun test를 지원하며 Gzip과 Brotli 압축 속도가 비약적으로 향상되었습니다.\n\n그 외에도 Bun.serve를 통한 HTTP/2 지원과 Bun.diff, Bun.FetchSession 등 새로운 API가 대거 추가되었습니다. Bun.Archive를 통해 zip 파일을 직접 다룰 수 있게 되었으며 빌드 과정에서 d.ts 파일을 생성하거나 라이브러리 형태로 빌드하는 기능도 포함되었습니다. 이번 릴리스에는 1,300개 이상의 이슈가 해결되었으나 일부 브레이킹 체인지가 포함되어 있으므로 업데이트 시 주의가 필요합니다.",
-    "url": "https://bun.sh/blog/bun-v1.5",
-    "category": "웹 생태계 & 브라우저",
-    "source": "Bun Blog",
-    "author": "Bun Team",
-    "pubDate": "2026-12-18T21:50:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "Bun",
-      "Runtime",
-      "Build Tool"
-    ]
-  },
-  {
-    "id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
-    "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-    "summary": "As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable wo",
-    "aiSummary": "기업 환경에서 AI 코딩 에이전트가 대규모 코드베이스를 다룰 때 발생하는 비효율적인 토큰 소비와 비용 문제를 해결하기 위해 SpannerCG가 출시되었습니다. 기존의 에이전트는 적절한 코드를 찾기 위해 반복적인 파일 스캔을 수행하며 전체 토큰 예산의 40%에서 60%를 소모하는데, 이는 토큰 조기 소진, 비용 급증, 문맥 희석 등의 부작용을 야기합니다.\n\nSpannerCG는 오픈 소스 코드 그래프 인덱서이자 MCP 도구로서, 리포지토리의 구문 구조와 의존성을 Spanner 내에 그래프 형태로 구축합니다. 이를 통해 에이전트는 무작위 파일 검색 대신 그래프 순회 및 결정론적 검색을 활용하여 필요한 코드 조각을 정확하게 탐색할 수 있습니다. 결과적으로 기존 방식 대비 토큰 사용량을 최대 50% 절감하고 도구 호출 횟수를 65%까지 줄이는 효율성을 제공합니다.\n\n주요 장점으로는 팀 전체의 누적 비용 절감 효과, 컴파일러 검증 기반의 안전한 영향도 분석, 그리고 소스 코드를 외부에 노출하지 않는 강력한 데이터 보안을 꼽을 수 있습니다. 또한 마이크로서비스 간의 관계를 로컬 체크아웃 없이 탐색할 수 있어 확장성이 뛰어납니다. \n\n도입 과정은 CI/CD 파이프라인에서 SpannerCG를 통해 리포지토리를 인덱싱하고, 개발자가 사용하는 AI 코딩 에이전트에 MCP를 통해 연결하는 2단계로 구성됩니다. 이를 통해 기업은 비용 효율성을 극대화하면서도 코드의 소유권과 보안 정책을 온전히 유지할 수 있습니다.",
-    "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
-    "category": "클라우드 & 인프라",
-    "source": "Google Cloud Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "Charlie Qian"
-      ],
-      "title": [
-        "Software Engineer"
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-18T21:30:00.000Z",
-    "fetchedAt": "2026-12-19T02:22:07.390Z",
-    "tags": [
-      "GCP",
-      "Cloud"
     ]
   }
 ]
