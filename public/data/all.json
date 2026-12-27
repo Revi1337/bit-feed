@@ -1,5 +1,22 @@
 [
   {
+    "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemesModern cryptography underpins the security of the internet, protecting everything from private communications and financial s",
+    "aiSummary": "Google은 AI가 암호 해독에 악용되어 인터넷 보안을 위협할 가능성이 커짐에 따라 Gemini 모델에 대한 새로운 보안 가이드라인을 도입합니다. 이는 최근 미국 국가안보국 및 관련 기관들이 양자 암호로의 전환을 촉구하는 등 암호학적 위협이 고조되는 상황에 대응하기 위한 조치입니다.\n\n이번 정책 업데이트를 통해 Gemini의 Generative AI Prohibited Use Policy가 강화되었으며, 최신 모델인 Carbon과 Neon에는 범용 암호 체계를 해독하거나 암호학적 난제 해결을 시도하는 요청을 차단하는 안전 장치가 적용되었습니다.\n\nGoogle은 이러한 제한이 정당한 보안 연구나 교육적 목적에 지장을 주지 않도록 세심하게 설계되었습니다. 사이버 보안 전문가들은 포스트 양자 암호화로의 코드 이전이나 보안 라이브러리 활용 등 방어적 목적으로 Gemini를 계속 사용할 수 있으며, 학계 또한 암호학 이론 학습이나 수학적 증명 검증 등 기존 연구 활동을 원활히 이어갈 수 있습니다.\n\nGoogle은 향후 이러한 안전 장치로 인해 발생하는 오탐률을 줄이기 위해 지속적인 정밀화 작업을 수행할 예정입니다. 또한 Fairwind Program과 같은 협력을 통해 사이버 방어 역량을 강화하고 전반적인 보안 수준을 높이기 위한 노력을 계속할 것입니다.",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "category": "인공지능",
+    "source": "Google DeepMind",
+    "author": "Google DeepMind",
+    "pubDate": "2026-12-27T14:50:31.000Z",
+    "fetchedAt": "2026-12-27T19:53:38.641Z",
+    "tags": [
+      "DeepMind",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.169.0",
     "title": "0.169.0",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
