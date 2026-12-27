@@ -1,5 +1,21 @@
 [
   {
+    "id": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+    "title": "Secret scanning adds Anthropic and Baseten detectors",
+    "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+    "aiSummary": "GitHub의 Secret scanning 기능이 감지 범위를 확장하여 Anthropic과 Baseten에 대한 탐지기를 새롭게 추가했습니다. 이번 업데이트를 통해 해당 서비스와 관련된 민감한 정보가 코드 저장소에 실수로 노출되는 것을 방지하고 보안성을 한층 강화할 수 있게 되었습니다.",
+    "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+    "category": "클라우드 & 인프라",
+    "source": "GitHub Changelog",
+    "author": "GitHub Changelog",
+    "pubDate": "2026-12-26T20:43:11.000Z",
+    "fetchedAt": "2026-12-27T02:40:51.125Z",
+    "tags": [
+      "GitHub",
+      "DevOps"
+    ]
+  },
+  {
     "id": "https://inside.java/2026/12/26/project-amber-whats-happening/",
     "title": "What’s happening with Project Amber?",
     "summary": "(Recorded at Devoxx Belgium 2026 (https://www.devoxx.com/event/devoxx-belgium-2026) - for more, check our Devoxx Belgium 2026 playlist (https://www.youtube.com/playlist?list=PLDH5XPPpzxzc).)\n\t\t\tProjec",
