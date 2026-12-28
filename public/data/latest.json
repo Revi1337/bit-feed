@@ -1,5 +1,21 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.169.1",
+    "title": "0.169.1",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI가 버전 0.169.1을 통해 공식 스킬을 새롭게 추가하였습니다. 이 기능은 코딩 에이전트가 설치된 FastAPI 버전에 적합한 새로운 기능과 권장 패턴을 활용할 수 있도록 지원하며, uvx library-skills 명령어를 통해 프로젝트에 설치할 수 있습니다.\n\n또한 이번 업데이트에서는 Pydantic의 string 모드를 사용하여 개별 요청 파라미터를 검증하는 과정에서 발생하던 버그를 수정하였습니다. 해당 수정 사항은 tiangolo에 의해 제안된 PR 17043을 통해 반영되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.169.1",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-27T20:43:16.000Z",
+    "fetchedAt": "2026-12-28T02:58:23.832Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
     "id": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
     "title": "Dedicated cryptanalysis safeguards for Gemini",
     "summary": "Preventing the use of Gemini for breaking widely used cryptographic schemesModern cryptography underpins the security of the internet, protecting everything from private communications and financial s",
@@ -969,123 +985,6 @@
       "NestJS",
       "Node.js",
       "TS"
-    ]
-  },
-  {
-    "id": "https://www.elastic.co/blog/nspm-19-requirements-and-deadlines",
-    "title": "NSPM-19 readiness: Requirements, deadlines, and next steps",
-    "summary": "On December 11, the White House issued National Security Presidential Memorandum 19 (NSPM-19), Strengthening American Cybersecurity in the Era of Super Intelligence. Learn about the memo's requirement",
-    "aiSummary": "백악관은 12월 11일 초지능 시대의 미국 사이버 보안 강화를 골자로 하는 국가 안보 대통령 각서인 NSPM-19를 발표했습니다. 해당 각서는 국가 안보와 직결된 인공지능 시스템의 안전성을 확보하고 잠재적인 사이버 위협에 대응하기 위한 구체적인 지침을 담고 있습니다.\n\n주요 내용에는 인공지능 모델 개발 및 배포 과정에서 준수해야 할 필수적인 보안 요구 사항과 각 기관이 이행해야 할 정책적 의무가 포함되어 있습니다. 또한 각 항목별로 정해진 기한 내에 관련 조치를 완료해야 하며 향후 지속적인 모니터링과 기술 검증 절차를 거쳐야 합니다. 관련 조직은 이번 NSPM-19 지침을 바탕으로 내부 보안 체계를 재정비하고 실질적인 대응 방안을 마련해야 합니다.",
-    "url": "https://www.elastic.co/blog/nspm-19-requirements-and-deadlines",
-    "category": "데이터베이스",
-    "source": "Elastic Blog",
-    "author": "Chris Townsend,John Harmon",
-    "pubDate": "2026-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T03:59:08.648Z",
-    "tags": [
-      "ElasticSearch",
-      "NoSQL"
-    ]
-  },
-  {
-    "id": "https://firebase.blog/posts/2026/12/auth-triggers-2nd-gen-functions",
-    "title": "Firebase Authentication triggers for 2nd gen Cloud Functions",
-    "summary": "Build and migrate Firebase Auth 2nd gen triggers with onUserCreated and onUserDeleted in Cloud Functions (Node.js and Python) on Eventarc and Cloud Run.",
-    "aiSummary": "Firebase Authentication에서 2nd gen Cloud Functions 트리거를 활용할 수 있게 되었습니다.\n\n이제 Node.js 및 Python 환경의 Cloud Functions에서 onUserCreated와 onUserDeleted 함수를 통해 사용자 생성 및 삭제 이벤트를 처리할 수 있습니다. \n\n이번 업데이트는 Eventarc와 Cloud Run을 기반으로 하며, 이를 통해 기존 Firebase Auth 트리거를 2nd gen으로 원활하게 구축하거나 마이그레이션할 수 있습니다.",
-    "url": "https://firebase.blog/posts/2026/12/auth-triggers-2nd-gen-functions",
-    "category": "데이터베이스",
-    "source": "Firebase Blog",
-    "author": "Firebase Blog",
-    "pubDate": "2026-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T03:59:08.648Z",
-    "tags": [
-      "Firebase",
-      "NoSQL",
-      "BaaS"
-    ]
-  },
-  {
-    "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "aiSummary": "OpenAI가 취약점 연구와 바이너리 역공학에 특화된 최신 사이버 보안 모델인 GPT-6.2 Cyber를 공개했습니다. 해당 모델은 보안 분야에 최적화된 성능을 제공하며 현재 Daybreak Red를 통해 초기 액세스 형태로 이용할 수 있습니다. 이번 모델 도입은 사이버 보안과 관련된 정밀한 분석 작업을 지원하기 위한 목적으로 개발되었습니다.",
-    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "category": "인공지능",
-    "source": "OpenAI News",
-    "author": "OpenAI News",
-    "pubDate": "2026-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T03:59:08.648Z",
-    "tags": [
-      "OpenAI",
-      "LLM",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://www.anthropic.com/news/policy",
-    "title": "Policy",
-    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry ClaudeNewsPolicy(function(){try{var p=new URLSearchParams(location.search);if(![\"sort\",\"view\",\"group\",\"category\",\"team\"].some(function(k){re",
-    "aiSummary": "Anthropic은 자사의 AI 모델인 Claude의 안전성을 확보하고 책임감 있는 기술 발전을 도모하기 위해 다양한 정책적 노력을 기울이고 있습니다. 우선 Claude의 학습 방향과 행동 지침을 규정한 헌법을 업데이트하였으며, AI 모델의 고도화 과정에서 발생할 수 있는 위험을 제어하기 위해 연구 기간을 14일간 제한하는 등의 시도를 진행했습니다.\n\n기술 평가 분야에서는 비영리 단체인 METR에 자사 시스템에 대한 내부 수준의 접근 권한을 부여하고 Hugging Face 등 외부 기관들과 협력하여 모델의 안전성을 객관적으로 검증하는 체계를 구축하고 있습니다. 또한 이용 정책을 새롭게 개정하여 변화하는 기술 환경에 맞춘 가이드라인을 제시하였습니다.\n\n이외에도 Anthropic은 급변하는 AI 기술 속도에 맞춰 기존의 정책 결정 구조가 대응할 수 있도록 관련 제도 개선을 위한 정책 제안을 지속하고 있습니다. 더불어 Public First Action에 2천만 달러를 추가로 지원하며 총 4천만 달러 규모의 기여를 이어가고 있으며, 미국 정부의 수출 통제 지침 준수 등 국제적 규제 흐름에도 적극적으로 동참하고 있습니다.",
-    "url": "https://www.anthropic.com/news/policy",
-    "category": "인공지능",
-    "source": "Anthropic News",
-    "author": "Anthropic",
-    "pubDate": "2026-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T03:59:08.648Z",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "AI",
-      "LLM"
-    ]
-  },
-  {
-    "id": "https://www.anthropic.com/news/updating-claudes-constitution",
-    "title": "Updating Claude’s constitution",
-    "summary": "Skip to main contentNewsResearchPolicyCommitmentsCompanyTry Claude{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"headline\":\"Updating Claude’s constitution\",\"description\":\"We’ve updated Claude",
-    "aiSummary": "Anthropic이 Claude의 학습 목표인 헌법을 v2로 업데이트했습니다. 이는 Claude의 기능이 고도화되고 자율성이 확대됨에 따라 AI의 성격과 행동 기준을 더욱 명확히 하기 위한 조치입니다.\n\n이번 개정은 지난 2026년 1월에 발표된 v1의 기조를 유지하면서도 문구를 정교화하고 논리적 일관성을 강화하는 데 초점을 맞추었습니다. 특히 다른 AI 에이전트와 협업하는 상황 등 구체적인 사례에 대한 지침을 보완하여 모델이 복잡한 환경에서도 안전하고 신뢰할 수 있게 작동하도록 설계했습니다.\n\nClaude의 헌법은 모델의 지향점을 정의하는 동시에, 모델 스스로 헌법에 기반한 문서를 생성하고 학습 데이터를 구성하는 Constitutional AI 방식의 핵심 요소로 활용됩니다. Anthropic은 이번 헌법을 Creative Commons CC0 1.0 라이선스로 공개하여 누구나 자유롭게 사용할 수 있도록 개방했습니다.",
-    "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-    "category": "인공지능",
-    "source": "Anthropic News",
-    "author": "Anthropic",
-    "pubDate": "2026-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-12-22T03:59:08.648Z",
-    "tags": [
-      "Anthropic",
-      "Claude",
-      "AI",
-      "LLM"
-    ]
-  },
-  {
-    "id": "https://inside.java/2026/12/21/beyond-java-vector-api/",
-    "title": "Beyond Java’s Vector API: A Quest for a Lower Level API",
-    "summary": "(Recorded at JavaOne 2026 (https://dev.java/community/javaone-2026/) - for more, check our JavaOne 2026 playlist (https://www.youtube.com/playlist?list=PLX8CzqL3ArzUMVSzm-z_-if8BIB55EGl4).)\n\t\t\tJava’s ",
-    "aiSummary": "Java의 Vector API는 플랫폼 독립적인 방식으로 고성능 벡터 연산을 제공하기 위해 설계되었으나, 일부 알고리즘 구현에는 한계가 존재합니다. 이를 극복하기 위해 Project Panama의 Foreign Function & Memory API 및 jextract를 활용하여 Java와 하드웨어 사이의 간극을 좁히는 새로운 접근 방식이 논의되고 있습니다.\n\n발표에서는 기존 Vector API의 성과와 한계를 분석하고 이를 FFM API 및 jextract와 연계하는 방안을 제시합니다. 또한 Project Panama와 Project Babylon에서 진행 중인 코드 리플렉션을 통한 자동 벡터화, FFM API 내 벡터 호출 규약 지원, JVM의 하드웨어 인트린직 활용 등 향후 Java의 저수준 프로그래밍을 위한 기술적 발전 방향을 다룹니다.",
-    "url": "https://inside.java/2026/12/21/beyond-java-vector-api/",
-    "category": "프로그래밍 언어",
-    "source": "Inside Java",
-    "author": "Vladimir Ivanov",
-    "pubDate": "2026-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-12-21T16:58:36.080Z",
-    "tags": [
-      "Java"
-    ]
-  },
-  {
-    "id": "https://rubyonrails.org/2026/12/21/2026-wrap-up-rails-foundation",
-    "title": "2026 Wrap Up from the Rails Foundation",
-    "summary": "Each year in December, I sum up what the Rails Foundation accomplished throughout the year, and I gotta be honest, folks: this year was a doozy.\nThanks to AI, we’ve been pivoting our mission at the Fo",
-    "aiSummary": "Rails Foundation은 2026년 한 해 동안 AI 기술의 급격한 발전 속에서 프레임워크의 방향성을 재정립하고 운영 효율을 높이는 데 집중했습니다. 기술 환경의 변화에 발맞추어 모든 활동을 재점검하는 과정이 있었으며, 내부적으로는 Claude를 활용해 행정 업무를 자동화하는 등 실질적인 성과를 거두었습니다.\n\n주요 활동으로 문서화 작업을 완수하여 총 48개의 Rails Guides를 정비하고, 접근성 가이드와 Hotwire 가이드를 새롭게 발행했습니다. 또한 웹사이트 개편을 통해 Rails의 새로운 모토인 From Prompt to IPO를 반영하고, 실제 오픈소스 애플리케이션을 학습할 수 있는 Reference Apps 라이브러리를 공개했습니다.\n\n교육 분야에서는 Chris Oliver가 주도한 Learn Rails 튜토리얼 시리즈를 완결하여 초보자부터 실무 수준까지의 학습 경로를 완성했습니다. 기술적인 성과로는 AI 코딩 에이전트의 성능을 측정하는 벤치마크인 Agents on Rails를 시작하여, 다양한 모델의 효율성과 정확성을 데이터로 제공하기 시작했습니다.\n\n커뮤니티와 이벤트 면에서는 미국에서 처음으로 Rails World를 개최하여 1,100명이 넘는 개발자와 소통했으며, 다양한 지역 커뮤니티와 Y Combinator와의 파트너십을 통해 생태계 확장을 도모했습니다. 또한 Planning Center가 새롭게 멤버로 합류하며 재단의 재정적 기반을 더욱 공고히 했습니다.\n\n2027년에는 AI로 생성된 보안 패치를 전문적으로 검토할 Rails 보안 워킹 그룹을 신설하고, Agents on Rails 4단계 벤치마크를 진행할 예정입니다. 더불어 10월에는 리스본에서 Rails World 2027을 개최하며 더욱 내실 있는 커뮤니티 행사를 이어갈 계획입니다.",
-    "url": "https://rubyonrails.org/2026/12/21/2026-wrap-up-rails-foundation",
-    "category": "백엔드",
-    "source": "Ruby on Rails",
-    "author": "Amanda Perino",
-    "pubDate": "2026-12-21T00:00:00.000Z",
-    "fetchedAt": "2026-12-21T16:58:36.080Z",
-    "tags": [
-      "Rails",
-      "Ruby"
     ]
   }
 ]
