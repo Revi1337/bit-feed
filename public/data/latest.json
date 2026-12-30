@@ -1,5 +1,37 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.170.8",
+    "title": "0.170.8",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI 0.170.8 버전이 새롭게 배포되었습니다. \n\n이번 업데이트에는 코딩 에이전트가 설치된 버전의 최신 기능과 권장 패턴을 효과적으로 활용할 수 있도록 돕는 공식 스킬이 추가되었습니다. 해당 기능은 프로젝트 내에서 uvx library-skills 명령어를 통해 설치할 수 있습니다.\n\n또한 기존의 OpenAPI 생성 과정에서 128개를 초과하는 매개변수 모델을 처리할 때 발생하던 오류를 수정하여 안정성을 개선했습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.8",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-30T18:53:21.000Z",
+    "fetchedAt": "2026-12-30T21:29:42.182Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "tag:github.com,2008:Repository/160919119/0.170.7",
+    "title": "0.170.7",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI가 0.170.7 버전으로 업데이트되었습니다. 이번 업데이트에는 코딩 에이전트가 설치된 버전에 맞는 최신 기능과 권장 패턴을 활용하도록 돕는 공식 스킬이 추가되었습니다. 해당 기능은 uvx library-skills 명령어를 통해 프로젝트에 설치할 수 있으며 상세한 내용은 Develop with AI 문서를 참고하면 됩니다. 아울러 포함된 라우터에서 발생하는 OpenAPI 콜백 문제를 해결하는 수정 사항이 포함되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.7",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-30T16:12:43.000Z",
+    "fetchedAt": "2026-12-30T21:29:42.182Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
     "id": "https://laravel-news.com/laravel-13-50-0",
     "title": "OPcache Preloading and bootConsole() in Laravel PHP 13.50",
     "summary": "Laravel PHP 13.50 adds a command to generate an OPcache preload file, a bootConsole() method for service providers, and faster Postgres test suites.\nThe post OPcache Preloading and bootConsole() in La",
@@ -643,54 +675,6 @@
     "fetchedAt": "2026-12-24T14:57:05.852Z",
     "tags": [
       "Rust"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
-    "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
-    "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
-    "aiSummary": "GitHub의 Secret scanning 기능이 CrowdStrike와 GoDaddy에 대한 탐지 지원을 새롭게 추가하였습니다. 이번 업데이트를 통해 개발자가 사용하는 코드 내에 포함된 해당 서비스들의 인증 정보를 보다 효과적으로 식별하고 보안 사고를 방지할 수 있게 되었습니다. GitHub는 지속적으로 다양한 플랫폼의 탐지 범위를 확장하여 보안 수준을 강화하고 있습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-23T18:35:45.000Z",
-    "fetchedAt": "2026-12-23T20:47:15.368Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
-    "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
-    "summary": "Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their\nown process ID (PID) limits. This builds on the node-level PID limiting that\nhas been available since Kubernetes 1.14, ",
-    "aiSummary": "Kubernetes v1.38 버전에서 파드별 프로세스 ID(PID) 제한을 설정할 수 있는 새로운 알파 기능이 도입되었습니다. 기존의 노드 레벨 PID 제한은 노드 전체의 안전을 보장하지만, 신뢰할 수 없는 워크로드와 인프라용 파드가 섞여 있는 환경에서 유연성이 부족하다는 한계가 있었습니다. 이를 해결하기 위해 사용자는 파드 사양의 spec.resources.limits.pids 항목을 통해 특정 파드에 독립적인 PID 제한을 적용할 수 있게 되었습니다.\n\n해당 기능은 cgroup v2를 사용하는 리눅스 노드에서만 지원되며, kube-apiserver와 kubelet에서 PerPodPIDLimit 기능 게이트를 활성화해야 사용 가능합니다. 설정된 PID 제한은 노드의 기존 설정인 podPidsLimit를 초과할 수 없으며, 만약 지정된 값이 노드 제한보다 크다면 노드 설정값으로 자동으로 제한됩니다.\n\n이 기능은 AI 에이전트 샌드박스나 CI 러너와 같이 보안이 중요한 워크로드의 격리 수준을 높이는 데 효과적입니다. 반면 인프라용 파드에는 별도의 제한을 두지 않음으로써 중요한 프로세스가 중단되는 일을 방지할 수 있습니다. \n\n현재는 알파 단계로 몇 가지 제한 사항이 존재합니다. LimitRange를 통한 기본값 설정이 지원되지 않으며, 기능 게이트를 비활성화할 경우 해당 설정이 포함된 실행 중인 파드가 실패 처리될 수 있습니다. 향후 베타 버전에서는 기본 활성화와 함께 LimitRange 지원, 상태 리포팅 기능 등이 추가될 예정입니다.",
-    "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
-    "category": "클라우드 & 인프라",
-    "source": "Kubernetes Blog",
-    "author": "Kubernetes Blog",
-    "pubDate": "2026-12-23T18:30:00.000Z",
-    "fetchedAt": "2026-12-24T03:30:03.559Z",
-    "tags": [
-      "Kubernetes",
-      "Infra"
-    ]
-  },
-  {
-    "id": "/blog/release/v27.0.0-alpha.0.5.0?1798042779644",
-    "title": "Node.js 27.0.0-alpha.0.5.0 (Alpha)",
-    "summary": "Skip to content (https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0#main) (https://nodejs.org/en)Learn (https://nodejs.org/learn)About (https://nodejs.org/en/about)Download (https://nodejs.org/en/",
-    "aiSummary": "Node.js 27.0.0-alpha.0.5.0 버전이 릴리스되었습니다. 이번 업데이트는 주요 기능의 안정화와 더불어 다수의 기술적 개선 사항을 포함하고 있습니다.\n\n주요 변경 사항으로는 process.execve, util.getCallSites, util.diff가 안정화 버전으로 전환되었습니다. 또한 fs 모듈에 UTIME_NOW와 UTIME_OMIT 상수가 추가되었습니다. 문서화 측면에서는 async_hooks.createHook과 메시지 포트의 close 이벤트 등에 대한 지원 중단 예정 알림이 추가되었습니다.\n\n주요 라이브러리 및 의존성 업데이트도 진행되었습니다. zlib 라이브러리가 1.4 버전으로 업데이트되었으며, V8 엔진의 개선 사항이 반영되었습니다. 또한 googletest가 1.18.0 버전으로 업데이트되었습니다.\n\nQUIC 프로토콜 구현과 관련하여 다양한 수정 사항이 적용되었습니다. 서버 네임 충돌 방지, H3 클라이언트의 ORIGIN 버퍼링 제한, 자동 주소 검증 기능 추가, 연결 속도 제한 설정 개선 등이 포함되어 프로토콜의 안정성과 보안성이 강화되었습니다.\n\n이 외에도 crypto 모듈의 파라미터 유효성 검사 강화, 테스트 러너의 반복 기능 추가 및 성능 개선, HTTP 및 HTTP/2 관련 통신 오류 수정 등 전반적인 코드 품질 향상을 위한 작업이 다수 이루어졌습니다. 상세한 커밋 내역은 GitHub의 Node.js 저장소를 통해 확인할 수 있습니다.",
-    "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.5.0",
-    "category": "백엔드",
-    "source": "Node.js Blog",
-    "author": "Antoine du Hamel",
-    "pubDate": "2026-12-23T16:19:39.000Z",
-    "fetchedAt": "2026-12-23T20:47:15.368Z",
-    "tags": [
-      "Node.js",
-      "JS"
     ]
   }
 ]
