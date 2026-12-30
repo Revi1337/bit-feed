@@ -1,5 +1,37 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.170.4",
+    "title": "0.170.4",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI의 0.170.4 버전이 릴리즈되었습니다. 이번 업데이트에는 코딩 에이전트가 설치된 버전의 새로운 기능과 권장 패턴을 효과적으로 활용하도록 돕는 공식 skill이 추가되었습니다. 해당 기능은 프로젝트 내에서 uvx library-skills 명령어를 통해 설치할 수 있으며, 상세 내용은 Develop with AI 문서를 참조하면 됩니다. 또한 Annotated로 래핑된 PEP 695 의존성 별칭 관련 버그가 수정되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.4",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-29T23:06:02.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from e",
+    "aiSummary": "Kubernetes v1.38은 kube-apiserver의 성능 병목 현상을 해결하기 위해 요청당 메모리 할당량을 대폭 줄이는 데 집중하였습니다. 기존 Kubernetes 환경에서는 객체 업데이트 시 전체 객체를 디코딩, 변환, 병합, 인코딩하는 과정에서 원본 크기의 최대 150배에 달하는 메모리가 할당되었으며, 이는 Go 언어의 가비지 컬렉터(GC) 한계에 도달하여 제어 평면의 성능 저하를 유발해 왔습니다.\n\n이번 버전에서는 SIG API Machinery와 SIG Scalability의 협업을 통해 요청 경로별 할당량을 최적화하였습니다. 구체적으로는 Watch 이벤트 전달 시 불필요한 DeepCopy 호출을 제거하고, Server-Side Apply 과정에서 필드 관리 데이터를 공유하며, CEL 기반의 Admission 제어와 데이터 검증 절차를 개선했습니다. 이러한 노력으로 전체적인 요청당 메모리 할당량은 30% 감소했고, 특히 업데이트와 패치 작업에서 40%, Watch 작업에서는 73%의 할당량 절감을 달성했습니다.\n\n성능 개선의 핵심 결과로 kube-apiserver의 Pod 객체 쓰기 처리량(QPS)이 v1.37의 1,800 QPS 대비 2.7배 향상된 4,800 QPS까지 증가하였습니다. 또한 1,000 QPS 처리 시 CPU 사용량은 54% 감소하는 성과를 거두었습니다. 이를 통해 5,000개 노드 규모의 테스트에서 처리 가능한 전체 Pod 리소스 크기가 기존 1.5 GB에서 4.5 GB로 세 배 확장되었습니다.\n\n더불어 트래픽 급증 시 발생하는 성능 저하를 막기 위한 조치도 포함되었습니다. 충돌 발생 시 캐시에서 객체를 직접 읽어와 중복 작업을 방지하는 메커니즘을 도입하였고, Watch 채널이 가득 찼을 때 전체 성능을 저하시키지 않도록 하는 새로운 동기화 모델인 WatchCacheStallResume을 적용하여 Watcher 연결 종료 문제를 100배 개선하였습니다. 이러한 일련의 개선을 통해 Kubernetes v1.38은 대규모 클러스터에서 더욱 예측 가능하고 안정적인 운영 환경을 제공하게 되었습니다.",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-29T18:30:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.170.3",
     "title": "0.170.3",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
@@ -29,6 +61,72 @@
     "tags": [
       "Laravel",
       "PHP"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "title": "60 of our biggest announcements in 2026",
+    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "aiSummary": "Google은 2026년에 발표한 60가지 주요 AI 혁신 사례를 월별 타임라인으로 정리하여 공개하였습니다.\n\n해당 목록에는 차세대 AI 모델인 Gemini 4와 실시간 멀티모달 상호작용을 지원하는 Gemini Omni가 포함되어 있습니다.\n\n또한 AI 기술이 통합된 Pixel 11을 비롯하여 한 해 동안 Google이 선보인 다양한 인공지능 관련 서비스와 제품군이 상세히 소개되었습니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "News from Google Team"
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-29T15:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "title": "The latest AI news we announced in December 2026",
+    "summary": "Here are Google’s latest AI updates from December 2026",
+    "aiSummary": "Google은 2026년 12월을 맞이하여 자사의 최신 AI 업데이트 소식을 발표했습니다. 해당 발표에는 Google이 추진 중인 AI 기술의 발전 방향과 서비스 전반에 걸친 개선 사항이 포함되어 있습니다. 구체적으로는 사용자 경험을 향상시키기 위한 모델 고도화와 새로운 기능 도입이 핵심이며 이를 통해 일상적인 생산성 도구와 검색 서비스에서의 활용도를 높이는 데 주력하고 있습니다. 구체적인 기술 사양과 세부 기능은 Google의 공식 채널을 통해 순차적으로 공개될 예정입니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "News from Google Team"
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-29T15:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
     ]
   },
   {
@@ -96,6 +194,70 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/libredb-studio-250-released-3501/",
+    "title": "LibreDB Studio 2.5.0 released\n",
+    "summary": "LibreDB Studio 2.5.0, an MIT-licensed SQL IDE that runs in the browser, is now available. It is self-hosted, and runs as a Docker image, a Helm chart or an npm package. Version 2 moved every database ",
+    "aiSummary": "브라우저에서 실행되는 MIT 라이선스 SQL IDE인 LibreDB Studio 2.5.0 버전이 공개되었습니다. 이 버전은 Docker 이미지, Helm 차트, npm 패키지를 통해 자체 호스팅이 가능하며, 모든 데이터베이스 엔진이 공급자 패키지로 분리되어 운영됩니다.\n\nPostgreSQL 사용자를 위한 주요 개선 사항은 다음과 같습니다. 데이터베이스 객체 트리에서 뷰, 함수, 프로시저, 트리거 등을 직접 편집할 수 있게 되었으며, SQL INSERT 내보내기 기능이 개선되어 배열 및 포인트 데이터 등을 PostgreSQL이 인식할 수 있는 형식으로 지원합니다. 또한 REPACK, CLUSTER, VACUUM FULL 실행 전 확인 절차가 추가되었으며, 잠금이 걸린 세션을 식별하는 기능도 포함되었습니다.\n\n인프라 및 보안 측면에서는 CloudNativePG, EDB Postgres, Crunchy PGO 등을 포함한 Kubernetes 클러스터 연결 탐색을 지원하며, 로컬 계정 보안을 위해 2단계 인증과 패스키 사용이 가능해졌습니다. Schema Diff 기능은 마이그레이션 실행 전 안전 요약 정보를 제공하여 실수 가능성을 줄입니다.\n\nAI 관련 기능도 강화되었습니다. 읽기 전용 데이터베이스 에이전트는 완료된 실행 이력을 관리하며, 51개의 AI 언어 모델을 통해 쿼리 지원을 받을 수 있습니다. 특히 MCP 서버를 선택적으로 활성화하면 외부 AI 클라이언트가 서버 내 자격 증명을 노출하지 않고도 스키마 조회 및 읽기 전용 쿼리를 수행할 수 있습니다.\n\n이번 2.5.0 버전은 PostgreSQL 11부터 19 버전까지 호환성을 검증받았으며, 최신 PostgreSQL 19에서 추가된 REPACK 명령어와 EXPLAIN ANALYZE의 IO 옵션도 지원합니다. 자세한 소스 코드와 문서는 공식 GitHub 저장소를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/libredb-studio-250-released-3501/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgcluu-v51-has-been-released-3507/",
+    "title": "pgCluu v5.1 has been released\n",
+    "summary": "Toronto, Canada - December 27, 2026\npgCluu\nPostgreSQL Cluster Utilization\npgCluu is a Perl program used to perform a full audit of a PostgreSQL\nCluster performances. It is divided in two parts, a coll",
+    "aiSummary": "PostgreSQL 클러스터 성능 감사 도구인 pgCluu의 버전 5.1이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 수집된 통계를 바탕으로 최적화 명령어를 제안하는 Actions 페이지가 추가된 점입니다. 해당 페이지는 커널 설정과 PostgreSQL 파라미터에 대한 구체적인 튜닝 가이드를 제공하며 사용자가 필요에 따라 비활성화할 수 있습니다.\n\n복제 슬롯 관리 기능도 대폭 강화되었습니다. 홈페이지에 복제 슬롯 상태를 한눈에 확인할 수 있는 패널이 추가되었으며, 슬롯별 WAL 보존 크기 보고 및 PostgreSQL 14 이상에서 지원하는 논리적 디코딩 통계 페이지가 신설되었습니다. 이외에도 사용하지 않는 인덱스 크기를 보고하고 그래프 가독성을 개선하는 등 사용자 편의성을 높였습니다.\n\n버그 수정 측면에서는 sysstat 11.7.4 이상에서의 더티 페이지 보고 오류, CGI 날짜 처리 문제, 미사용 인덱스 수집 오류 등을 해결하였습니다. pgCluu는 별도의 복잡한 종속성 없이 로컬 또는 원격 서버의 PostgreSQL을 감사할 수 있도록 설계된 도구로, 자세한 변경 사항은 공식 저장소의 ChangeLog에서 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgcluu-v51-has-been-released-3507/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgbadger-v140-has-been-released-3506/",
+    "title": "pgbadger v14.0 has been released\n",
+    "summary": "Toronto, Canada - December 26, 2026\npgBadger\npgBadger is a PostgreSQL performance analyzer, built for speed with fully detailed reports based on your PostgreSQL log files.\npgBadger 14.0 was released t",
+    "aiSummary": "PostgreSQL 성능 분석 도구인 pgBadger가 버전 14.0을 출시했습니다. 이번 업데이트는 주요 기능 추가와 함께 전반적인 처리 속도 및 메모리 효율성을 크게 개선한 것이 특징입니다.\n\n주요 기능으로는 pgAudit 지원이 추가되어 감사 대상 문장, 사용자, 데이터베이스, 호스트, 애플리케이션별 분석이 가능해졌으며 텍스트와 JSON 출력 형식을 모두 지원합니다. 또한 증분 보고서에서 쿼리의 재발생 빈도를 확인할 수 있는 쿼리 기록 기능과 보고서 간 이동을 원활하게 돕는 내비게이션 기능이 포함되었습니다.\n\n성능 측면에서는 병렬 처리 최적화를 통해 이전 버전 대비 2배에서 8배 빠른 속도를 구현했으며 메모리 사용량을 대폭 절감했습니다. 특히 증분 모드에서의 보고서 생성 속도와 로그 파싱 효율이 개선되었습니다.\n\n증분 모드를 사용하는 사용자는 업그레이드 전 주의가 필요합니다. 일부 주간 보고서의 경로와 번호 체계가 변경되었으므로 필요시 --rebuild 옵션을 사용해야 하며 첫 실행 시 바이너리 파일 병합 과정이 발생할 수 있습니다. 자세한 변경 사항과 설치 파일은 공식 GitHub 및 웹사이트에서 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgbadger-v140-has-been-released-3506/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_dbms_job-v22-released-3505/",
+    "title": "pg_dbms_job v2.2 released\n",
+    "summary": "Antananarivo, Madagascar - December 24, 2026\nPostgreSQL DBMS_JOB compatibility extension\npg_dbms_job is a new PostgreSQL extension to create, manage and use Oracle-style DBMS_JOB scheduled job. The us",
+    "aiSummary": "PostgreSQL의 Oracle DBMS_JOB 호환성 확장 프로그램인 pg_dbms_job의 v2.2 버전이 공개되었습니다. 이번 업데이트는 보안 강화를 최우선으로 하며, 2.x 버전을 사용하는 모든 사용자는 라이브러리 업데이트 및 PostgreSQL 재시작을 포함한 업그레이드를 수행해야 합니다.\n\n주요 보안 개선 사항으로는 작업 실행 시 소유자의 권한을 강제하여 작업 코드에 의한 권한 변경을 차단했습니다. 이에 따라 SET ROLE, RESET ROLE, SET SESSION AUTHORIZATION 등의 명령이 작업 내에서 허용되지 않습니다. 또한 작업 실행 시 작업 소유자의 권한으로 간격을 평가하고, 스케줄러 내부 쿼리를 외부 설정이나 트리거로부터 보호하는 등 보안 체계를 대폭 강화했습니다. 아울러 기존에 권장되던 GRANT ALL 방식 대신 불필요한 권한을 수동으로 제거하도록 변경되었습니다.\n\n기능적 측면에서는 dbms_job.all_jobs 뷰의 가시성을 현재 사용자의 작업으로 제한하여 보안을 높였고, 작업 정의를 읽을 때 발생하는 메모리 해제 오류를 수정하였습니다. 또한 작업 커밋 시점에 발생하는 오류를 기록하도록 개선하였습니다.\n\npg_dbms_job은 PostgreSQL 환경에서 Oracle 스타일의 예약 작업을 생성하고 관리할 수 있게 해주며, SQL 명령이나 plpgsql 코드, 저장 프로시저를 비동기식으로 실행할 수 있습니다. 외부 스케줄러 데몬을 통해 작업을 처리하며, 제출된 작업은 NOTIFY 이벤트를 통해 즉시 감지되거나 정해진 주기에 따라 큐에서 관리됩니다. 해당 프로젝트는 HexaCluster Corp.에 의해 오픈소스로 개발되고 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_dbms_job-v22-released-3505/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
     ]
   },
   {

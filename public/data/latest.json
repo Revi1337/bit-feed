@@ -1,5 +1,37 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.170.4",
+    "title": "0.170.4",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI의 0.170.4 버전이 릴리즈되었습니다. 이번 업데이트에는 코딩 에이전트가 설치된 버전의 새로운 기능과 권장 패턴을 효과적으로 활용하도록 돕는 공식 skill이 추가되었습니다. 해당 기능은 프로젝트 내에서 uvx library-skills 명령어를 통해 설치할 수 있으며, 상세 내용은 Develop with AI 문서를 참조하면 됩니다. 또한 Annotated로 래핑된 PEP 695 의존성 별칭 관련 버그가 수정되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.4",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-29T23:06:02.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from e",
+    "aiSummary": "Kubernetes v1.38은 kube-apiserver의 성능 병목 현상을 해결하기 위해 요청당 메모리 할당량을 대폭 줄이는 데 집중하였습니다. 기존 Kubernetes 환경에서는 객체 업데이트 시 전체 객체를 디코딩, 변환, 병합, 인코딩하는 과정에서 원본 크기의 최대 150배에 달하는 메모리가 할당되었으며, 이는 Go 언어의 가비지 컬렉터(GC) 한계에 도달하여 제어 평면의 성능 저하를 유발해 왔습니다.\n\n이번 버전에서는 SIG API Machinery와 SIG Scalability의 협업을 통해 요청 경로별 할당량을 최적화하였습니다. 구체적으로는 Watch 이벤트 전달 시 불필요한 DeepCopy 호출을 제거하고, Server-Side Apply 과정에서 필드 관리 데이터를 공유하며, CEL 기반의 Admission 제어와 데이터 검증 절차를 개선했습니다. 이러한 노력으로 전체적인 요청당 메모리 할당량은 30% 감소했고, 특히 업데이트와 패치 작업에서 40%, Watch 작업에서는 73%의 할당량 절감을 달성했습니다.\n\n성능 개선의 핵심 결과로 kube-apiserver의 Pod 객체 쓰기 처리량(QPS)이 v1.37의 1,800 QPS 대비 2.7배 향상된 4,800 QPS까지 증가하였습니다. 또한 1,000 QPS 처리 시 CPU 사용량은 54% 감소하는 성과를 거두었습니다. 이를 통해 5,000개 노드 규모의 테스트에서 처리 가능한 전체 Pod 리소스 크기가 기존 1.5 GB에서 4.5 GB로 세 배 확장되었습니다.\n\n더불어 트래픽 급증 시 발생하는 성능 저하를 막기 위한 조치도 포함되었습니다. 충돌 발생 시 캐시에서 객체를 직접 읽어와 중복 작업을 방지하는 메커니즘을 도입하였고, Watch 채널이 가득 찼을 때 전체 성능을 저하시키지 않도록 하는 새로운 동기화 모델인 WatchCacheStallResume을 적용하여 Watcher 연결 종료 문제를 100배 개선하였습니다. 이러한 일련의 개선을 통해 Kubernetes v1.38은 대규모 클러스터에서 더욱 예측 가능하고 안정적인 운영 환경을 제공하게 되었습니다.",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-29T18:30:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.170.3",
     "title": "0.170.3",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
@@ -29,6 +61,72 @@
     "tags": [
       "Laravel",
       "PHP"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "title": "60 of our biggest announcements in 2026",
+    "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "aiSummary": "Google은 2026년에 발표한 60가지 주요 AI 혁신 사례를 월별 타임라인으로 정리하여 공개하였습니다.\n\n해당 목록에는 차세대 AI 모델인 Gemini 4와 실시간 멀티모달 상호작용을 지원하는 Gemini Omni가 포함되어 있습니다.\n\n또한 AI 기술이 통합된 Pixel 11을 비롯하여 한 해 동안 Google이 선보인 다양한 인공지능 관련 서비스와 제품군이 상세히 소개되었습니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "News from Google Team"
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-29T15:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
+    ]
+  },
+  {
+    "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "title": "The latest AI news we announced in December 2026",
+    "summary": "Here are Google’s latest AI updates from December 2026",
+    "aiSummary": "Google은 2026년 12월을 맞이하여 자사의 최신 AI 업데이트 소식을 발표했습니다. 해당 발표에는 Google이 추진 중인 AI 기술의 발전 방향과 서비스 전반에 걸친 개선 사항이 포함되어 있습니다. 구체적으로는 사용자 경험을 향상시키기 위한 모델 고도화와 새로운 기능 도입이 핵심이며 이를 통해 일상적인 생산성 도구와 검색 서비스에서의 활용도를 높이는 데 주력하고 있습니다. 구체적인 기술 사양과 세부 기능은 Google의 공식 채널을 통해 순차적으로 공개될 예정입니다.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "category": "인공지능",
+    "source": "Google Gemini Blog",
+    "author": {
+      "$": {
+        "xmlns:author": "http://www.w3.org/2005/Atom"
+      },
+      "name": [
+        "News from Google Team"
+      ],
+      "title": [
+        ""
+      ],
+      "department": [
+        ""
+      ],
+      "company": [
+        ""
+      ]
+    },
+    "pubDate": "2026-12-29T15:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "Google",
+      "Gemini",
+      "AI"
     ]
   },
   {
@@ -96,6 +194,70 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/libredb-studio-250-released-3501/",
+    "title": "LibreDB Studio 2.5.0 released\n",
+    "summary": "LibreDB Studio 2.5.0, an MIT-licensed SQL IDE that runs in the browser, is now available. It is self-hosted, and runs as a Docker image, a Helm chart or an npm package. Version 2 moved every database ",
+    "aiSummary": "브라우저에서 실행되는 MIT 라이선스 SQL IDE인 LibreDB Studio 2.5.0 버전이 공개되었습니다. 이 버전은 Docker 이미지, Helm 차트, npm 패키지를 통해 자체 호스팅이 가능하며, 모든 데이터베이스 엔진이 공급자 패키지로 분리되어 운영됩니다.\n\nPostgreSQL 사용자를 위한 주요 개선 사항은 다음과 같습니다. 데이터베이스 객체 트리에서 뷰, 함수, 프로시저, 트리거 등을 직접 편집할 수 있게 되었으며, SQL INSERT 내보내기 기능이 개선되어 배열 및 포인트 데이터 등을 PostgreSQL이 인식할 수 있는 형식으로 지원합니다. 또한 REPACK, CLUSTER, VACUUM FULL 실행 전 확인 절차가 추가되었으며, 잠금이 걸린 세션을 식별하는 기능도 포함되었습니다.\n\n인프라 및 보안 측면에서는 CloudNativePG, EDB Postgres, Crunchy PGO 등을 포함한 Kubernetes 클러스터 연결 탐색을 지원하며, 로컬 계정 보안을 위해 2단계 인증과 패스키 사용이 가능해졌습니다. Schema Diff 기능은 마이그레이션 실행 전 안전 요약 정보를 제공하여 실수 가능성을 줄입니다.\n\nAI 관련 기능도 강화되었습니다. 읽기 전용 데이터베이스 에이전트는 완료된 실행 이력을 관리하며, 51개의 AI 언어 모델을 통해 쿼리 지원을 받을 수 있습니다. 특히 MCP 서버를 선택적으로 활성화하면 외부 AI 클라이언트가 서버 내 자격 증명을 노출하지 않고도 스키마 조회 및 읽기 전용 쿼리를 수행할 수 있습니다.\n\n이번 2.5.0 버전은 PostgreSQL 11부터 19 버전까지 호환성을 검증받았으며, 최신 PostgreSQL 19에서 추가된 REPACK 명령어와 EXPLAIN ANALYZE의 IO 옵션도 지원합니다. 자세한 소스 코드와 문서는 공식 GitHub 저장소를 통해 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/libredb-studio-250-released-3501/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgcluu-v51-has-been-released-3507/",
+    "title": "pgCluu v5.1 has been released\n",
+    "summary": "Toronto, Canada - December 27, 2026\npgCluu\nPostgreSQL Cluster Utilization\npgCluu is a Perl program used to perform a full audit of a PostgreSQL\nCluster performances. It is divided in two parts, a coll",
+    "aiSummary": "PostgreSQL 클러스터 성능 감사 도구인 pgCluu의 버전 5.1이 새롭게 출시되었습니다. 이번 업데이트의 핵심은 수집된 통계를 바탕으로 최적화 명령어를 제안하는 Actions 페이지가 추가된 점입니다. 해당 페이지는 커널 설정과 PostgreSQL 파라미터에 대한 구체적인 튜닝 가이드를 제공하며 사용자가 필요에 따라 비활성화할 수 있습니다.\n\n복제 슬롯 관리 기능도 대폭 강화되었습니다. 홈페이지에 복제 슬롯 상태를 한눈에 확인할 수 있는 패널이 추가되었으며, 슬롯별 WAL 보존 크기 보고 및 PostgreSQL 14 이상에서 지원하는 논리적 디코딩 통계 페이지가 신설되었습니다. 이외에도 사용하지 않는 인덱스 크기를 보고하고 그래프 가독성을 개선하는 등 사용자 편의성을 높였습니다.\n\n버그 수정 측면에서는 sysstat 11.7.4 이상에서의 더티 페이지 보고 오류, CGI 날짜 처리 문제, 미사용 인덱스 수집 오류 등을 해결하였습니다. pgCluu는 별도의 복잡한 종속성 없이 로컬 또는 원격 서버의 PostgreSQL을 감사할 수 있도록 설계된 도구로, 자세한 변경 사항은 공식 저장소의 ChangeLog에서 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgcluu-v51-has-been-released-3507/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pgbadger-v140-has-been-released-3506/",
+    "title": "pgbadger v14.0 has been released\n",
+    "summary": "Toronto, Canada - December 26, 2026\npgBadger\npgBadger is a PostgreSQL performance analyzer, built for speed with fully detailed reports based on your PostgreSQL log files.\npgBadger 14.0 was released t",
+    "aiSummary": "PostgreSQL 성능 분석 도구인 pgBadger가 버전 14.0을 출시했습니다. 이번 업데이트는 주요 기능 추가와 함께 전반적인 처리 속도 및 메모리 효율성을 크게 개선한 것이 특징입니다.\n\n주요 기능으로는 pgAudit 지원이 추가되어 감사 대상 문장, 사용자, 데이터베이스, 호스트, 애플리케이션별 분석이 가능해졌으며 텍스트와 JSON 출력 형식을 모두 지원합니다. 또한 증분 보고서에서 쿼리의 재발생 빈도를 확인할 수 있는 쿼리 기록 기능과 보고서 간 이동을 원활하게 돕는 내비게이션 기능이 포함되었습니다.\n\n성능 측면에서는 병렬 처리 최적화를 통해 이전 버전 대비 2배에서 8배 빠른 속도를 구현했으며 메모리 사용량을 대폭 절감했습니다. 특히 증분 모드에서의 보고서 생성 속도와 로그 파싱 효율이 개선되었습니다.\n\n증분 모드를 사용하는 사용자는 업그레이드 전 주의가 필요합니다. 일부 주간 보고서의 경로와 번호 체계가 변경되었으므로 필요시 --rebuild 옵션을 사용해야 하며 첫 실행 시 바이너리 파일 병합 과정이 발생할 수 있습니다. 자세한 변경 사항과 설치 파일은 공식 GitHub 및 웹사이트에서 확인할 수 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pgbadger-v140-has-been-released-3506/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
+    ]
+  },
+  {
+    "id": "https://www.postgresql.org/about/news/pg_dbms_job-v22-released-3505/",
+    "title": "pg_dbms_job v2.2 released\n",
+    "summary": "Antananarivo, Madagascar - December 24, 2026\nPostgreSQL DBMS_JOB compatibility extension\npg_dbms_job is a new PostgreSQL extension to create, manage and use Oracle-style DBMS_JOB scheduled job. The us",
+    "aiSummary": "PostgreSQL의 Oracle DBMS_JOB 호환성 확장 프로그램인 pg_dbms_job의 v2.2 버전이 공개되었습니다. 이번 업데이트는 보안 강화를 최우선으로 하며, 2.x 버전을 사용하는 모든 사용자는 라이브러리 업데이트 및 PostgreSQL 재시작을 포함한 업그레이드를 수행해야 합니다.\n\n주요 보안 개선 사항으로는 작업 실행 시 소유자의 권한을 강제하여 작업 코드에 의한 권한 변경을 차단했습니다. 이에 따라 SET ROLE, RESET ROLE, SET SESSION AUTHORIZATION 등의 명령이 작업 내에서 허용되지 않습니다. 또한 작업 실행 시 작업 소유자의 권한으로 간격을 평가하고, 스케줄러 내부 쿼리를 외부 설정이나 트리거로부터 보호하는 등 보안 체계를 대폭 강화했습니다. 아울러 기존에 권장되던 GRANT ALL 방식 대신 불필요한 권한을 수동으로 제거하도록 변경되었습니다.\n\n기능적 측면에서는 dbms_job.all_jobs 뷰의 가시성을 현재 사용자의 작업으로 제한하여 보안을 높였고, 작업 정의를 읽을 때 발생하는 메모리 해제 오류를 수정하였습니다. 또한 작업 커밋 시점에 발생하는 오류를 기록하도록 개선하였습니다.\n\npg_dbms_job은 PostgreSQL 환경에서 Oracle 스타일의 예약 작업을 생성하고 관리할 수 있게 해주며, SQL 명령이나 plpgsql 코드, 저장 프로시저를 비동기식으로 실행할 수 있습니다. 외부 스케줄러 데몬을 통해 작업을 처리하며, 제출된 작업은 NOTIFY 이벤트를 통해 즉시 감지되거나 정해진 주기에 따라 큐에서 관리됩니다. 해당 프로젝트는 HexaCluster Corp.에 의해 오픈소스로 개발되고 있습니다.",
+    "url": "https://www.postgresql.org/about/news/pg_dbms_job-v22-released-3505/",
+    "category": "데이터베이스",
+    "source": "PostgreSQL News",
+    "author": "PostgreSQL News",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-30T03:34:50.836Z",
+    "tags": [
+      "PostgreSQL",
+      "SQL"
     ]
   },
   {
@@ -481,282 +643,6 @@
       "Antigravity",
       "CLI",
       "AI"
-    ]
-  },
-  {
-    "id": "/blog/prisma-orm-8",
-    "title": "Prisma ORM 8 is here, and it's a big deal",
-    "summary": "Prisma ORM 8 is here, and it's ready for production on PostgreSQL. Meet the migration graph, a new query API, extensions, and built-in skills for your agent.",
-    "aiSummary": "Prisma ORM 8이 공식 출시되었으며 PostgreSQL 환경에서 즉시 운영 가능한 안정성을 확보했습니다.\n\n이번 업데이트의 핵심은 데이터베이스 마이그레이션 과정을 시각적으로 관리할 수 있는 Migration Graph 기능의 도입입니다. 또한 개발자의 생산성을 높이기 위한 새로운 Query API가 추가되었으며, 기능을 확장할 수 있는 Extensions 기능이 강화되었습니다.\n\n특히 AI 에이전트 개발을 지원하기 위해 에이전트용 Built-in Skills가 새롭게 포함되었습니다. 이를 통해 Prisma ORM 8은 최신 AI 기술과 데이터베이스 관리 기능을 결합하여 보다 효율적인 개발 환경을 제공합니다.",
-    "url": "https://www.prisma.io/blog/prisma-orm-8",
-    "category": "백엔드",
-    "source": "Prisma Blog",
-    "author": "Prisma Blog",
-    "pubDate": "2026-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-23T20:47:15.368Z",
-    "tags": [
-      "Prisma",
-      "ORM",
-      "Database"
-    ]
-  },
-  {
-    "id": "https://openai.com/index/animating-worlds",
-    "title": "Animating worlds",
-    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-    "aiSummary": "AI를 활용하여 완전히 편집 가능한 애니메이션을 제작하고 정교화하는 예술가들을 위한 기술적 프리뷰가 공개되었습니다. 해당 기술은 기존의 단순 생성 방식을 넘어 작업자가 애니메이션의 세부 요소를 직접 수정하고 제어할 수 있는 환경을 제공하는 데 중점을 둡니다. 아티스트들은 이 도구를 통해 AI가 생성한 결과물을 더욱 창의적이고 유연하게 다듬으며 고품질의 영상 세계를 구현할 수 있습니다.",
-    "url": "https://openai.com/index/animating-worlds",
-    "category": "인공지능",
-    "source": "OpenAI News",
-    "author": "OpenAI News",
-    "pubDate": "2026-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-23T20:47:15.368Z",
-    "tags": [
-      "OpenAI",
-      "LLM",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pgpool-ii-480-released-3503/",
-    "title": "Pgpool-II 4.8.0 released.\n",
-    "summary": "Pgpool Global Development Group is pleased to announce the availability of Pgpool-II 4.8.0.\nThis is the first stable release of Pgpool-II 4.8.x.\nPgpool-II is a tool to add useful features to PostgreSQ",
-    "aiSummary": "Pgpool Global Development Group은 PostgreSQL의 연결 풀링, 로드 밸런싱, 자동 장애 조치 기능을 제공하는 도구인 Pgpool-II의 4.8.0 정식 버전을 출시했습니다.\n\n이번 4.8.0 버전에는 PostgreSQL 19 SQL 파서 도입과 세션 간 최근 테이블 쓰기 기록을 추적하여 로드 밸런싱을 제어하는 기능이 추가되었습니다. 또한 외부 명령어를 통한 복제 지연 시간 확인 기능과 Pgpool-II 재시작 없이 SSL 인증서를 갱신하는 기능이 포함되었습니다.\n\n이외에도 확장 쿼리 동기화 요청을 참여 백엔드에만 전송하도록 개선되었으며, 기존에 지원하던 프론트엔드 및 백엔드 프로토콜 버전 2에 대한 지원은 종료되었습니다. 상세한 변경 사항은 공식 웹사이트의 릴리스 노트를 통해 확인할 수 있습니다.",
-    "url": "https://www.postgresql.org/about/news/pgpool-ii-480-released-3503/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-23T14:59:27.121Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pg_parallel_bulkload-parallel-bulk-loader-for-postgresql-18-3500/",
-    "title": "pg_parallel_bulkload: parallel bulk loader for PostgreSQL 18\n",
-    "summary": "pg_parallel_bulkload is a bulk loader for PostgreSQL 18, designed to be compatible with pg_bulkload.\nIt uses parallel workers that share the work of reading the input, converting tuples, writing heap ",
-    "aiSummary": "pg_parallel_bulkload는 PostgreSQL 18 환경에서 대량의 데이터를 고속으로 적재하기 위해 개발된 도구입니다. 기존의 pg_bulkload와 호환되도록 설계되었으며, 입력을 읽고 튜플을 변환하며 힙 페이지를 작성하고 B-tree 인덱스를 구축하는 전 과정을 병렬화하여 처리합니다.\n\n이 도구는 멀티코어 시스템의 자원을 효율적으로 활용함으로써 데이터 적재 속도를 획기적으로 개선합니다. 실제로 약 955만 개의 행과 6개의 인덱스를 포함한 데이터셋으로 벤치마크를 수행한 결과, 1개의 CPU를 사용했을 때 41.17초가 소요되던 작업 시간이 16개의 CPU를 활용했을 때 4.05초로 단축되는 성능 향상을 보였습니다.",
-    "url": "https://www.postgresql.org/about/news/pg_parallel_bulkload-parallel-bulk-loader-for-postgresql-18-3500/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-23T14:59:27.121Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/welcoming-new-members-to-the-postgresql-code-of-conduct-committee-3502/",
-    "title": "Welcoming new members to the PostgreSQL Code of Conduct Committee\n",
-    "summary": "Last month, the PostgreSQL Code of Conduct Committee put out a call for new volunteers to serve in the 2027 term. We received 15 excellent applications from across the globe, which made the selection ",
-    "aiSummary": "PostgreSQL Code of Conduct Committee가 2027년 임기를 함께할 세 명의 신규 위원을 선임하였습니다. 지난달 공개 모집을 통해 지원한 15명의 후보자 중 최종 선발된 신규 위원은 David Wheeler, Edco Wallet, Afroditi Loukidou입니다.\n\nDavid Wheeler는 Sqitch, PGXN 등 다수의 프로젝트에 기여해 온 ClickHouse의 Principal Engineer이며, 20년간 커뮤니티 활동을 통해 포용적이고 안전한 환경 조성을 위해 노력해 왔습니다. OptimaData의 공동 창업자인 Edco Wallet은 26년간의 인사 및 채용 경험과 PostgreSQL User Group NL 운영 등 풍부한 커뮤니티 활동 경력을 보유하고 있습니다. Afroditi Loukidou는 2ndQuadrant와 EDB에서 엔지니어 및 Senior Technical Lead로 활동해 온 PostgreSQL 전문가로, 커뮤니티 내 공정성과 포용성 증진에 큰 관심을 가지고 있습니다.\n\n이번 임기 교체와 함께 기존 위원이었던 Simon Pane과 Chris Travers는 위원직에서 물러나며, 남은 위원들은 Floor Drees를 포함하여 2027년에도 계속 활동을 이어갈 예정입니다. 위원회는 신규 위원들과의 첫 회의를 준비 중이며, 관련 문의는 coc@postgresql.org를 통해 접수할 수 있습니다.",
-    "url": "https://www.postgresql.org/about/news/welcoming-new-members-to-the-postgresql-code-of-conduct-committee-3502/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-23T14:59:27.121Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.postgresql.org/about/news/pg_statviz-13-lock-wait-analysis-for-postgresql-19-in-time-for-the-holidays-3497/",
-    "title": "pg_statviz 1.3: lock wait analysis for PostgreSQL 19, in time for the holidays\n",
-    "summary": "The holidays are almost here, and I'm excited to announce release 1.3 of pg_statviz as a small gift for everyone who looks after PostgreSQL servers. pg_statviz is a lightweight extension that keeps sn",
-    "aiSummary": "PostgreSQL 서버 관리 도구인 pg_statviz가 버전 1.3으로 업데이트되었습니다. 이번 업데이트의 핵심은 PostgreSQL 19 버전에 대한 지원을 확장한 것으로, 새롭게 추가된 pg_stat_lock 뷰를 활용하여 잠금 대기 상태를 분석하는 모듈이 포함되었습니다.\n\n새로운 모듈은 각 잠금 유형별로 대기 횟수와 총 대기 시간, 그리고 고속 경로 슬롯 초과 여부를 기록합니다. 특히 deadlock_timeout보다 긴 대기 시간만을 집계하여 유의미한 잠금 경합만을 효과적으로 모니터링합니다. AI 분석 기능 또한 강화되어 설정값을 바탕으로 행 수준 경합과 DDL 또는 명시적 테이블 잠금 여부를 구분하여 진단 정보를 제공합니다.\n\n버전 업그레이드 편의성도 향상되었습니다. 스냅샷 함수가 실행 중인 서버 버전에 맞춰 자동으로 쿼리를 선택하므로 메이저 버전 업그레이드 이후에도 중단 없이 통계 수집이 가능합니다. 이외에도 설정 스냅샷에 잠금, 입출력, SLRU, WAL 등 관련 설정을 추가로 기록하고 I/O 차트 단위 표시 최적화, 대기 서버 식별 기능 등이 개선되었습니다.\n\n이번 릴리스에서는 PostgreSQL 16 및 17 버전에서 발생하던 입출력 수치 표기 오류와 SLRU 통계 집계 문제 등 몇 가지 버그도 함께 수정되었습니다. pg_statviz는 서버 재시작 없이 SQL 명령어만으로 설치 및 관리가 가능하며, 라이트웨이트 확장 기능으로서 데이터베이스 부하를 최소화합니다. 업데이트된 패키지는 PGDG 저장소와 PyPI를 통해 이용할 수 있습니다.",
-    "url": "https://www.postgresql.org/about/news/pg_statviz-13-lock-wait-analysis-for-postgresql-19-in-time-for-the-holidays-3497/",
-    "category": "데이터베이스",
-    "source": "PostgreSQL News",
-    "author": "PostgreSQL News",
-    "pubDate": "2026-12-23T00:00:00.000Z",
-    "fetchedAt": "2026-12-23T14:59:27.121Z",
-    "tags": [
-      "PostgreSQL",
-      "SQL"
-    ]
-  },
-  {
-    "id": "https://www.djangoproject.com/weblog/2026/dec/22/2027-dsf-board-election-results/",
-    "title": "2027 DSF Board Election Results",
-    "summary": "We are pleased to share the results of the 2027 DSF Board election. Congratulations to the five candidates elected to the Board:\nJeff Triplett\nDaniele Procida\nAbigail Afi Gbadago\nWill Vincent\nPaolo Me",
-    "aiSummary": "2027년 DSF 이사회 선거 결과가 발표되었습니다. 새롭게 선출된 이사는 Jeff Triplett, Daniele Procida, Abigail Afi Gbadago, Will Vincent, Paolo Melchiorre입니다.\n\n임기가 만료되는 Tom Carrick과 Jacob Kaplan-Moss는 이사회에서 물러나며, 2026년에 선출되어 임기가 1년 남은 Priya Pahwa와 Ryan Cheley는 차기 이사회에 합류합니다.\n\n이번 선거의 초기 투표율은 45.1%로 정족수에 미달했습니다. 이에 따라 2024년과 2025년 선거 모두에 투표하지 않은 회원을 비활동 상태로 처리하여 정족수를 재산정했으며, 그 결과 최종 투표율 60.6%로 정족수를 충족하여 선거가 성립되었습니다.",
-    "url": "https://www.djangoproject.com/weblog/2026/dec/22/2027-dsf-board-election-results/",
-    "category": "백엔드",
-    "source": "Django Weblog",
-    "author": "Priya Pahwa",
-    "pubDate": "2026-12-22T20:24:39.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "Django",
-      "Python"
-    ]
-  },
-  {
-    "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "title": "How we got Gemini back to the frontier",
-    "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
-    "aiSummary": "Google의 Melvin Johnson 팀이 Gemini 모델의 성능을 최첨단 수준으로 회복하기 위해 수행한 일련의 과정을 설명합니다.\n\n해당 팀은 사후 학습 단계에서 모델을 재구축하여 전반적인 성능을 개선했습니다. 또한 안전한 AI 에이전트를 설계하고 구현하는 데 중점을 두었습니다.\n\n모델의 품질을 유지하기 위해 10만 명의 Google 엔지니어가 참여하여 매일 철저한 테스트를 진행하고 있습니다. 이를 통해 기술적 완성도를 높이고 신뢰성을 확보하는 전략을 구사합니다.",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-    "category": "인공지능",
-    "source": "Google Gemini Blog",
-    "author": {
-      "$": {
-        "xmlns:author": "http://www.w3.org/2005/Atom"
-      },
-      "name": [
-        "News from Google Team"
-      ],
-      "title": [
-        ""
-      ],
-      "department": [
-        ""
-      ],
-      "company": [
-        ""
-      ]
-    },
-    "pubDate": "2026-12-22T19:20:00.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "Google",
-      "Gemini",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://openai.com/index/chatgpt-financial-services-updates",
-    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-    "aiSummary": "금융 서비스 분야를 위해 설계된 새로운 ChatGPT는 GPT-6.3 Astra 모델을 탑재하여 더욱 향상된 기능을 제공합니다.\n\n이번 업데이트를 통해 금융 관련 추론 능력이 크게 강화되었으며 금융 데이터 검색과 분석의 정확도가 한층 개선되었습니다. 또한 기업 정보를 선별할 수 있는 스크리닝 도구가 추가되었으며 더욱 방대하고 확장된 금융 데이터를 활용할 수 있게 되었습니다.",
-    "url": "https://openai.com/index/chatgpt-financial-services-updates",
-    "category": "인공지능",
-    "source": "OpenAI News",
-    "author": "OpenAI News",
-    "pubDate": "2026-12-22T19:00:00.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "OpenAI",
-      "LLM",
-      "AI"
-    ]
-  },
-  {
-    "id": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-    "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-    "summary": "A seccomp profile restricts which system\ncalls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile\nfrom an OCI registry, the same way it pulls its container images. With the\nalp",
-    "aiSummary": "Kubernetes v1.38 버전에서 도입된 Seccomp profiles from OCI registries 기능은 기존의 복잡했던 Seccomp 프로파일 관리 방식을 개선하여 컨테이너 이미지와 동일하게 OCI 레지스트리를 통해 프로파일을 배포하고 사용할 수 있도록 합니다. 이 기능은 alpha 단계로 제공되며 컨테이너 런타임의 지원이 필수적입니다. 현재 CRI-O v1.38에서 지원하며 containerd는 개발이 진행 중입니다.\n\n이전에는 Localhost 프로파일을 사용하기 위해 모든 노드에 파일을 직접 배포하거나 별도의 관리 도구를 사용해야 하는 번거로움이 있었으나 이제는 프로파일을 애플리케이션 이미지와 함께 버전 관리하고 서명할 수 있게 됩니다. Pod 명세에서 type을 OCI로 설정하고 oci.ref 필드에 특정 sha256 다이제스트를 지정하면 Kubelet이 컨테이너 런타임을 통해 해당 프로파일을 다운로드합니다.\n\n보안 측면에서 컨테이너 런타임은 레지스트리에서 가져온 프로파일을 노드의 기본 프로파일과 병합하여 적용합니다. 이때 프로파일은 오직 제약을 강화하는 방향으로만 결합하며 허용 범위를 넓히지는 않습니다. 프로파일은 레지스트리에서 가져올 때 컨테이너 이미지와 동일한 자격 증명을 사용하며 Kubelet이 프로파일 캐시 관리 및 정리 작업을 수행합니다.\n\n사용 시 주의사항으로는 현재는 Seccomp 프로파일만 가능하며 AppArmor는 추후 지원될 예정입니다. 또한 레지스트리 참조는 반드시 digest로 고정해야 하며 권한이 부여된 컨테이너는 이 기능을 사용할 수 없습니다. 이 기능은 Kubernetes v1.41에 베타 출시를 목표로 하고 있으며 향후에는 더 많은 런타임 지원과 정책 통합이 이루어질 예정입니다.",
-    "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-    "category": "클라우드 & 인프라",
-    "source": "Kubernetes Blog",
-    "author": "Kubernetes Blog",
-    "pubDate": "2026-12-22T18:30:00.000Z",
-    "fetchedAt": "2026-12-23T03:25:32.941Z",
-    "tags": [
-      "Kubernetes",
-      "Infra"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-rust-go-0-5-0",
-    "title": "Laravel Rust and Go v0.5: Localization and Database Retries",
-    "summary": "Laravel Rust and Laravel Go 0.5.0 add localization with JSON translation files, automatic retries for lost database connections, and IPv6 rate limits.\nThe post Laravel Rust and Go v0.5: Localization a",
-    "aiSummary": "Laravel Rust와 Laravel Go 버전 0.5.0이 새롭게 출시되었습니다. 이번 업데이트에는 JSON 번역 파일을 통한 로컬라이제이션 기능이 추가되었습니다.\n\n또한 데이터베이스 연결이 끊어졌을 때 자동으로 재시도하는 기능이 도입되었으며 IPv6 주소에 대한 속도 제한 기능도 새롭게 포함되었습니다.",
-    "url": "https://laravel-news.com/laravel-rust-go-0-5-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Paul Redmond",
-    "pubDate": "2026-12-22T17:52:00.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-rust-go-ai-sdk",
-    "title": "Laravel Rust and Go AI SDKs: Agents, Tools, and Embeddings",
-    "summary": "The Laravel AI SDK is now available for Laravel Rust and Laravel Go, with agents, tools, structured output, streaming, embeddings, and classification.\nThe post Laravel Rust and Go AI SDKs: Agents, Too",
-    "aiSummary": "Laravel Rust와 Laravel Go를 위한 Laravel AI SDK가 새롭게 출시되었습니다. 해당 SDK는 AI 에이전트 구축을 비롯하여 도구 활용, 구조화된 출력, 스트리밍 처리, 임베딩, 그리고 분류 기능을 포괄적으로 지원합니다. 이를 통해 개발자는 다양한 언어 환경에서 Laravel 기반의 AI 애플리케이션을 보다 효율적으로 개발할 수 있게 됩니다.",
-    "url": "https://laravel-news.com/laravel-rust-go-ai-sdk?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Paul Redmond",
-    "pubDate": "2026-12-22T17:35:00.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-    "title": "Secret scanning adds a detector for Confluent",
-    "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.",
-    "aiSummary": "GitHub의 Secret scanning 기능이 업데이트를 통해 Confluent 관련 자격 증명을 탐지할 수 있는 새로운 탐지기를 추가했습니다. 이번 기능 확장을 통해 사용자는 코드 내에 노출된 Confluent 관련 기밀 정보를 더욱 효과적으로 식별하고 보안 사고를 예방할 수 있게 되었습니다. 본 업데이트는 보안 감지 범위를 넓혀 개발 환경의 안전성을 강화하는 데 목적이 있습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-22T17:07:53.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-    "title": "Public monitoring adds alerts for generic patterns",
-    "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.\nThe post Public monitor",
-    "aiSummary": "GitHub의 Public monitoring 기능이 업데이트되어 특정 서비스 제공업체에 국한되지 않는 범용 패턴의 보안 위협까지 탐지할 수 있게 되었습니다.\n\n이제 기업 사용자는 별도의 서비스 연결 여부와 관계없이 Private keys나 Database connection strings와 같이 민감한 정보가 노출되었을 때 알림을 받을 수 있습니다.\n\n이번 개선을 통해 보안 관리자는 더욱 폭넓은 범위의 잠재적 보안 위험을 사전에 식별하고 대응할 수 있게 되었습니다.",
-    "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
-    "category": "클라우드 & 인프라",
-    "source": "GitHub Changelog",
-    "author": "GitHub Changelog",
-    "pubDate": "2026-12-22T17:03:34.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "GitHub",
-      "DevOps"
-    ]
-  },
-  {
-    "id": "https://www.docker.com/?p=96968",
-    "title": "My 2026 in Agents",
-    "summary": "In March, I told a colleague: \"We won't give AI write access to our GitHub repos. Full stop.\" Now, in December, my team of agents pushes signed commits to my repos every day, and my part is mostly dec",
-    "aiSummary": "올해 3월까지는 AI가 GitHub 저장소에 직접 코드를 수정할 권한을 갖는 것에 대해 강력히 반대했으나, 12월 현재는 다수의 AI 에이전트가 매일 서명된 커밋을 저장소에 직접 푸시하고 있으며 인간은 의사결정 역할에 집중하는 방식으로 업무 환경이 변화했습니다.\n\n과거에는 에이전트의 동작을 통제하는 유일한 방법이 내부 환경에 가두어두는 것뿐이라고 생각했으나, 이제는 에이전트가 더 넓은 범위의 도구와 리소스에 접근하도록 허용하는 것이 생산성과 효율성 측면에서 훨씬 유리함을 깨달았습니다.\n\n이러한 변화의 핵심은 에이전트의 활동을 완벽하게 제한하는 것이 아니라, 에이전트가 수행한 작업을 검토하고 승인하는 체계를 구축하여 인간과 AI가 협업하는 프로세스를 확립하는 데 있습니다.\n\n2026년의 경험을 통해 에이전트의 쓰기 권한 부여는 보안상 위험하다는 고정관념에서 벗어나, 적절한 안전장치가 마련된다면 AI가 능동적으로 개발을 수행하는 환경이 차세대 소프트웨어 엔지니어링의 표준이 될 것이라는 결론에 도달했습니다.",
-    "url": "https://www.docker.com/blog/my-2026-in-agents/",
-    "category": "클라우드 & 인프라",
-    "source": "Docker Blog",
-    "author": "Christian Dupuis",
-    "pubDate": "2026-12-22T17:00:00.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "Docker",
-      "Infra"
-    ]
-  },
-  {
-    "id": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus",
-    "title": "Secure Atlas Metrics with AWS PrivateLink for Prometheus",
-    "summary": "MongoDB Atlas now supports AWS PrivateLink as a private network path for Prometheus to scrape the Atlas Prometheus integration on dedicated clusters. PrivateLink changes how Prometheus reaches the int",
-    "aiSummary": "MongoDB Atlas가 전용 클러스터의 Prometheus 메트릭 수집을 위해 AWS PrivateLink를 지원합니다. 이번 업데이트를 통해 사용자는 공용 인터넷이나 VPC 피어링을 거치지 않고 AWS 내부의 비공개 네트워크 경로를 통해 안전하게 데이터를 수집할 수 있게 되었습니다. 이는 보안 경계가 엄격한 환경에서도 모니터링 시스템의 효율성과 신뢰성을 유지할 수 있도록 설계되었습니다.\n\n이번 기능의 주요 장점은 크게 세 가지입니다. 첫째, 모든 메트릭 수집 트래픽이 AWS 인프라 내부에서만 처리되어 외부 노출을 차단하고 보안 규정 준수를 강화합니다. 둘째, VPC 피어링 대비 복잡한 라우팅 설정이나 CIDR 중복 문제 없이 간편한 네트워크 관리가 가능합니다. 셋째, AWS 백본 네트워크를 활용하여 예측 가능한 대기 시간과 처리량을 제공하며 지역별로 최적화된 경로 설정이 가능합니다.\n\n본 기능은 MongoDB Atlas의 Dedicated 인스턴스인 M10 이상에서 지원됩니다. 사용자는 기존에 MongoDB Atlas 클러스터 연결을 위해 사용하던 PrivateLink 엔드포인트를 그대로 활용할 수 있어 별도의 추가 설정 부담이 적습니다. 또한 MongoDB Atlas UI에서 제공하는 샘플 구성 파일을 이용하거나 Terraform 등 IaC 도구를 통해 쉽게 설정할 수 있습니다. 다중 지역 클러스터의 경우 각 리전별로 Prometheus 스크레이퍼와 PrivateLink 엔드포인트를 배치하여 최적화된 로컬 모니터링 환경을 구축하는 것이 권장됩니다.",
-    "url": "https://www.mongodb.com/company/blog/innovation/secure-atlas-metrics-aws-privatelink-for-prometheus",
-    "category": "데이터베이스",
-    "source": "MongoDB Blog",
-    "author": "MongoDB Blog",
-    "pubDate": "2026-12-22T16:08:59.000Z",
-    "fetchedAt": "2026-12-22T20:54:22.622Z",
-    "tags": [
-      "MongoDB",
-      "NoSQL"
     ]
   }
 ]
