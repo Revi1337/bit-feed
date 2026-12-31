@@ -1,5 +1,22 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/1237979735/1.6.7",
+    "title": "1.6.7",
+    "summary": "Added --hidden and --agent (comma-separated or repeatable) filters to agy conversations clean to delete root conversations hidden from the conversation list (such as workflow workers) or matching spec",
+    "aiSummary": "버전 1.6.7 업데이트는 대화 정리 기능 강화, 스웜 동작 개선, 인터페이스 최적화 및 다수의 버그 수정을 포함합니다.\n\n대화 정리 기능에서는 --hidden 및 --agent 필터를 추가하여 숨겨진 루트 대화나 특정 에이전트 관련 대화를 효율적으로 삭제할 수 있게 되었으며, 정리 시 10분 이내 수정된 대화는 건너뛰도록 기본값이 설정되었습니다.\n\n스웜 기능과 관련해서는 쿼터 부족 시 자동 모델 전환 지시를 중단하고 명시적인 작업 요구가 있을 때만 전환하도록 변경했습니다. 또한 모델 선택 시 알파벳 순서가 아닌 사용자가 설정한 순서대로 모델이 표시되도록 개선되었습니다.\n\n사용자 인터페이스 및 입력 경험 개선 사항은 다음과 같습니다.\nVim 모드에서 엔터 키 동작을 조정하여 슬래시 명령어를 위한 줄바꿈을 지원하고, 도구 승인 프롬프트에서 제어 문자나 유니코드 형식을 가시적으로 변환하여 표시합니다.\n키보드 단축키 표시 형식을 소문자와 조합 키 위주로 통일하여 가독성을 높였습니다.\n에러 메시지 처리 방식을 개선하여 콘텐츠 안전 필터에 의해 차단된 경우 명확한 안내 문구를 출력하도록 했습니다.\n메모리 관리 및 반응성 측면에서는 닫힌 로컬 대화를 삭제할 때 전체 기록을 로드하지 않고 메타데이터만 참조하도록 하여 성능을 향상했습니다.\n\n주요 버그 수정 내역은 다음과 같습니다.\n긴 대화 과정에서 단계가 누락되거나 로컬 뷰 상태가 초기화되던 현상을 해결했습니다.\nWindows 환경에서 클립보드 붙여넣기 시 텍스트 대신 미디어 관련 에러가 뜨던 문제를 수정하고 로컬 경로 처리 방식을 개선했습니다.\n작업 트리 정리 시 심볼릭 링크나 디렉토리 접합 경로를 부적절하게 삭제하던 오류를 수정하여 안정성을 높였습니다.\n에이전트 모드 및 Vim 모드에서 발생하던 입력 지연, 단축키 충돌, 모드 전환 오류 등을 수정하여 전반적인 조작 편의성을 개선했습니다.\n설정 파일인 hooks.json의 경로 처리 오류와 에러 보고 방식을 개선하고, 전반적인 서버 및 클라이언트 간의 데이터 처리 신뢰도를 높였습니다.",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.7",
+    "category": "IDE & 개발 도구",
+    "source": "Antigravity CLI",
+    "author": "haofan",
+    "pubDate": "2026-12-31T03:16:20.000Z",
+    "fetchedAt": "2026-12-31T03:45:03.399Z",
+    "tags": [
+      "Antigravity",
+      "CLI",
+      "AI"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.170.8",
     "title": "0.170.8",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
@@ -644,37 +661,6 @@
       "Antigravity",
       "CLI",
       "AI"
-    ]
-  },
-  {
-    "id": "https://spring.io/blog/2026/12/24/spring-kafka-4",
-    "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
-    "summary": "On behalf of the team and everyone who contributed, I'm happy to announce that Spring for Apache Kafka 4.2.1, 4.1.4 and 4.0.10 are available in Maven Central.\nAll three releases contain bug fixes, a C",
-    "aiSummary": "Spring for Apache Kafka 버전 4.2.1, 4.1.4, 4.0.10이 Maven Central을 통해 배포되었습니다. 이번 업데이트는 버그 수정과 의존성 라이브러리 업그레이드, 그리고 보안 취약점 해결을 포함하고 있습니다.\n\n이번 릴리스에서 가장 중요한 보안 패치는 CVE-2026-59498에 대한 대응입니다. 기존 ExceptionMatcher가 예외 원인 체인을 탐색하는 과정에서 깊게 중첩된 예외 발생 시 기하급수적으로 처리 시간이 증가하여 서비스 거부 공격이 가능했던 문제를 수정했습니다. 예외 탐색 알고리즘을 선형으로 개선하여 이 문제를 해결했으므로, 외부 공격자가 접근 가능한 토픽을 소비하는 환경이라면 반드시 업그레이드가 필요합니다.\n\n버전 4.2.1에는 임베디드 Kafka 브로커의 복제본 할당 지원, 공유 컨테이너를 위한 라이프사이클 카운터 기록 등 몇 가지 새로운 기능이 추가되었습니다. 또한 재시도 토픽 백오프 문제, BatchListenerFailedException의 잘못된 레코드 복구, 컨테이너 정지 시 발생하는 파티션 상태 동기화 오류 등 다수의 버그가 수정되었습니다. 아울러 Spring Framework 7.1.1을 비롯해 Micrometer, Reactor, Spring Data 등 주요 의존성 라이브러리도 최신 버전으로 업데이트되었습니다.\n\n버전 4.1.4와 4.0.10은 유지보수 차원의 릴리스로, 4.2.1에 포함된 주요 버그 수정 사항과 의존성 업그레이드가 반영되었습니다. 특히 4.0.10은 4.0.x 세대의 마지막 오픈소스 릴리스이므로, 해당 버전을 사용하는 사용자는 4.1.x 또는 4.2.x 버전으로의 마이그레이션을 계획해야 합니다. 4.0.x 버전을 유지해야 하는 조직은 별도의 확장 지원 옵션을 고려할 수 있습니다.",
-    "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
-    "category": "백엔드",
-    "source": "Spring Releases",
-    "author": "sobychacko",
-    "pubDate": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-24T20:43:43.614Z",
-    "tags": [
-      "Spring",
-      "Java"
-    ]
-  },
-  {
-    "id": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-    "title": "Announcing Rust 1.101.0",
-    "summary": "The Rust team is happy to announce a new version of Rust, 1.101.0. Rust is a programming language empowering everyone to build reliable and efficient software.\nIf you have a previous version of Rust i",
-    "aiSummary": "Rust 1.101.0 버전이 공식 발표되었습니다. 이번 업데이트는 Cargo의 설정 기능 강화와 컴파일러 최적화 제어, 그리고 새로운 라이브러리 기능 추가를 중심으로 이루어졌습니다.\n\n주요 변경 사항은 다음과 같습니다.\n\nCargo의 build.profile 설정을 통해 대부분의 빌드 명령에 대한 기본 프로필을 지정할 수 있게 되었으며, 빌드 결과물에서 절대 경로를 제거하여 개인정보 보호와 재현 가능한 빌드를 돕는 trim-paths 기능이 안정화되었습니다. 또한 git 종속성을 가져올 때 시스템에 설치된 git CLI를 기본으로 사용하도록 변경되어 SSH 인증 등을 더 원활하게 지원합니다.\n\n컴파일러 측면에서는 함수 단위의 최적화 전략을 제어할 수 있는 #[optimize(size)], #[optimize(speed)], #[optimize(none)] 속성이 안정화되었습니다. 이를 통해 특정 함수에 대해 크기나 속도 최적화, 혹은 최적화 제외를 직접 지정할 수 있습니다.\n\n데이터 동기화와 관련해서는 새로운 SyncView 래퍼가 추가되었습니다. SyncView는 컴파일 타임에 고유 접근을 보장하여 런타임 비용 없이 스레드 간에 데이터를 안전하게 공유할 수 있는 추상화를 제공합니다.\n\n이외에도 String::into_chars, <[T]>::split_once, 다양한 NonNull 및 포인터 관련 API 등 다수의 표준 라이브러리 기능이 안정화되었으며, 각종 컬렉션 타입의 len과 is_empty 메서드가 const 환경에서 사용 가능해졌습니다. 상세한 내용은 Rust 공식 릴리스 노트를 통해 확인할 수 있습니다.",
-    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-    "category": "프로그래밍 언어",
-    "source": "Rust Blog",
-    "author": "The Rust Release Team",
-    "pubDate": "2026-12-24T00:00:00.000Z",
-    "fetchedAt": "2026-12-24T14:57:05.852Z",
-    "tags": [
-      "Rust"
     ]
   }
 ]
