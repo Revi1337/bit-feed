@@ -1,5 +1,21 @@
 [
   {
+    "id": "tag:github.com,2008:Repository/160919119/0.170.9",
+    "title": "0.170.9",
+    "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
+    "aiSummary": "FastAPI의 새로운 버전인 0.170.9가 공개되었습니다. 이번 업데이트에는 코딩 에이전트가 설치된 버전의 새로운 기능과 권장 패턴을 효과적으로 활용할 수 있도록 돕는 공식 스킬이 포함되었습니다. 해당 기능은 프로젝트 내에서 uvx library-skills 명령어를 통해 설치할 수 있으며 관련 상세 내용은 Develop with AI 문서를 통해 확인할 수 있습니다.\n\n또한 의존성 캐시가 오버라이드나 애플리케이션을 불필요하게 유지하는 문제를 해결하는 버그 수정이 이루어졌습니다. 이는 tiangolo의 PR 17082를 통해 적용되었습니다.",
+    "url": "https://github.com/fastapi/fastapi/releases/tag/0.170.9",
+    "category": "백엔드",
+    "source": "FastAPI Releases",
+    "author": "github-actions[bot]",
+    "pubDate": "2026-12-31T14:58:10.000Z",
+    "fetchedAt": "2026-12-31T15:29:50.054Z",
+    "tags": [
+      "FastAPI",
+      "Python"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/1237979735/1.6.7",
     "title": "1.6.7",
     "summary": "Added --hidden and --agent (comma-separated or repeatable) filters to agy conversations clean to delete root conversations hidden from the conversation list (such as workflow workers) or matching spec",
@@ -14,6 +30,37 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://astro.build/blog/whats-new-december-2026/",
+    "title": "What's new in Astro - December 2026",
+    "summary": "December 2026 - Astro 7.5, and more!",
+    "aiSummary": "Astro 7.5 버전이 공식적으로 출시되었습니다. 이번 업데이트는 성능 향상과 더불어 개발자 경험을 개선하기 위한 다양한 기능 개선을 포함하고 있습니다. 상세한 변경 사항과 새롭게 추가된 기능은 Astro 공식 문서와 릴리스 노트를 통해 확인할 수 있습니다.",
+    "url": "https://astro.build/blog/whats-new-december-2026/",
+    "category": "프론트엔드",
+    "source": "Astro Blog",
+    "author": "Astro Blog",
+    "pubDate": "2026-12-31T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T15:29:50.054Z",
+    "tags": [
+      "Astro"
+    ]
+  },
+  {
+    "id": "https://rubyonrails.org/2026/12/31/this-week-in-rails",
+    "title": "This Year in Rails",
+    "summary": "Happy Holidays, this is Claudio, Emmanuel, Greg, Vipul, Wojciech, and Zzak, bringing you the summary of what happened with Rails in the past year. It was a busy year with over 5000 commits from more t",
+    "aiSummary": "지난 1년간 Rails는 500명 이상의 기여자가 5000건 이상의 커밋을 수행하며 큰 발전을 이루었습니다. 주요 업데이트 내용을 분야별로 요약합니다.\n\n데이터베이스 및 성능 관련 개선 사항으로는 MySQL의 DDL 작업 시 lock과 algorithm 옵션을 지원하여 서비스 중단 없는 스키마 변경이 가능해졌습니다. 또한 SQLite에서 네이티브 RENAME COLUMN을 지원하고, PostgreSQL의 정수형 기본 키에 IDENTITY 컬럼을 도입하였습니다. 쿼리 성능을 위해 Active Record 스키마 캐시를 JSON 형식으로 덤프하여 로딩 속도를 대폭 개선했고, JIT 최적화를 위한 config.zjit 옵션이 추가되었습니다.\n\n개발자 경험과 도구 측면에서는 읽기 전용 데이터베이스 쿼리를 위한 rails query 명령어와 JSON 출력 기능을 도입하였습니다. 테스트 환경에서는 순서가 지정되지 않은 쿼리 결과를 무작위로 섞어 테스트하는 기능이 추가되었으며, bin/rails credentials:keys 명령을 통해 프로덕션 환경의 키 정보를 안전하게 확인할 수 있게 되었습니다.\n\n구조 및 아키텍처 개선 사항으로 Action Cable의 서버 어댑터화가 진행되어 특정 전송 방식에 의존하지 않는 유연한 구조를 갖추게 되었습니다. Active Job은 트랜잭션 커밋 이후 작업 대기열 추가 기능을 기본값으로 설정하고, 데이터 지속성을 위한 ActiveJob::Attributes를 도입하였습니다. 또한 Action Text의 Markdown 변환 지원, HTTP QUERY 메서드 도입, HTML을 인식하는 ERB 엔진인 Herb 추가 등 프레임워크 전반의 기능적 완성도가 향상되었습니다.\n\n그 외에도 기본적으로 frozen string literal을 활성화하여 메모리 할당을 줄였으며, ActiveSupport::ProxyLogger, ractorize!, 명명된 행 잠금 강도 설정, CSP DSL 확장 등 다양한 편의 기능과 성능 최적화가 포함되었습니다. 특히 Active Record에서 limits_per_record 옵션을 통해 eager_load 및 preload 환경에서도 개별 레코드 단위의 제한을 정확하게 적용할 수 있게 되었습니다.",
+    "url": "https://rubyonrails.org/2026/12/31/this-week-in-rails",
+    "category": "백엔드",
+    "source": "Ruby on Rails",
+    "author": "Greg",
+    "pubDate": "2026-12-31T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T15:29:50.054Z",
+    "tags": [
+      "Rails",
+      "Ruby"
     ]
   },
   {
@@ -46,6 +93,22 @@
     "tags": [
       "FastAPI",
       "Python"
+    ]
+  },
+  {
+    "id": "/blog/release/v27.0.0-alpha.0.6.0?1798639215949",
+    "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+    "summary": "Skip to content (https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0#main) (https://nodejs.org/en)Learn (https://nodejs.org/learn)About (https://nodejs.org/en/about)Download (https://nodejs.org/en/",
+    "aiSummary": "Node.js 27.0.0-alpha.0.6.0 버전이 공개되었습니다. 이번 알파 릴리스는 다양한 기능 추가와 안정성 향상을 포함하고 있습니다.\n\n주요 변경 사항으로는 buffer 모듈에 rapidHash와 sipHash 변형이 추가되었으며, URLPattern이 안정화 단계에 진입하였습니다. 또한 File API 지원이 추가되었고, 전역 navigator 객체가 안정 버전으로 승격되었습니다. SQLite 설정에는 SQLITE_LIMIT_CTES가 새롭게 추가되었습니다.\n\n내부 의존성 업데이트도 진행되었습니다. nghttp2는 1.72.0으로, simdjson은 5.6.0으로, Perfetto는 60.0 버전으로 각각 업데이트되었습니다. \n\n코드 품질 및 성능 개선을 위해 assert 모듈의 배열 비교 로직이 수정되었고, x64 환경에서 64비트 deflate 최적화가 활성화되었습니다. 테스트 러너 기능도 보강되어 SuiteContext에 대한 훅과 테스트 기능이 추가되었으며, 커버리지 소스 맵 처리 방식이 개선되었습니다. \n\n기타 보안 및 안정성 패치로 vfs에서의 샌드박스 탈출 방지 로직 보완, zlib 동기 호출 성능 향상, 각종 테스트 환경의 불안정 요소 제거 등이 포함되어 있습니다. 이번 릴리스는 다양한 플랫폼을 위한 바이너리 및 설치 파일을 함께 제공합니다.",
+    "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+    "category": "백엔드",
+    "source": "Node.js Blog",
+    "author": "Antoine du Hamel",
+    "pubDate": "2026-12-30T14:00:15.000Z",
+    "fetchedAt": "2026-12-31T15:29:50.054Z",
+    "tags": [
+      "Node.js",
+      "JS"
     ]
   },
   {
@@ -308,6 +371,22 @@
       "Antigravity",
       "CLI",
       "AI"
+    ]
+  },
+  {
+    "id": "https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026",
+    "title": "This Year in Spring - December 29th, 2026 ",
+    "summary": "Hi, Spring fans! Welcome to another installment of This Year in Spring! Yes, it's that yearly roundup covering some of the highlights and memorable news from the past twelve months. There was quite a ",
+    "aiSummary": "2026년은 AI 도구가 소프트웨어 개발의 핵심적인 요소로 자리 잡은 한 해였습니다. Spring 생태계 역시 이러한 변화에 발맞추어 LLM, 결정 모델, 벡터 저장소 등을 지원하는 Spring AI를 중심으로 다양한 통합 기능을 제공해 왔습니다. 특히 복잡한 에이전트 시스템을 안정적으로 구축하기 위해 Spring AI Agent 프로젝트를 발표했으며, 2027년 5월 Spring AI 3.0 GA 출시와 함께 이를 통합할 계획입니다.\n\n새로운 시도인 Stream Source 프로젝트는 가상 스레드 환경에서 스트리밍 데이터를 효율적으로 모델링하는 방법을 제시합니다. 이는 LLM의 토큰 생성 방식과 가상 스레드의 시맨틱을 연결하려는 노력의 일환으로, 향후 Spring AI와 Spring Framework에 순차적으로 도입될 예정입니다.\n\n보안 영역에서는 AI를 활용한 취약점 연구가 고도화됨에 따라 CVE 발생 건수가 급증하고 있습니다. 이에 따라 정기적인 패치와 의존성 관리가 필수적인 보안 위생의 영역이 되었습니다. Broadcom의 Spring 팀은 OpenRewrite 기반의 App Advisor와 기존 버전의 유지보수를 돕는 TrueSource 등을 통해 기업들의 업그레이드 전략을 지원하고 있습니다.\n\n프레임워크와 플랫폼의 가치는 여전히 유효합니다. AI가 코드를 생성하는 시대일수록 인간의 판단과 검증이 중요하며, Spring과 같은 잘 알려진 프레임워크는 인간과 AI 에이전트 모두가 공유할 수 있는 표준화된 문법과 패턴을 제공합니다. 따라서 비즈니스 로직에 집중할 수 있는 환경을 조성하는 것이 중요합니다.\n\n최근 소식으로는 Spring Tools 5.5가 출시되어 Claude Code, GitHub Copilot CLI 등과의 연동을 위한 MCP 도구 지원이 강화되었습니다. 또한 Spring AI를 활용한 병렬 에이전트 워크플로우 사례와 Spring AI Recipes 등을 통해 개발자들이 에이전트 기반 시스템을 쉽게 학습하고 구현할 수 있도록 돕는 활동이 이어지고 있습니다.",
+    "url": "https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026",
+    "category": "백엔드",
+    "source": "Spring Engineering",
+    "author": "joshlong",
+    "pubDate": "2026-12-29T00:00:00.000Z",
+    "fetchedAt": "2026-12-31T15:29:50.054Z",
+    "tags": [
+      "Spring",
+      "Java"
     ]
   },
   {
@@ -596,71 +675,6 @@
     "tags": [
       "GitHub",
       "DevOps"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/laravel-13-49-0",
-    "title": "Stray Sleep Prevention and Faster Tests in Laravel PHP 13.49",
-    "summary": "Laravel PHP 13.49 can fail tests that sleep without a fake, caches event and command discovery in tests, and adds Blade escaping fixes and speedups.\nThe post Stray Sleep Prevention and Faster Tests in",
-    "aiSummary": "Laravel PHP 13.49 버전은 테스트 과정에서 발생할 수 있는 여러 문제를 해결하고 성능을 개선하는 업데이트를 포함하고 있습니다.\n\n이번 업데이트에서는 페이크 처리를 하지 않은 상태에서 sleep 함수를 호출하는 테스트를 실패하도록 처리하여 코드의 신뢰성을 높였습니다. 또한 테스트 환경에서 이벤트와 명령어 탐색 기능을 캐싱하도록 변경하여 전체적인 테스트 속도를 단축했습니다.\n\n이와 더불어 Blade 템플릿의 이스케이프 처리 방식에 대한 수정 사항이 반영되었으며 전반적인 실행 속도 향상을 위한 최적화 작업이 이루어졌습니다.",
-    "url": "https://laravel-news.com/laravel-13-49-0?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Paul Redmond",
-    "pubDate": "2026-12-24T14:00:00.000Z",
-    "fetchedAt": "2026-12-24T14:57:05.852Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://laravel-news.com/picophp-package-manager",
-    "title": "Pico, a Composer-Compatible PHP Package Manager",
-    "summary": "Pico is a PHP package manager that uses your existing Composer files. See how it compares on Laravel installs and try it with your own project.\nThe post Pico, a Composer-Compatible PHP Package Manager",
-    "aiSummary": "Pico는 기존에 사용하던 Composer 파일을 그대로 활용할 수 있는 새로운 PHP 패키지 매니저입니다. 이 도구는 Laravel 설치 환경에서 기존 방식과 비교해 효율성을 검증할 수 있으며 사용자가 직접 자신의 프로젝트에 적용해 보는 것이 가능합니다. 현재 Laravel News를 통해 관련 상세 정보와 사용법을 확인할 수 있습니다.",
-    "url": "https://laravel-news.com/picophp-package-manager?utm_medium=feed&utm_source=feedpress.me&utm_campaign=Feed%3A+laravelnews",
-    "category": "백엔드",
-    "source": "Laravel News",
-    "author": "Yannick Lyn Fatt",
-    "pubDate": "2026-12-24T14:00:00.000Z",
-    "fetchedAt": "2026-12-24T14:57:05.852Z",
-    "tags": [
-      "Laravel",
-      "PHP"
-    ]
-  },
-  {
-    "id": "https://www.percona.com/?p=58528",
-    "title": "Delayed Replicas and PITR in PostgreSQL",
-    "summary": "Unfortunately, the orders table got deleted as autocomplete suggested the orders table instead of orders_backup. High availability won’t help here: streaming replicas dropped the table too, within mil",
-    "aiSummary": "PostgreSQL 운영 환경에서 실수로 테이블을 삭제하는 것과 같은 데이터 유실 사고 발생 시, 단순한 고가용성 구성만으로는 즉각적인 데이터 복구가 불가능합니다. 이는 실시간 복제본(streaming replica)이 주 서버의 삭제 명령을 즉시 반영하여 동일하게 데이터를 삭제하기 때문입니다.\n\n이를 해결하기 위해 PostgreSQL은 크게 두 가지 방안을 제공합니다. 첫 번째는 지연 복제본(delayed replica)을 구축하여 물리적인 삭제 명령이 반영되기 전까지 특정 시간 동안 과거의 상태를 유지하는 방법입니다. 두 번째는 PITR(Point-in-Time Recovery)을 활용하여 적절한 백업 도구와 함께 데이터를 원하는 특정 시점으로 되돌리는 방법입니다. 데이터 무결성과 사고 대응을 위해서는 이러한 시점 복구 전략을 미리 수립하는 것이 필수적입니다.",
-    "url": "https://www.percona.com/blog/delayed-replicas-and-pitr-in-postgresql/",
-    "category": "데이터베이스",
-    "source": "MySQL Blog (Percona)",
-    "author": "Sonia Valeja",
-    "pubDate": "2026-12-24T12:42:00.000Z",
-    "fetchedAt": "2026-12-24T14:57:05.852Z",
-    "tags": [
-      "MySQL",
-      "Database"
-    ]
-  },
-  {
-    "id": "tag:github.com,2008:Repository/1237979735/1.6.4",
-    "title": "1.6.4",
-    "summary": "Added an opt-in Terminal Title setting in /config (terminalTitle in settings.json, off by default) to show Agent status, Session name, and Project (or the workspace folder name for the default project",
-    "aiSummary": "이번 1.6.4 업데이트는 터미널 사용성 개선, CLI 세션 관리 강화, 보안성 향상 및 다양한 버그 수정을 포함합니다. 주요 변경 사항은 다음과 같습니다.\n\n터미널 및 세션 관리\n설정 파일을 통해 터미널 탭 제목에 에이전트 상태와 세션 정보를 표시할 수 있는 기능을 추가했습니다. headless CLI 세션의 표시 여부를 설정할 수 있으며, 관련 세션은 대화 요약이나 검색에서 기본적으로 제외되도록 변경되었습니다. 또한 전체 화면 모드에서 마우스 클릭을 지원하여 옵션 선택이나 질문 제출이 더욱 편리해졌습니다.\n\n보안 및 설정 최적화\n플러그인 설치 및 활성화 과정에서 의도치 않은 승인을 방지하기 위해 키 입력 확인 단계를 강화했습니다. MCP 서버와 관련된 HTTP 및 OAuth 통신 보안을 개선하여 잘못된 URL 형식이나 보안 위험이 있는 리다이렉트를 차단합니다. 또한 작업 공간 외부로의 경로 접근을 제한하는 등 플러그인과 규칙 실행 시 보안을 강화했습니다.\n\n기능 및 성능 개선\n기존 10단계였던 서브 에이전트 중첩 깊이 제한을 5단계로 조정하였습니다. 커스텀 설정 토큰 예산 관리 로직을 개선하여 중요한 데이터가 우선 보존되도록 하였으며, 사용량 정보 표시 및 업그레이드 경로 안내를 더욱 직관적으로 수정했습니다. \n\n버그 수정 및 안정화\nVim 모드에서의 키 바인딩 충돌과 입력 방식 오류를 수정하였으며, 복사 및 붙여넣기 시 줄 바꿈 문제와 이력 탐색 오류를 해결했습니다. 미디어 파일 처리 시 토큰 사용량 계산 방식을 개선하여 오디오 파일의 과도한 토큰 소모를 방지하고, 특정 환경에서 터미널 화면이 깨지거나 출력 내용이 반복되는 문제를 해결했습니다. 또한 MCP 서버 통신 시 헤더 처리 방식과 연결 상태 관리 기능을 보완하여 전반적인 시스템 안정성을 높였습니다.",
-    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.6.4",
-    "category": "IDE & 개발 도구",
-    "source": "Antigravity CLI",
-    "author": "haofan",
-    "pubDate": "2026-12-24T04:25:55.000Z",
-    "fetchedAt": "2026-12-24T14:57:05.852Z",
-    "tags": [
-      "Antigravity",
-      "CLI",
-      "AI"
     ]
   }
 ]
