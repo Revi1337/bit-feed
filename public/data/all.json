@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://supabase.com/blog/five-minute-security-checks",
+    "title": "The attacks aren't slowing down. Five-minute security checks to do today",
+    "summary": "Five-minute security checks to do today",
+    "aiSummary": "현재 사이버 보안 위협은 멈추지 않고 지속되고 있습니다. 개인과 기업은 복잡한 보안 체계를 구축하는 것만큼이나 매일 간편하게 수행할 수 있는 보안 점검을 실천하는 것이 중요합니다.\n\n가장 먼저 모든 계정에 사용 중인 비밀번호가 고유한지 확인해야 합니다. 동일한 비밀번호를 여러 서비스에서 재사용하는 것은 공격자에게 계정 정보가 유출될 위험을 크게 높입니다. 가급적 Bitwarden이나 1Password와 같은 Password Manager를 사용하여 강력하고 복잡한 비밀번호를 관리하는 것이 좋습니다.\n\n다음으로 다중 인증인 MFA 설정을 최우선으로 활성화해야 합니다. 단순 비밀번호만으로는 현대의 피싱 공격이나 무차별 대입 공격을 막기 어렵습니다. Google Authenticator나 Authy와 같은 인증 앱을 사용하여 보안 단계를 추가하는 것을 권장합니다.\n\n또한 사용 중인 OS와 주요 애플리케이션의 소프트웨어 업데이트를 최신 상태로 유지해야 합니다. 대부분의 보안 패치는 알려진 취약점을 수정하므로, 업데이트를 지연시키는 것은 공격자에게 시스템 침투 경로를 제공하는 것과 다름없습니다.\n\n마지막으로 정기적인 데이터 백업을 수행하여 랜섬웨어와 같은 예상치 못한 공격에 대비해야 합니다. 클라우드 서비스나 오프라인 저장 장치를 활용하여 데이터를 안전하게 보관하는 습관은 사이버 보안의 마지막 방어선입니다.",
+    "url": "https://supabase.com/blog/five-minute-security-checks",
+    "category": "데이터베이스",
+    "source": "Supabase Blog",
+    "author": "Supabase Blog",
+    "pubDate": "2027-01-01T03:51:40.133Z",
+    "fetchedAt": "2027-01-01T03:51:40.133Z",
+    "tags": [
+      "Supabase",
+      "PostgreSQL",
+      "BaaS"
+    ]
+  },
+  {
+    "id": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is\nvisible through the command's output. There are also signs that the Node is\ncordoned and that Pods are being evicted, but",
+    "aiSummary": "Kubernetes v1.38 버전은 관리자가 kubectl drain 명령을 실행할 때 노드의 상태를 명확하게 파악할 수 있도록 하는 새로운 알파 기능을 도입했습니다. 기존에는 노드 드레인 진행 상황을 외부에서 확인하기 어려웠으나, 이제는 DrainInProgress와 Drained라는 두 가지 노드 라이프사이클 조건을 통해 상태 변화를 시스템적으로 공유할 수 있게 되었습니다.\n\n이 기능은 KUBECTL_DRAIN_NODE_CONDITIONS 환경 변수를 true로 설정하여 활성화할 수 있습니다. 활성화된 상태에서 kubectl drain 명령은 드레인 시작부터 완료, 실패 및 uncordon 과정에 맞춰 노드 상태 정보를 업데이트합니다. 이를 통해 대시보드나 자동화 컨트롤러는 별도의 복잡한 리소스 추적 없이도 노드의 유지보수 상태를 직관적으로 관찰할 수 있습니다.\n\n해당 기능 사용을 위해서는 노드 상태 subresource에 대한 patch 권한이 필요하며, 상태 업데이트는 최선의 노력 방식으로 수행됩니다. 이번 업데이트는 노드 라이프사이클 관리의 가시성을 높이기 위한 Specialized Lifecycle Management 노력의 일환입니다. 이 기능은 관찰과 정책을 분리하여 설계되었으며, 향후 다양한 클러스터 자동화 도구가 노드 유지보수 및 제거 결정을 내리는 데 중요한 기반 데이터로 활용될 예정입니다.",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "category": "클라우드 & 인프라",
+    "source": "Kubernetes Blog",
+    "author": "Kubernetes Blog",
+    "pubDate": "2026-12-31T18:30:00.000Z",
+    "fetchedAt": "2027-01-01T03:51:40.133Z",
+    "tags": [
+      "Kubernetes",
+      "Infra"
+    ]
+  },
+  {
     "id": "tag:github.com,2008:Repository/160919119/0.170.9",
     "title": "0.170.9",
     "summary": "FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with uvx library-skills in your project. See Develop with A",
